@@ -6,17 +6,27 @@
 
 | # | Хэсэг | Хугацаа |
 | - | ----- | ------- |
+| 0 | Kahoot: Хичээл 1-ийн давтлага | 10 мин |
 | 1 | Claude-ийн боломжууд | 20 мин |
 | 2 | Skill хэрхэн үүсгэх | 10 мин |
 | 3 | Дасгал 3: Тохирох өнгө | 20 мин |
 | 4 | Дасгал 4: `ai-stylist` skill | 30 мин |
-| 5 | Найз дээрээ турших | 20 мин |
+| 5 | Найз дээрээ турших | 15 мин |
 | 6 | Skill хуваалцах | 10 мин |
-| 7 | Дүгнэлт, гэрийн даалгавар | 10 мин |
+| 7 | Дүгнэлт, гэрийн даалгавар | 5 мин |
 
 > Хэсэг бүр дээр **дарж нээнэ**. Эх материал: [reference/Lab 8 - Claude](../../../reference/Lab%208%20-%20Claude)
 
 ---
+
+<details>
+<summary><b>0. Kahoot: Хичээл 1-ийн давтлага</b> · 10 мин</summary>
+
+<br>
+
+[Kahoot: 2-1 Agentic AI](https://create.kahoot.it/details/2-1-agentic-ai/307fa478-7626-4ff4-a810-98da553ec24e) — багш нээнэ → сурагчид [kahoot.it](https://kahoot.it)-д PIN оруулна.
+
+</details>
 
 <details>
 <summary><b>1. Claude-ийн боломжууд</b> · 20 мин</summary>
@@ -117,7 +127,7 @@ hair.md, color.md-г ашигладаг "ai-stylist" skill үүсгэ.
 </details>
 
 <details>
-<summary><b>5. Найз дээрээ турших</b> · 20 мин</summary>
+<summary><b>5. Найз дээрээ турших</b> · 15 мин</summary>
 
 <br>
 
@@ -139,7 +149,7 @@ hair.md, color.md-г ашигладаг "ai-stylist" skill үүсгэ.
 </details>
 
 <details>
-<summary><b>7. Дүгнэлт, гэрийн даалгавар</b> · 10 мин</summary>
+<summary><b>7. Дүгнэлт, гэрийн даалгавар</b> · 5 мин</summary>
 
 <br>
 
