@@ -13,7 +13,7 @@
 
 | #   | Session           | Агуулга                                                                       | Материал                                        |
 | --- | ----------------- | ----------------------------------------------------------------------------- | ----------------------------------------------- |
-| 1   | **Claude Cowork** | Projects, Connectors, Skills, Memory, PRD-first, Scheduled tasks, Dispatch    | [claude-cowork.md](./1-cowork/claude-cowork.md) |
+| 1   | **Claude Cowork** | Projects, Connectors, Skills, Memory, Scheduled tasks, Dispatch               | [claude-cowork.md](./1-cowork/claude-cowork.md) |
 | 2   | **Claude Design** | Artifacts, DESIGN.md дизайн систем, брэнд дизайн (Alternative: Google Stitch) | [claude-design.md](./2-design/claude-design.md) |
 | 3   | **Claude Code**   | CLAUDE.md, Context Window, Plan Mode, MCP, Subagents                          | [claude-code.md](./3-code/claude-code.md)       |
 
@@ -46,13 +46,12 @@ Lab 8 - Claude/
 
 Лабыг дуусгаснаар та:
 
-1. **Автоматжуулалт** — календарь, имэйл зэргээ холбож өдөр тутмын ажлаа автоматжуулна _(Cowork, Дасгал 2)_
-2. **Өгөгдөл визуалчлал** — өөрийн өгөгдлөөс интерактив dashboard гаргана _(Cowork, Дасгал 1)_
-3. **Skills** — мэргэжилтний мэдлэгийг дахин ашиглагдах ур чадвар болгон хадгална _(Cowork, Дасгал 3-4)_
+1. **Автоматжуулалт** — календарь, имэйл зэргээ холбож өдөр тутмын ажлаа автоматжуулна _(Cowork, Дасгал 1)_
+2. **Өгөгдөл визуалчлал** — өөрийн өгөгдлөөс интерактив dashboard гаргана _(Cowork, Дасгал 2)_
+3. **Skills** — мэргэжилтний мэдлэгийг дахин ашиглагдах ур чадвар болгон хадгална _(Cowork, Skill)_
 4. **Memory** — Claude-д урт хугацааны санах ой тохируулж, контекстээ хадгална _(Cowork, 2.2)_
-5. **PRD-first** — барихаасаа өмнө төлөвлөж, чанартай үр дүн гаргана _(Cowork, 3.1)_
-6. **Дизайн систем** — DESIGN.md үүсгэж, брэнд материалыг мэргэжлийн түвшинд бүтээнэ _(Design)_
-7. **Кодын агент** — файл цэгцлэлтээс апп барих хүртэл ажлыг Claude Code-д даалгана _(Code)_
+5. **Дизайн систем** — DESIGN.md үүсгэж, брэнд материалыг мэргэжлийн түвшинд бүтээнэ _(Design)_
+6. **Кодын агент** — файл цэгцлэлтээс апп барих хүртэл ажлыг Claude Code-д даалгана _(Code)_
 
 ---
 
@@ -61,15 +60,14 @@ Lab 8 - Claude/
 Бүх дасгал өдөр тутмын бодит хэрэгцээнд суурилсан бөгөөд хялбараас хүнд рүү
 эрэмбэлэгдсэн. Дэлгэрэнгүй заавар нь session бүрийн файлд байгаа.
 
-**Cowork:** Spending Dashboard → Self-Assistant (Daily Digest) → Brand Skill →
+**Cowork:** Self-Assistant (Daily Digest) → Spending Dashboard →
 [Fashion Shoot Prompt Skill](./1-cowork/claude-cowork-skill.md#7-дасгал-хувцасны-зураг-авалтын-постер-prompt-үүсгэгч-skill) (Skill → Gemini зураг)
 
 **Design:** DESIGN.md дизайн систем үүсгэх → Чанартай Social Media постер
 
 **Code:** Файл цэгцлэгч → Portfolio вэб хуудас → Татварын туслах
 
-> 💡 Дасгалууд хоорондоо уялдаатай: Cowork дээр үүсгэсэн **Brand Skill** болон
-> **DESIGN.md**-ээ Design-ийн Social Media постер дасгалд дахин ашиглана.
+> 💡 Design дээр үүсгэсэн **DESIGN.md**-ээ Social Media постер дасгалд дахин ашиглана.
 
 ## Free tier usage tool of Agentic AI
 

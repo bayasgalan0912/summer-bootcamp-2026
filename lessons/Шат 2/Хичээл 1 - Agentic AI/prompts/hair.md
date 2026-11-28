@@ -1,6 +1,42 @@
 # Үс засалтын prompt
 
-Хавсаргах: **Image 1** — 9 үс засалттай 3x3 зураг, **Image 2** — өөрийн нүүрний зураг (урдаас, гэрэлтэй).
+| Хувилбар | Хавсаргах | Хэзээ |
+| -------- | --------- | ----- |
+| **A. Зөвхөн өөрийн зураг** | Өөрийн нүүрний зураг | Үндсэн — AI өөрөө 9 үс засалт сонгоно |
+| **B. Жишээ зурагтай** | Image 1 — таалагдсан 9 үс засалттай 3x3 зураг, Image 2 — өөрийн зураг | Яг тодорхой үс засалт туршмаар бол |
+
+## A. Зөвхөн өөрийн зураг
+
+```text
+Goal:
+Generate a realistic 3x3 collage showing how the person in the attached photo would look with 9 different hairstyles.
+
+Hairstyles:
+choose 9 popular hairstyles that suit this person's face shape and gender
+mix short, medium and long; with and without bangs
+label each tile with the hairstyle name in small text
+
+STRICT RULES:
+[Face Identity - PRIORITY]
+the person must be exactly the one in the photo
+preserve facial structure, proportions, and identity
+do not generate a similar face, use the same person identity
+no beautification or distortion
+
+[Integration]
+adapt each hairstyle to the head and face shape naturally
+result should look like a real haircut, not a wig or face swap
+
+[Layout]
+3x3 grid, consistent composition across all tiles
+clean white studio background, consistent lighting and camera angle
+
+Final output:
+A photorealistic 3x3 hairstyle simulation of the person in the photo,
+as if they actually got these haircuts in real life.
+```
+
+## B. Жишээ зурагтай
 
 ```text
 Goal:
