@@ -7,12 +7,12 @@
 | # | Хэсэг | Хугацаа |
 | - | ----- | ------- |
 | 0 | Kahoot: Хичээл 1-ийн давтлага | 10 мин |
-| 1 | Claude-ийн боломжууд | 20 мин |
+| 1 | Claude-ийн боломжууд | 15 мин |
 | 2 | Skill хэрхэн үүсгэх | 10 мин |
 | 3 | Дасгал 3: Тохирох өнгө | 20 мин |
 | 4 | Дасгал 4: `ai-stylist` skill | 30 мин |
 | 5 | Найз дээрээ турших | 15 мин |
-| 6 | Skill хуваалцах | 10 мин |
+| 6 | Skill хуваалцах, GitHub-ийн шилдэг skill | 15 мин |
 | 7 | Дүгнэлт, гэрийн даалгавар | 5 мин |
 
 > Хэсэг бүр дээр **дарж нээнэ**. Эх материал: [reference/Lab 8 - Claude](../../../reference/Lab%208%20-%20Claude)
@@ -29,7 +29,7 @@
 </details>
 
 <details>
-<summary><b>1. Claude-ийн боломжууд</b> · 20 мин</summary>
+<summary><b>1. Claude-ийн боломжууд</b> · 15 мин</summary>
 
 <br>
 
@@ -138,13 +138,40 @@ hair.md, color.md-г ашигладаг "ai-stylist" skill үүсгэ.
 </details>
 
 <details>
-<summary><b>6. Skill хуваалцах</b> · 10 мин</summary>
+<summary><b>6. Skill хуваалцах, GitHub-ийн шилдэг skill</b> · 15 мин</summary>
 
 <br>
 
-1. `ai-stylist` skill-ийн файлаа найздаа өг.
-2. Найз өөрийн Codex-д нэмээд ажиллуулна.
-3. Ижил форматаар гарч байна уу? Skill = **нэг удаа заагаад, хэн ч ижлээр ашиглана**.
+**Нэг skill — бүх агентад.** Skill бол нээлттэй стандарт ([agentskills.io](https://agentskills.io)): хавтас + `SKILL.md` файл. Claude, ChatGPT / Codex, Antigravity бүгд уншдаг.
+
+| Tool | Skill нэмэх |
+| ---- | ----------- |
+| Claude | Customize → Skills → **Upload Skill** (`.skill` / zip) |
+| ChatGPT / Codex | `SKILL.md`-г хавсаргаад: `Үүнийг skill болгож суулга` |
+| Antigravity | Төслийн `.agents/skills/<нэр>/SKILL.md` |
+
+**Дасгал** · 8 мин
+
+1. `ai-stylist` хавтсаа найздаа өг (Discord / USB).
+2. Найз **өөр** tool-доо нэмээд ажиллуулна (жишээ нь Codex → Claude).
+3. Ижил форматаар гарч байна уу? Skill = **нэг удаа заагаад, хаана ч ижлээр ашиглана**.
+
+**GitHub-ийн шилдэг skill-үүд** · 7 мин — багш нээж үзүүлнэ
+
+| Repo | Юу байдаг | Сонирхолтой skill |
+| ---- | --------- | ----------------- |
+| [anthropics/skills](https://github.com/anthropics/skills) | Anthropic-ийн албан ёсны | `canvas-design` (постер), `algorithmic-art`, `frontend-design`, `skill-creator` |
+| [openai/skills](https://github.com/openai/skills) | OpenAI-ийн Codex-д зориулсан | Codex-ийн skill catalog |
+| [obra/superpowers](https://github.com/obra/superpowers) | Хамгийн олон од авсан skill багцын нэг | Код бичих, debug, төлөвлөх workflow |
+| [skills.sh](https://skills.sh) | Skill хайх сан (Vercel) | `npx skills add <repo>` — олон агентад зэрэг суулгана |
+
+<details>
+<summary>Тайлбар</summary>
+
+- GitHub-аас татсан skill = бусдын бичсэн заавар. Суулгахаасаа өмнө `SKILL.md`-г **уншаад** юу хийдгийг шалга.
+- Хавтасны зам tool шинэчлэгдэхэд өөрчлөгдөж болно. Олдохгүй бол агентаас асуу: `Skill-ийг хаана хадгалдаг вэ?`
+
+</details>
 
 </details>
 
