@@ -12,7 +12,7 @@
 | 3 | Дасгал 3: Тохирох өнгө | 20 мин |
 | 4 | Дасгал 4: `ai-stylist` skill | 30 мин |
 | 5 | Найз дээрээ турших | 15 мин |
-| 6 | Skill хуваалцах, GitHub-ийн шилдэг skill | 15 мин |
+| 6 | Skill-ийн файл, хуваалцах, GitHub | 15 мин |
 | 7 | Дүгнэлт, гэрийн даалгавар | 5 мин |
 
 > Хэсэг бүр дээр **дарж нээнэ**. Эх материал: [reference/Lab 8 - Claude](../../../reference/Lab%208%20-%20Claude)
@@ -138,25 +138,50 @@ hair.md, color.md-г ашигладаг "ai-stylist" skill үүсгэ.
 </details>
 
 <details>
-<summary><b>6. Skill хуваалцах, GitHub-ийн шилдэг skill</b> · 15 мин</summary>
+<summary><b>6. Skill-ийн файл, хуваалцах, GitHub</b> · 15 мин</summary>
 
 <br>
 
-**Нэг skill — бүх агентад.** Skill бол нээлттэй стандарт ([agentskills.io](https://agentskills.io)): хавтас + `SKILL.md` файл. Claude, ChatGPT / Codex, Antigravity бүгд уншдаг.
+**A. Skill хаана, ямар файлаар хадгалагддаг вэ?** · 5 мин
 
-| Tool | Skill нэмэх |
-| ---- | ----------- |
-| Claude | Customize → Skills → **Upload Skill** (`.skill` / zip) |
-| ChatGPT / Codex | `SKILL.md`-г хавсаргаад: `Үүнийг skill болгож суулга` |
-| Antigravity | Төслийн `.agents/skills/<нэр>/SKILL.md` |
+Skill = энгийн **хавтас**. Агентаас асуу: `ai-stylist skill-ийг хаана хадгалсныг харуулж, хавтсыг нээ.`
 
-**Дасгал** · 8 мин
+```text
+ai-stylist/
+├── SKILL.md        ← заавал: тайлбар + заавар
+├── prompts/        ← нэмэлт: prompt файлууд
+└── images/         ← нэмэлт: жишээ зураг
+```
 
-1. `ai-stylist` хавтсаа найздаа өг (Discord / USB).
-2. Найз **өөр** tool-доо нэмээд ажиллуулна (жишээ нь Codex → Claude).
-3. Ижил форматаар гарч байна уу? Skill = **нэг удаа заагаад, хаана ч ижлээр ашиглана**.
+`SKILL.md`-г нээгээд хар:
 
-**GitHub-ийн шилдэг skill-үүд** · 7 мин — багш нээж үзүүлнэ
+```markdown
+---
+name: ai-stylist                  ← нэр (дуудахдаа)
+description: Нүүрний зурагнаас... ← ХЭЗЭЭ ашиглахыг агент үүгээр шийднэ
+---
+# AI стилист
+## Алхам ...                      ← ЮУ хийх
+## Дүрэм ...                      ← юуг бүү хий
+```
+
+| Tool | Хаана хадгалагдах |
+| ---- | ----------------- |
+| ChatGPT / Codex | Агентаас асуу — компьютер дээрх `skills` хавтас |
+| Claude | Account-д. **Download** → `.skill` файл (zip) |
+| Antigravity | Төслийн `.agents/skills/<нэр>/` |
+
+Нэг файл засвал skill шинэчлэгдэнэ: `description`-д `"үс", "өнгө" гэж бичихэд ашигла` гэж нэмээд турш.
+
+**B. Хуваалцах** · 3 мин — _заавал биш_
+
+Skill бол нээлттэй стандарт ([agentskills.io](https://agentskills.io)) — Claude, ChatGPT / Codex, Antigravity бүгд уншдаг.
+
+1. `ai-stylist` хавтсаа zip болгоод найздаа өг (Discord / USB).
+2. Найз өөрийн tool-доо нэмнэ: Claude → **Upload Skill**, ChatGPT / Codex → хавсаргаад `Үүнийг skill болгож суулга`, Antigravity → `.agents/skills/`-д хуулна.
+3. Ижил форматаар гарч байна уу?
+
+**C. GitHub-ийн шилдэг skill-үүд** · 7 мин — багш нээж үзүүлнэ
 
 | Repo | Юу байдаг | Сонирхолтой skill |
 | ---- | --------- | ----------------- |
