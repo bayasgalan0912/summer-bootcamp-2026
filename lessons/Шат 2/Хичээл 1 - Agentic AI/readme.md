@@ -8,11 +8,11 @@
 | - | ----- | ----- | ------- |
 | 1 | AI-ийн бүтээлүүд | — | 5 мин |
 | 2 | Чатбот vs Агент | Desktop | 10 мин |
-| 3 | Setup: ChatGPT desktop + Chrome | Desktop | 15 мин |
+| 3 | Setup: ChatGPT desktop, Chrome, Chimege | Хоёулаа | 20 мин |
 | 4 | Дасгал 1: Black Friday deal → `deal-finder` skill | Desktop | 35 мин |
 | 5 | Дасгал 2: Үс засалт 3x3 | Хоёулаа | 25 мин |
 | 6 | Дасгал 3: Өглөөний төлөвлөгөө (schedule) | Хоёулаа | 20 мин |
-| 7 | Дүгнэлт, гэрийн даалгавар | — | 10 мин |
+| 7 | Дүгнэлт, гэрийн даалгавар | — | 5 мин |
 
 > Хэсэг бүр дээр **дарж нээнэ**.
 
@@ -60,7 +60,7 @@ ai-lab хавтсанд "өнөөдөр.md" файл үүсгээд өнөөдр
 </details>
 
 <details>
-<summary><b>3. Setup: ChatGPT desktop + Chrome</b> · 15 мин</summary>
+<summary><b>3. Setup: ChatGPT desktop, Chrome, Chimege</b> · 20 мин</summary>
 
 <br>
 
@@ -91,6 +91,26 @@ ai-lab хавтсанд "өнөөдөр.md" файл үүсгээд өнөөдр
 | `@Browser` | Үгүй | Энгийн вэб хайлт |
 
 `@Chrome` таны account-аар үйлдэл хийж чадна → prompt-доо **"юу ч бүү өөрчил"** гэж бич.
+
+</details>
+
+**Монголоор дуугаар prompt бичих (Chimege)** · 5 мин — бичихээс 3 дахин хурдан.
+
+1. Утсандаа **Chimege Keyboard** суулга: [App Store](https://apps.apple.com/us/app/id1521445021) · Play-д `Chimege` гэж хай.
+2. Settings → Keyboard → Chimege нэмж, **Full Access** зөвшөөр.
+3. Утасны ChatGPT-г компьютертэйгээ **нэг account**-аар нээ → Chimege → микрофон дараад ярь:
+
+```text
+ai-lab хавтсанд "chimege.md" үүсгээд "Сайн уу" гэж бич.
+```
+
+4. Компьютерийн ChatGPT-д ч гарч ирэв үү? Дасгалуудын prompt-ыг цаашид дуугаар бичиж болно.
+
+<details>
+<summary>Тайлбар</summary>
+
+- Нэг удаад 1 минут хүртэл ярина. Илгээхээсээ өмнө текстээ уншаад зас.
+- Англи нэр томъёог (skill, Chrome) гараар бичих нь найдвартай.
 
 </details>
 
@@ -234,7 +254,7 @@ AI нүүрийг "гоёжуулах" хандлагатай. `[Face Identity -
 </details>
 
 <details>
-<summary><b>7. Дүгнэлт, гэрийн даалгавар</b> · 10 мин</summary>
+<summary><b>7. Дүгнэлт, гэрийн даалгавар</b> · 5 мин</summary>
 
 <br>
 
