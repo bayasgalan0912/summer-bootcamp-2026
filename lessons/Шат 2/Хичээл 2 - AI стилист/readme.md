@@ -220,7 +220,7 @@ Skill бол нээлттэй стандарт ([agentskills.io](https://agentsk
 
 <br>
 
-Free tier-д хязгаар бий — санаа бүр **бага зардалтай** байхаар бодсон. Schedule, plugin-ийг **Desktop**-оос тохируулна — мэдэгдэл нь утсанд ирнэ.
+Free tier-д хязгаар бий — санаа бүр **бага зардалтай** байхаар бодсон. Schedule, plugin-ийг **утаснаас ч** тохируулж болно. `deal-finder` skill ашигладаг санаа — Desktop.
 
 <details>
 <summary>Token хэмнэх 5 дүрэм</summary>
@@ -263,7 +263,7 @@ Schedule · 7 хоногт 1:
 </details>
 
 <details>
-<summary>3. Миний сонирхлын мэдээ · Desktop</summary>
+<summary>3. Миний сонирхлын мэдээ · Хоёулаа</summary>
 
 Schedule · 7 хоногт 1 (Ням орой):
 
@@ -288,7 +288,7 @@ deal-finder-ээр хамгийн хямд үнийг ол → хэдэн ₮ д
 </details>
 
 <details>
-<summary>5. Долоо хоногийн хичээлийн төлөвлөгч · Desktop</summary>
+<summary>5. Долоо хоногийн хичээлийн төлөвлөгч · Хоёулаа</summary>
 
 Schedule · Ням 20:00:
 
@@ -300,7 +300,7 @@ Calendar-аас ирэх 7 хоногийн хичээл, шалгалт, даа
 </details>
 
 <details>
-<summary>6. Англи хэлний өдрийн 3 үг · Desktop</summary>
+<summary>6. Англи хэлний өдрийн 3 үг · Хоёулаа</summary>
 
 Schedule · өдөр бүр (маш богино тул бага зардалтай):
 
@@ -312,7 +312,7 @@ Schedule · өдөр бүр (маш богино тул бага зардалт�
 </details>
 
 <details>
-<summary>7. 30 хоногийн сорилт · Desktop</summary>
+<summary>7. 30 хоногийн сорилт · Хоёулаа</summary>
 
 Нэг удаа тохируулна → schedule өдөр бүр 1 мөр сануулга:
 
