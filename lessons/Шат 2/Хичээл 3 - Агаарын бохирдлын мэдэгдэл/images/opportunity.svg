@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <rect width="960" height="380" fill="#ffffff"/>
+  <text x="480" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#111827">Өмнөх дундаж сурагч vs чи</text>
+  <rect x="40" y="80" width="420" height="260" rx="16" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="250" y="122" text-anchor="middle" font-size="22" font-weight="700" fill="#374151">Өмнөх дундаж сурагч</text>
+  <text x="250" y="180" text-anchor="middle" font-size="20" fill="#374151">Хэлснийг л хийнэ</text>
+  <text x="250" y="222" text-anchor="middle" font-size="20" fill="#374151">Кодыг их сургуульд анх харна</text>
+  <text x="250" y="264" text-anchor="middle" font-size="20" fill="#374151">Тэтгэлэг, тэмцээн мэдэхгүй</text>
+  <text x="250" y="312" text-anchor="middle" font-size="16" fill="#6B7280">Зөвлөгчгүй, урсгалаараа</text>
+  <rect x="500" y="80" width="420" height="260" rx="16" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="710" y="122" text-anchor="middle" font-size="22" font-weight="700" fill="#4F46E5">Чи — одоо</text>
+  <text x="710" y="180" text-anchor="middle" font-size="20" fill="#1F2937">10–15 настайдаа код + AI</text>
+  <text x="710" y="222" text-anchor="middle" font-size="20" fill="#1F2937">Апп-аа 1 цагт бүтээнэ</text>
+  <text x="710" y="264" text-anchor="middle" font-size="20" fill="#1F2937">Зөвлөгчтэй</text>
+  <text x="710" y="312" text-anchor="middle" font-size="16" font-weight="700" fill="#10B981">Эрт эхлэл = их сургууль, тэтгэлэг, ажилд түрүүлнэ</text>
+</svg>

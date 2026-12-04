@@ -1,4 +1,4 @@
-# Агаарын апп — AI Studio Build prompt
+# Агаарын бохирдлын мэдэгдэл — AI Studio Build prompt
 
 Доорхыг бүтнээр нь хуулж **Build**-д өг.
 

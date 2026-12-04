@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" font-family="Inter, 'Segoe UI', Arial, sans-serif">
   <rect width="960" height="360" fill="#ffffff"/>
-  <text x="480" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#111827">Шийдэл чинь юу өгөх вэ? (дор хаяж 1)</text>
+  <text x="480" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#111827">Хэрэгтэй асуудал = шийдэл нь дор хаяж 1-ийг хийнэ</text>
   <g font-size="22" font-weight="700" text-anchor="middle">
     <rect x="40" y="80" width="200" height="200" rx="16" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
     <text x="140" y="165" fill="#4F46E5">Цаг</text><text x="140" y="197" fill="#4F46E5">хэмнэх</text>
@@ -11,5 +11,5 @@
     <rect x="730" y="80" width="200" height="200" rx="16" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
     <text x="830" y="165" fill="#C2410C">Орлого</text><text x="830" y="197" fill="#C2410C">нэмэх</text>
   </g>
-  <text x="480" y="325" text-anchor="middle" font-size="18" fill="#6B7280">Аль нь ч биш бол — хүмүүс хэрэглэхгүй, мөнгө төлөхгүй</text>
+  <text x="480" y="325" text-anchor="middle" font-size="18" fill="#6B7280">Тэгвэл үнэ цэнэтэй — давхар орлого олох боломжтой</text>
 </svg>
