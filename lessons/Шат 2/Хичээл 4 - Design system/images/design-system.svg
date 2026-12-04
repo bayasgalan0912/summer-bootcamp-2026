@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <rect width="960" height="380" fill="#ffffff"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9CA3AF"/></marker></defs>
+  <text x="480" y="40" text-anchor="middle" font-size="26" font-weight="700" fill="#111827">Нэг дүрэм → бүх бүтээгдэхүүн</text>
+  <g text-anchor="middle">
+    <rect x="30" y="130" width="200" height="140" rx="16" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/>
+    <text x="130" y="190" font-size="20" font-weight="700" fill="#374151">Screenshot</text>
+    <text x="130" y="220" font-size="16" fill="#6B7280">Dribbble</text>
+    <rect x="300" y="110" width="220" height="180" rx="16" fill="#EEF2FF" stroke="#4F46E5" stroke-width="3"/>
+    <text x="410" y="160" font-size="22" font-weight="700" fill="#4F46E5">DESIGN.md</text>
+    <text x="410" y="195" font-size="16" fill="#374151">Өнгө</text>
+    <text x="410" y="220" font-size="16" fill="#374151">Үсэг · Зай</text>
+    <text x="410" y="245" font-size="16" fill="#374151">Товч · Карт</text>
+    <rect x="610" y="70" width="320" height="70" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+    <text x="770" y="113" font-size="20" font-weight="700" fill="#047857">Вэб сайт</text>
+    <rect x="610" y="165" width="320" height="70" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+    <text x="770" y="208" font-size="20" font-weight="700" fill="#047857">Утасны апп</text>
+    <rect x="610" y="260" width="320" height="70" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+    <text x="770" y="303" font-size="20" font-weight="700" fill="#047857">Постер, сурталчилгаа</text>
+  </g>
+  <g stroke="#9CA3AF" stroke-width="3" marker-end="url(#a)" fill="none">
+    <line x1="232" y1="200" x2="292" y2="200"/>
+    <line x1="522" y1="180" x2="602" y2="108"/><line x1="522" y1="200" x2="602" y2="200"/><line x1="522" y1="220" x2="602" y2="292"/>
+  </g>
+</svg>

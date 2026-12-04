@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <rect width="960" height="380" fill="#ffffff"/>
+  <text x="480" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#111827">Апп бүтээх: урьд ба одоо</text>
+  <rect x="40" y="80" width="420" height="260" rx="16" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="250" y="122" text-anchor="middle" font-size="22" font-weight="700" fill="#374151">Урьд</text>
+  <text x="250" y="180" text-anchor="middle" font-size="20" fill="#374151">5–10 хүний баг</text>
+  <text x="250" y="222" text-anchor="middle" font-size="20" fill="#374151">3–6 сар</text>
+  <text x="250" y="264" text-anchor="middle" font-size="20" fill="#374151">Их мөнгө</text>
+  <text x="250" y="312" text-anchor="middle" font-size="16" fill="#6B7280">Зөвхөн том компани</text>
+  <rect x="500" y="80" width="420" height="260" rx="16" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="710" y="122" text-anchor="middle" font-size="22" font-weight="700" fill="#4F46E5">Одоо</text>
+  <text x="710" y="180" text-anchor="middle" font-size="20" fill="#1F2937">Чи + AI</text>
+  <text x="710" y="222" text-anchor="middle" font-size="20" fill="#1F2937">1 цаг</text>
+  <text x="710" y="264" text-anchor="middle" font-size="20" fill="#1F2937">Үнэгүй</text>
+  <text x="710" y="312" text-anchor="middle" font-size="16" font-weight="700" fill="#10B981">Ялгах зүйл: санаа + асуудал шийдэх чадвар</text>
+</svg>
