@@ -4,16 +4,16 @@
 
 | Хичээл | Сэдэв |
 | ------ | ----- |
-| [1](lessons/Хичээл%201) | Өөрийн тухай вэб хуудас (HTML, CSS) |
-| [2](lessons/Хичээл%202) | VSCode товчлол, div, class, id, бичлэг |
-| [3](lessons/Хичээл%203) | Холбоос (a), код бөглөлт, Flexbox |
-| [4](lessons/Хичээл%204) | Flexbox — тоглоом, хуудас цэгцлэх |
-| [5](lessons/Хичээл%205) | YouTube нүүрийг хоосноос бүтээх, хуудсаа холбож Netlify-д гаргах |
-| [6](lessons/Хичээл%206) | HTML, CSS давтлага — 3 хуудсаа сайжруулах |
-| [7](lessons/Хичээл%207) | Google AI Studio — өөрийн сайтаа portfolio болгох |
+| [1](lessons/Хичээл%201%20-%20HTML%20танилцуулга) | Өөрийн тухай вэб хуудас (HTML, CSS) |
+| [2](lessons/Хичээл%202%20-%20div%2C%20class%2C%20id) | VSCode товчлол, div, class, id, бичлэг |
+| [3](lessons/Хичээл%203%20-%20Холбоос%2C%20Flexbox) | Холбоос (a), код бөглөлт, Flexbox |
+| [4](lessons/Хичээл%204%20-%20Flexbox) | Flexbox — тоглоом, хуудас цэгцлэх |
+| [5](lessons/Хичээл%205%20-%20YouTube%20нүүр) | YouTube нүүрийг хоосноос бүтээх, хуудсаа холбож Netlify-д гаргах |
+| [6](lessons/Хичээл%206%20-%20HTML%20CSS%20давтлага) | HTML, CSS давтлага — 3 хуудсаа сайжруулах |
+| [7](lessons/Хичээл%207%20-%20AI%20Studio%20portfolio) | Google AI Studio — өөрийн сайтаа portfolio болгох |
 | [8](lessons/Хичээл%208%20-%20JS%20basic) | JavaScript танилцуулга: console.log, блок схем, хувьсагч · Code Battle |
 | [9](lessons/Хичээл%209%20-%20JS%20if-else) | JavaScript: нөхцөл if/else · Debug Battle |
-| [10](lessons/Хичээл%2010) | JavaScript: давталт for/while · Build Battle |
+| [10](lessons/Хичээл%2010%20-%20For%20давталт) | JavaScript: давталт for/while · Build Battle |
 | [11](lessons/Хичээл%2011%20-%20Массив) | JavaScript: массив + for + if |
 | [12](lessons/Хичээл%2012%20-%20Copilot%20UI) | Copilot Agent — JS бодлогуудаа апп болгож Netlify-д гаргах |
 | [13](lessons/Хичээл%2013%20-%20Anime%20Guess) | Anime Guess: JSON дата, 3 горим, Firestore leaderboard |
