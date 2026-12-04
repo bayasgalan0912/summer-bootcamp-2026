@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <rect width="960" height="470" fill="#ffffff"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker></defs>
+  <text x="480" y="38" text-anchor="middle" font-size="26" font-weight="700" fill="#111827">Агаарын бохирдлын мэдэгдэл — infrastructure</text>
+  <g text-anchor="middle">
+    <rect x="30" y="80" width="200" height="110" rx="14" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/>
+    <text x="130" y="122" font-size="19" font-weight="700" fill="#374151">1. Дата</text>
+    <text x="130" y="150" font-size="15" fill="#4B5563">Хэмжих станцууд</text>
+    <text x="130" y="172" font-size="15" fill="#4B5563">aqicn.org API</text>
+    <rect x="290" y="80" width="200" height="110" rx="14" fill="#EEF2FF" stroke="#4F46E5" stroke-width="3"/>
+    <text x="390" y="122" font-size="19" font-weight="700" fill="#4F46E5">2. Вэб апп</text>
+    <text x="390" y="150" font-size="15" fill="#4B5563">AI Studio</text>
+    <text x="390" y="172" font-size="15" fill="#4B5563">Газрын зураг, зөвлөгөө</text>
+    <rect x="550" y="80" width="190" height="110" rx="14" fill="#EEF2FF" stroke="#4F46E5" stroke-width="3"/>
+    <text x="645" y="122" font-size="19" font-weight="700" fill="#4F46E5">3. Хэрэглэгч</text>
+    <text x="645" y="150" font-size="15" fill="#4B5563">Гэр бүл, хүүхэд,</text>
+    <text x="645" y="172" font-size="15" fill="#4B5563">ахмад настан</text>
+    <rect x="290" y="230" width="200" height="60" rx="14" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+    <text x="390" y="266" font-size="17" font-weight="700" fill="#4F46E5">DESIGN.md</text>
+    <rect x="30" y="345" width="200" height="90" rx="14" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="7 6"/>
+    <text x="130" y="383" font-size="17" font-weight="700" fill="#4B5563">Сервер</text>
+    <text x="130" y="408" font-size="14" fill="#6B7280">Цаг тутам дата татна</text>
+    <rect x="260" y="345" width="200" height="90" rx="14" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="7 6"/>
+    <text x="360" y="383" font-size="17" font-weight="700" fill="#4B5563">Database</text>
+    <text x="360" y="408" font-size="14" fill="#6B7280">Түүх, хэрэглэгч, бараа</text>
+    <rect x="490" y="345" width="200" height="90" rx="14" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="7 6"/>
+    <text x="590" y="383" font-size="17" font-weight="700" fill="#4B5563">Утасны апп</text>
+    <text x="590" y="408" font-size="14" fill="#6B7280">Location, push мэдэгдэл</text>
+    <rect x="720" y="345" width="210" height="90" rx="14" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="7 6"/>
+    <text x="825" y="383" font-size="17" font-weight="700" fill="#4B5563">Орлого</text>
+    <text x="825" y="408" font-size="14" fill="#6B7280">Бараа санал, зар</text>
+  </g>
+  <g stroke="#6B7280" stroke-width="3" marker-end="url(#a)">
+    <line x1="232" y1="135" x2="283" y2="135"/><line x1="492" y1="135" x2="543" y2="135"/>
+    <line x1="390" y1="228" x2="390" y2="198"/>
+  </g>
+  <text x="780" y="128" font-size="18" font-weight="700" fill="#10B981">Өнөөдөр</text>
+  <text x="780" y="152" font-size="14" fill="#6B7280">Багштай хамт</text>
+  <line x1="30" y1="315" x2="930" y2="315" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="30" y="337" font-size="15" font-weight="700" fill="#6B7280">Дараа (тасархай) — модуль B, утасны апп</text>
+</svg>

@@ -9,7 +9,7 @@ Dribbble screenshot-оо Gemini / ChatGPT / Claude-д хавсаргаад до�
 Бүтэц:
 # DESIGN.md — [апп-ын нэр]
 ## 1. Сэтгэгдэл — 3 үг (жишээ: цэвэр, найрсаг, итгэлтэй)
-## 2. Өнгө — primary, secondary, background, surface, text, muted + 4 төлөвийн өнгө (сайн / дунд / муу / маш муу), hex кодтой
+## 2. Өнгө — primary, secondary, background, surface, text, muted + агаарын 6 түвшний өнгө (сайн → аюултай), hex кодтой
 ## 3. Үсэг — font, гарчиг / текст / жижиг текстийн хэмжээ, жин
 ## 4. Зай, булан — spacing (4, 8, 16, 24, 32), border-radius
 ## 5. Компонент — товч, карт, том тоо (metric), график, navigation bar: тус бүрийг 1–2 мөрөөр
