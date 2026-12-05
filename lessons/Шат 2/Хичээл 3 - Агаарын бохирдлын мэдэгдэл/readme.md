@@ -222,6 +222,8 @@ flowchart LR
 
 **Өнөөдрийн гол зорилго:** апп-ын 4 гол дэлгэцийн загварыг Stitch-д **эцэслээд** AI Studio-д оруулах.
 
+Слайд: [Google Stitch](https://notebooklm.link.google/QBCWDWKIdepP)
+
 **Утас:**
 
 <img src="images/screens.png" width="900">
