@@ -4,7 +4,7 @@
 
 120 мин · Хүүхэд + Adult хамт · Өмнөх: [Хичээл 2](../Хичээл%202%20-%20AI%20стилист) (Claude, `ai-stylist` skill, гэр бүлийн туслах)
 
-Слайд: [Google Stitch](https://notebooklm.link.google/QBCWDWKIdepP)
+Слайд: [Google Stitch](https://notebooklm.link.google/QBCWDWKIdepP) · Kahoot: [2-2 AI Claude skill](https://create.kahoot.it/details/2-2-ai-claude-skill/3adae55b-2db5-4aba-a7e3-f455e3a7e6e3)
 
 | #   | Хэсэг                                       | Хаана   | Хугацаа |
 | --- | ------------------------------------------- | ------- | ------- |
