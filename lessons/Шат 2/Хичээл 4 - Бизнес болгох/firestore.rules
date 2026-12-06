@@ -1,0 +1,26 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Админ = зөвхөн энэ UID (Firebase → Authentication → Users-ээс хуул)
+    function isAdmin() {
+      return request.auth != null && request.auth.uid in ['ЭНД_UID'];
+    }
+
+    // Сервер (Admin SDK) Rules-ийг алгасна — эдгээрт зөвхөн сервер бичнэ
+    match /cache/{id}    { allow read: if true; allow write: if false; }
+    match /readings/{id} { allow read: if true; allow write: if false; }
+    match /insights/{id} { allow read: if true; allow write: if false; }
+
+    match /ads/{id} {
+      allow read: if resource.data.active == true || isAdmin();
+      allow create: if isAdmin()
+        && request.resource.data.views == 0
+        && request.resource.data.clicks == 0;
+      // Админ зарыг засна, гэхдээ тоолуурт хүрэхгүй
+      allow update: if isAdmin()
+        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['views', 'clicks']);
+      allow delete: if false;
+    }
+  }
+}

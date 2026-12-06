@@ -9,13 +9,14 @@
 | #   | Хэсэг                                       | Хаана   | Хугацаа |
 | --- | ------------------------------------------- | ------- | ------- |
 | 0   | Гэр бүлийн туслах ажиллав уу?               | —       | 5 мин   |
-| 1   | Сурагчдын боломж: өмнө нь ба одоо           | —       | 15 мин  |
+| 1   | Сурагчдын боломж: өмнө нь ба одоо           | —       | 10 мин  |
 | 2   | Бизнес гэж юу вэ?                           | —       | 10 мин  |
-| 3   | Ангийн төсөл: асуудал, хэрэглэгч, боломжууд | —       | 15 мин  |
+| 3   | Ангийн төсөл: асуудал, хэрэглэгч, боломжууд | —       | 10 мин  |
 | 4   | Infrastructure                              | —       | 10 мин  |
 | 5   | Дасгал 1: Stitch — 4 дэлгэцээ эцэслэх       | Desktop | 25 мин  |
-| 6   | Дасгал 2: Багштайгаа хамт бүтээх            | Desktop | 30 мин  |
-| 7   | Дүгнэлт, гэрийн даалгавар                   | —       | 10 мин  |
+| 6   | Дасгал 2: Багштайгаа хамт бүтээх            | Desktop | 25 мин  |
+| 7   | Дасгал 3: Vercel-д байршуулах               | Desktop | 15 мин  |
+| 8   | Дүгнэлт, гэрийн даалгавар                   | —       | 10 мин  |
 
 > Хэсэг бүр дээр **дарж нээнэ**. Маргааш (Хичээл 4): апп-аа **бизнес** болгоно.
 
@@ -31,7 +32,7 @@
 </details>
 
 <details>
-<summary><b>1. Сурагчдын боломж: өмнө нь ба одоо</b> · 15 мин</summary>
+<summary><b>1. Сурагчдын боломж: өмнө нь ба одоо</b> · 10 мин</summary>
 
 <br>
 
@@ -87,7 +88,7 @@
 </details>
 
 <details>
-<summary><b>3. Ангийн төсөл: асуудал, хэрэглэгч, боломжууд</b> · 15 мин</summary>
+<summary><b>3. Ангийн төсөл: асуудал, хэрэглэгч, боломжууд</b> · 10 мин</summary>
 
 <br>
 
@@ -206,12 +207,29 @@ flowchart LR
 </details>
 
 <details>
-<summary>Багшид: токен, Google Maps key</summary>
+<summary>Key, токен авах</summary>
 
-1. [aqicn.org/data-platform/token](https://aqicn.org/data-platform/token/)-оос үнэгүй токен ав.
-2. [Google Cloud Console](https://console.cloud.google.com/google/maps-apis) → **Maps JavaScript API** идэвхжүүлж, API key үүсгэ. Billing холбох шаардлагатай, сар бүр үнэгүй хэрэглээ бий.
-3. Key-г **Website restrictions**-оор хязгаарла (`*.aistudio.google.com`, `*.vercel.app` г.м.) — бусад хүн хэрэглэж чадахгүй.
-4. Хоёуланг нь самбарт бич.
+**aqicn токен** (үнэгүй, 2 мин — хүн бүр өөрөө авч болно):
+
+1. [aqicn.org/data-platform/token](https://aqicn.org/data-platform/token/) → email, нэрээ бичээд зөвшөөр.
+2. Email-д ирсэн линк дээр дар → токен дэлгэц дээр гарна. Хуулж хадгал.
+
+**Google Maps key** (billing буюу карт хэрэгтэй — багш эсвэл эцэг эх):
+
+1. [console.cloud.google.com](https://console.cloud.google.com) → шинэ project үүсгэ.
+2. **Billing** → карт холбо. Сар бүр тодорхой хэмжээний үнэгүй хэрэглээтэй; хичээлийн хэрэглээ түүнээс хэтрэхгүй.
+3. **APIs & Services → Library** → `Maps JavaScript API` → **Enable**.
+4. **Credentials → Create credentials → API key**.
+5. Key дээр дарж хязгаарла:
+   - **Application restrictions → Websites:** `https://*.vercel.app/*` + AI Studio preview-ийн хаяг (газрын зураг `RefererNotAllowedMapError` өгвөл browser console-д хаяг нь гарна — түүнийг нэм).
+   - **API restrictions:** зөвхөн `Maps JavaScript API`.
+
+<details>
+<summary>Яагаад хязгаарлах вэ?</summary>
+
+Maps key вэб хуудсанд үргэлж харагддаг — нуух боломжгүй. Хязгаарласан key-г өөр сайт хулгайлж ашиглаж чадахгүй, тиймээс төлбөр гарахгүй.
+
+</details>
 
 </details>
 
@@ -277,7 +295,7 @@ Apple Weather шиг: дэлгэц бүр 1 гол зүйл, бага текст
 </details>
 
 <details>
-<summary><b>6. Дасгал 2: Багштайгаа хамт бүтээх</b> · 30 мин</summary>
+<summary><b>6. Дасгал 2: Багштайгаа хамт бүтээх</b> · 25 мин</summary>
 
 <br>
 
@@ -309,12 +327,61 @@ Apple Weather шиг: дэлгэц бүр 1 гол зүйл, бага текст
 
 </details>
 
-**Adult бонус:** ChatGPT-д schedule — `Өдөр бүр 07:00-д Улаанбаатарын агаарын чанарыг шалгаж, Монгол хэлээр 3 мөрөөр зөвлө.` (утасны мэдэгдэл хүртэлх түр сануулга)
+</details>
+
+<details>
+<summary><b>7. Дасгал 3: Vercel-д байршуулах</b> · 15 мин</summary>
+
+<br>
+
+**Зорилго:** апп-аа хүн бүр утсаараа нээдэг линктэй болгох.
+
+1. Key-ээ кодоос гаргуул — GitHub-д key орох ёсгүй. AI Studio chat:
+
+```text
+Токен, Maps key-г кодоос хас. import.meta.env.VITE_WAQI_TOKEN, import.meta.env.VITE_MAPS_KEY-ээс унш.
+.env.example файлд нэрийг нь (утгагүй) бич.
+```
+
+2. AI Studio → **GitHub** → repo үүсгэж push хий (Шат 1, Хичээл 14).
+3. [vercel.com](https://vercel.com) → **Add New → Project** → repo-гоо **Import**.
+4. **Environment Variables:** `VITE_WAQI_TOKEN`, `VITE_MAPS_KEY` + утгууд → **Deploy**.
+5. `*.vercel.app` линкээ утсан дээр нээж шалга. Газрын зураг гарахгүй бол Maps key-ийн **Websites**-д энэ хаягаа нэм.
+
+<details>
+<summary>Ажиллахгүй байвал</summary>
+
+- Хоосон хуудас: Vercel → **Deployments → Logs**-оос алдаагаа хуулж AI Studio-д өг.
+- Дата гарахгүй: env нэр `VITE_`-ээр эхэлсэн эсэхийг шалга, нэмсний дараа **Redeploy**.
+
+</details>
+
+**Adult бонус — ChatGPT-ээр өглөө бүр мэдээ авах:**
+
+ChatGPT-д сайтын хаягаа өгөхөд **хоосон** харагдаж болно: апп JavaScript-ээр зурагддаг, ChatGPT тэрийг ажиллуулдаггүй. Scrape хийхийн оронд **API** гарга:
+
+1. AI Studio chat:
+
+```text
+Vercel serverless function api/today.js нэм. WAQI-аас Улаанбаатарын станцуудыг татаж (токен: process.env.WAQI_TOKEN),
+дундаж AQI, түвшин, хамгийн бохир 3 станц, 3 зөвлөгөөг Монгол хэлээр энгийн текстээр буцаа.
+```
+
+2. Vercel → Environment Variables → `WAQI_TOKEN` (`VITE_`-гүй — сервер дээр нууц үлдэнэ) → Redeploy.
+3. `https://<сайт>.vercel.app/api/today` нээж шалга.
+4. ChatGPT-д schedule:
+
+```text
+Өдөр бүр 07:00-д https://<сайт>.vercel.app/api/today хаягийг нээж уншаад
+Монгол хэлээр 3 мөрөөр хэл: түвшин, хүүхэд гадуур гарч болох уу, юу хийх вэ.
+```
+
+Энэ бол infrastructure-ийн анхны **сервер** — токен нуугдаж, ChatGPT ч, утасны апп ч нэг API-аас уншина.
 
 </details>
 
 <details>
-<summary><b>7. Дүгнэлт, гэрийн даалгавар</b> · 10 мин</summary>
+<summary><b>8. Дүгнэлт, гэрийн даалгавар</b> · 10 мин</summary>
 
 <br>
 
@@ -324,6 +391,7 @@ Apple Weather шиг: дэлгэц бүр 1 гол зүйл, бага текст
 | 4 үнэ цэнэ     | Цаг, мөнгө хэмнэх, зардал бууруулах, орлого нэмэх                                         |
 | Infrastructure | Дата → апп → хэрэглэгч; ард нь сервер, database, мэдэгдэл                                 |
 | Stitch         | Screenshot + prompt → дизайн → нэг товчоор AI Studio-д                                    |
+| Vercel + env   | Апп-д линк; key-г кодонд биш, Environment Variables-д                                     |
 | `DESIGN.md`    | Дизайны дүрмийн файл → постер, landing page, утасны апп ижил харагдана                    |
 | AI = хурд      | Бүтээхэд нас, жил хэрэггүй — **бүтээлч сэтгэлгээ, асуудал шийдэх чадвар** л чамайг ялгана |
 
@@ -331,7 +399,7 @@ Apple Weather шиг: дэлгэц бүр 1 гол зүйл, бага текст
 
 | #   | Даалгавар                                                                     | Хаана  |
 | --- | ----------------------------------------------------------------------------- | ------ |
-| 1   | Апп-аа ээж аав, өвөө эмээдээ үзүүлж "юу дутуу байна?" гэж асуу — хариуг бич   | Mobile |
+| 1   | Vercel линкээ найз, гэр бүлдээ илгээ                                          | Mobile |
 | 2   | Ээж аавдаа: "Өдөр тутамд юу хамгийн их цаг / мөнгө үрдэг вэ?" — 3 асуудал бич | —      |
 | 3   | Stitch-д 4 дэлгэцээ (утас + вэб) эцэслээд AI Studio-д дахин export хий        | Desktop |
 | 4   | Дизайнаасаа `DESIGN.md` гарга (5-р хэсэг) — маргааш постерт хэрэгтэй          | —      |
