@@ -104,6 +104,13 @@ flowchart LR
 <details>
 <summary>Ажиллахгүй байвал</summary>
 
+- AI Studio **service account / `FIREBASE_SERVICE_ACCOUNT`** нэхвэл chat-д:
+
+  ```text
+  firebase-admin, service account бүү ашигла — хас. Сервер талд ч энгийн firebase SDK-аар
+  initializeApp(firebaseConfig) хийж Firestore-д бич. Хамгаалалтыг Firestore Rules хийнэ.
+  ```
+
 - `PERMISSION_DENIED`: Rules Publish хийсэн эсэх, талбарын нэр prompt-той яг ижил эсэхийг шалга.
 - Vercel → **Logs**-ийн алдааг AI Studio-д хуулж өг.
 
