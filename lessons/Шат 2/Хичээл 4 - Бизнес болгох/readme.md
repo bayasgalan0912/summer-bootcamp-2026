@@ -82,8 +82,8 @@ flowchart LR
 **Зорилго:** дата татах, хадгалахыг сервер рүү шилжүүлэх (data ingestion) — токен нуугдаж, түүх хуримтлагдана.
 
 1. **Firebase** → project (Шат 1, Хичээл 13-ынх эсвэл шинэ) → **Firestore** идэвхтэй эсэхийг шалга.
-2. **Project settings → Service accounts → Generate new private key** → JSON файл татагдана.
-3. Vercel → **Environment Variables:** `FIREBASE_SERVICE_ACCOUNT` (JSON-ийн бүх агуулга), `WAQI_TOKEN`.
+2. [firestore.rules](firestore.rules)-ийг Firebase → **Firestore → Rules**-д хуулж **Publish** (`ЭНД_UID`-г Дасгал 4-т солино).
+3. Vercel → **Environment Variables:** `WAQI_TOKEN`.
 4. AI Studio chat-д [prompts/ingestion.md](prompts/ingestion.md)-г өг → GitHub push → Vercel.
 5. **Шалга:** `https://<сайт>.vercel.app/api/air` JSON буцаана уу? Firestore-д `cache`, `readings` гарч ирэв үү?
 
@@ -104,9 +104,8 @@ flowchart LR
 <details>
 <summary>Ажиллахгүй байвал</summary>
 
-- `FIREBASE_SERVICE_ACCOUNT` алдаа: JSON-ийг бүтнээр нь (`{`-ээс `}` хүртэл) хуулсан эсэх, Redeploy хийсэн эсэх.
+- `PERMISSION_DENIED`: Rules Publish хийсэн эсэх, талбарын нэр prompt-той яг ижил эсэхийг шалга.
 - Vercel → **Logs**-ийн алдааг AI Studio-д хуулж өг.
-- Service account JSON = **бүх эрхтэй түлхүүр**. GitHub-д, chat-д бүү оруул — зөвхөн Vercel env.
 
 </details>
 
@@ -169,9 +168,9 @@ flowchart LR
 5. **Шалга:** зар харагдав уу? Дарахад постер / сайт руу шилжив үү? Firestore-д `views`, `clicks` нэмэгдэв үү?
 
 <details>
-<summary>Яагаад сервер тоолдог вэ?</summary>
+<summary>Тоо хэр итгэлтэй вэ?</summary>
 
-Апп Firestore-д шууд `clicks + 1` бичдэг бол хэн ч console-оос 1000 click нэмж чадна — хамтрагч хуурагдана. Сервер л тоолбол тоо **итгэлтэй**.
+Rules нэг удаад зөвхөн **+1** зөвшөөрнө — гэхдээ хэн нэгэн олон дахин дуудвал тоо өснө. Сурах, эхний хамтрагчид хангалттай. Бодит мөнгө орж ирэхээр серверийн түлхүүр (service account)-тэй болгож, тоолуурыг зөвхөн сервер өөрчилдөг болгоно.
 
 </details>
 

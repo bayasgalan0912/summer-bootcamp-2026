@@ -2,24 +2,53 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // Админ = зөвхөн энэ UID (Firebase → Authentication → Users-ээс хуул)
+    // Админ = зөвхөн энэ UID (Firebase → Authentication → Users-ээс хуул, Дасгал 4)
     function isAdmin() {
       return request.auth != null && request.auth.uid in ['ЭНД_UID'];
     }
 
-    // Сервер (Admin SDK) Rules-ийг алгасна — эдгээрт зөвхөн сервер бичнэ
-    match /cache/{id}    { allow read: if true; allow write: if false; }
-    match /readings/{id} { allow read: if true; allow write: if false; }
-    match /insights/{id} { allow read: if true; allow write: if false; }
+    // Сервер (api/air) энгийн SDK-аар бичнэ — Rules хэлбэрийг нь шалгана.
+    // Хэн ч бичиж болох тул: зөвхөн зөв талбар, цаг = серверийн цаг, 5 минутад 1 удаа.
+    match /cache/{id} {
+      allow read: if true;
+      allow write: if request.resource.data.keys().hasOnly(['stations', 'avgAqi', 'level', 'updatedAt'])
+        && request.resource.data.avgAqi is number
+        && request.resource.data.updatedAt == request.time
+        && (resource == null || request.time > resource.data.updatedAt + duration.value(5, 'm'));
+    }
+
+    // Түүх: нэмэхээс өөр юу ч болохгүй
+    match /readings/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['avgAqi', 'level', 'stationCount', 'at'])
+        && request.resource.data.avgAqi is number
+        && request.resource.data.avgAqi >= 0 && request.resource.data.avgAqi <= 1000
+        && request.resource.data.at == request.time;
+      allow update, delete: if false;
+    }
+
+    // AI тайлбар: нэг удаа үүснэ, дарж бичихгүй
+    match /insights/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['text', 'level', 'createdAt'])
+        && request.resource.data.text is string && request.resource.data.text.size() <= 500
+        && request.resource.data.createdAt == request.time;
+      allow update, delete: if false;
+    }
 
     match /ads/{id} {
       allow read: if resource.data.active == true || isAdmin();
       allow create: if isAdmin()
         && request.resource.data.views == 0
         && request.resource.data.clicks == 0;
-      // Админ зарыг засна, гэхдээ тоолуурт хүрэхгүй
-      allow update: if isAdmin()
-        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['views', 'clicks']);
+      allow update: if
+        // Админ зарыг засна, тоолуурт хүрэхгүй
+        (isAdmin() && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['views', 'clicks']))
+        // Бусад: зөвхөн views эсвэл clicks-ийг яг +1
+        || (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['views'])
+            && request.resource.data.views == resource.data.views + 1)
+        || (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['clicks'])
+            && request.resource.data.clicks == resource.data.clicks + 1);
       allow delete: if false;
     }
   }

@@ -10,9 +10,8 @@ Firestore ads/{id}: { partner, title, image (постерын URL), link, levels
 - Карт харагдахад нэг session-д 1 удаа: /api/track?ad=ID&type=view
 - Дарахад: /api/click?ad=ID руу шилжинэ.
 
-Vercel functions (Firebase Admin SDK, process.env.FIREBASE_SERVICE_ACCOUNT):
-- api/track.js — ads/{ID}.views-ийг increment(1).
+Vercel functions (api/_firebase.js — энгийн Firebase JS SDK):
+- api/track.js — ads/{ID}.views-ийг increment(1). Зөвхөн views талбарыг өөрчил.
 - api/click.js — ads/{ID}.clicks-ийг increment(1), дараа нь link руу (байхгүй бол image руу) 302 redirect.
-
-Тоолуурыг зөвхөн сервер өөрчилнө — апп Firestore-д шууд бичихгүй.
+  Зөвхөн clicks талбарыг өөрчил.
 ```
