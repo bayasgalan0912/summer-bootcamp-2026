@@ -13,6 +13,17 @@
 ---
 
 <details>
+<summary><b>Видео</b></summary>
+
+<br>
+
+[YouTube нүүр — бүтэн flex дасгал](https://youtu.be/ah8_vhv9B4Q) — 1-р алхмын өмнө эсвэл гацвал үз.
+
+</details>
+
+---
+
+<details>
 <summary><b>0. Эхлээд зур — хайрцгуудад хуваах</b></summary>
 
 <br>

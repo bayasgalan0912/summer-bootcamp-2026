@@ -11,6 +11,20 @@
 ---
 
 <details>
+<summary><b>Видео</b></summary>
+
+<br>
+
+| Видео | Хэзээ үзэх |
+| --- | --- |
+| [Flexbox layout](https://youtu.be/TFYeIKxjTCc) | 1–4-р алхмын өмнө |
+| [Flex хайрцаг байрлуулах дасгал](https://youtu.be/eEBJDTk3xnQ) | 5-р алхмын өмнө |
+
+</details>
+
+---
+
+<details>
 <summary><b>1. 3 хайрцаг — flex-ийг ЭЦЭГТ бичнэ</b></summary>
 
 <br>
