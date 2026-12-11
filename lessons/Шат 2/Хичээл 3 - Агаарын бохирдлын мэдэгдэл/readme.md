@@ -136,48 +136,9 @@
 
 **Infrastructure** = апп-ын ард ажилладаг бүх хэсэг ба тэдгээрийн холбоо.
 
-```mermaid
-flowchart LR
-  subgraph D["1. Дата"]
-    A["aqicn.org<br>станцын AQI"]
-    A2["agaar.gov.mn"]
-    W["Цаг агаар"]
-  end
-  subgraph S["2. Сервер"]
-    V["Vercel<br>токен нуух"]
-    F[("Firestore")]
-    G["Gemini<br>тайлбар"]
-  end
-  subgraph P["3. Апп"]
-    WEB["Вэб апп<br>Stitch → AI Studio"]
-    GM["Google Maps"]
-    M["Утасны апп<br>push"]
-    SHOP["Дэлгүүр"]
-  end
-  subgraph U["4. Хэрэглэгч"]
-    H["Гэр бүл"]
-    SCH["Сургууль"]
-  end
+<img src="images/infra-l3.svg" width="560">
 
-  A ==> WEB ==> H
-  GM ==> WEB
-  A2 -.-> V
-  W -.-> V
-  V -.-> F
-  V -.-> G
-  F -.-> WEB
-  G -.-> WEB
-  F -.-> SHOP
-  WEB -.-> M -.-> H
-  WEB -.-> SCH
-
-  classDef today fill:#EEF2FF,stroke:#4F46E5,stroke-width:3px,color:#1E1B4B
-  classDef later fill:#FFFFFF,stroke:#9CA3AF,stroke-dasharray:5 5,color:#6B7280
-  class A,WEB,GM,H today
-  class A2,W,V,F,G,M,SHOP,SCH later
-```
-
-**Тод** — өнөөдөр багштайгаа. **Тасархай** — дараа (модуль B, утасны апп).
+Өнөөдөр сервергүй: апп (**frontend**) WAQI-г токентойгоо шууд дуудна. Маргааш дунд нь **backend** + **database** орно — [Хичээл 4](../Хичээл%204%20-%20Бизнес%20болгох). Figma: [Infrastructure diagram](https://www.figma.com/board/zpFnrezaeyvsCBLeBvTSIt/%D0%A8%D0%B0%D1%82-2-%E2%80%94-%D0%90%D0%B3%D0%B0%D0%B0%D1%80%D1%8B%D0%BD-%D0%B1%D0%BE%D1%85%D0%B8%D1%80%D0%B4%D0%BB%D1%8B%D0%BD-%D0%BC%D1%8D%D0%B4%D1%8D%D0%B3%D0%B4%D1%8D%D0%BB--Infrastructure?node-id=0-1&t=A9N8pzkodkjy3hqM-1)
 
 | Давхарга     | Юу хийдэг                                                  |
 | ------------ | ---------------------------------------------------------- |
@@ -185,8 +146,6 @@ flowchart LR
 | 2. Сервер    | Дата татаж **хадгална**, токен нууна, AI-аар тайлбарлуулна |
 | 3. Апп       | Хүнд **харуулна** — вэб, Google Maps, утас, дэлгүүр        |
 | 4. Хэрэглэгч | **Ашиглана** — гэр бүл, сургууль                           |
-
-Өнөөдөр сервергүй: апп дата шууд татна. Хэрэглэгч олширвол сервер хэрэгтэй болно.
 
 ```mermaid
 flowchart LR

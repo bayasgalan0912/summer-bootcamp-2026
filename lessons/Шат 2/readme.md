@@ -1,6 +1,6 @@
 # Шат 2 — Асуудал шийдэж, бизнес бүтээх
 
-2 сар · Бямба, Ням · 2 цаг · **20 хичээл** (18 + Agentic AI 2 — нэмэгдсэн, тэмдэглэл) · Хүүхэд + Adult хамт (Adult-д бонус даалгавар)
+~3 сар · Бямба, Ням · 2 цаг · **23 хичээл** (анх 18 + Agentic AI 2 + ангийн төсөл 3 — сунгасан) · Хүүхэд + Adult хамт (Adult-д бонус даалгавар)
 
 Шат 1: код, технологи, AI-ийн суурь → вэб сайт, тоглоом.
 Шат 2: **асуудал → шийдэл → хэрэглэгч → мөнгө**. Код бол хэрэгсэл.
@@ -17,11 +17,11 @@
 | Модуль | Хичээл | Үр дүн |
 | ------ | ------ | ------ |
 | 0. Agentic AI | 1–2 | AI агент, skill: `deal-finder`, `ai-stylist` |
-| A. Санаа → Төлөвлөгөө | 3–4 | Ангийн төсөл: **агаарын бохирдлын мэдэгдэл** — апп, `DESIGN.md`, 1 хуудсан бизнес |
-| B. Систем бүтээх | 5–8 | Ажилладаг сайт: каталог, захиалга, админ, төлбөр |
-| C. Сурталчилгаа + Launch | 9–13 | Брэнд, content, automation, анхны бодит борлуулалт |
-| D. Өөрийн төсөл | 14–19 | A → C-г бие даан давтана |
-| Pitch Day | 20 | Эцэг эх, зочдын өмнө pitch |
+| A. Ангийн төсөл | 3–7 | **Агаарын бохирдлын мэдэгдэл**: санаа → вэб + backend → зар, админ → утасны апп → launch |
+| B. Систем бүтээх | 8–11 | Ажилладаг сайт: landing, каталог, захиалга, админ, төлбөр |
+| C. Сурталчилгаа + Launch | 12–16 | Брэнд, content, automation, анхны бодит борлуулалт |
+| D. Өөрийн төсөл | 17–22 | A → C-г бие даан давтана |
+| Pitch Day | 23 | Эцэг эх, зочдын өмнө pitch |
 
 > Модуль бүр дээр **дарж нээнэ**.
 
@@ -40,64 +40,67 @@
 </details>
 
 <details>
-<summary><b>A. Санаа → Төлөвлөгөө</b> · Хичээл 3–4</summary>
+<summary><b>A. Ангийн төсөл: агаарын бохирдлын мэдэгдэл</b> · Хичээл 3–7</summary>
 
 <br>
 
 | # | Сэдэв | AI tool |
 | - | ----- | ------- |
 | 3 | [Бизнес гэж юу вэ](Хичээл%203%20-%20Агаарын%20бохирдлын%20мэдэгдэл): сурагчдын боломж өмнө нь ба одоо, бизнесийн тодорхойлолт + 4 үнэ цэнэ, ангийн төсөл (асуудал, хэрэглэгч, боломжууд), infrastructure (Mermaid), Dribbble → Google Stitch → AI Studio, **агаарын бохирдлын мэдэгдэл** багштай хамт, key авах, Vercel (env) + `api/today` (ChatGPT schedule) | Google Stitch, AI Studio Build, Vercel |
-| 4 | [Апп-аа бизнес болгох](Хичээл%204%20-%20Бизнес%20болгох): data ingestion → Firestore (cache, түүх), AI тайлбар хэмнэлттэй (cache, хямд загвар), хамтрагчийн зар (view / click), админ хэсэг | Gemini API, Firebase, Vercel |
+| 4 | [Апп-аа бизнес болгох](Хичээл%204%20-%20Бизнес%20болгох): frontend / backend / database, data ingestion `api/air` → Firestore (cache, түүх) | Firebase, Vercel |
+| 5 | [Апп-аа бизнес болгох 2](Хичээл%205%20-%20AI%20тайлбар,%20зар,%20админ): cron, AI тайлбар хэмнэлттэй, хамтрагчийн зар (view / click), админ (Хичээл 4-өөс шилжсэн) | Gemini API, Firebase, Vercel |
+| 6 | [Утасны апп](Хичээл%206%20-%20Утасны%20апп): Leaflet газрын зураг, нэг API — олон апп, CORS, Expo Snack → Expo Go | Gemini / ChatGPT / Claude, Expo Go |
+| 7 | [Launch](Хичээл%207%20-%20Launch): OG зураг, Vercel Analytics, мессеж, санал авах форм, анхны 10 хэрэглэгч | Gemini image, Google Forms |
 
 </details>
 
 <details>
-<summary><b>B. Систем бүтээх</b> · Хичээл 5–8</summary>
+<summary><b>B. Систем бүтээх</b> · Хичээл 8–11</summary>
 
 <br>
 
 | # | Сэдэв | AI tool |
 | - | ----- | ------- |
-| 5 | Landing page — AI Studio → GitHub → Vercel | — |
-| 6 | Бүтээгдэхүүн / үйлчилгээний жагсаалт — Firestore | Sheets + Gemini (дата бэлдэх) |
-| 7 | Захиалгын форм → Firestore + Discord / Telegram мэдэгдэл | — |
-| 8 | Админ + төлбөр (банк шилжүүлэг / QPay QR), өртөг, үнэ, ашиг | Sheets-ээр ашиг тооцох |
+| 8 | Landing page + бүтээгдэхүүн / үйлчилгээний жагсаалт — Firestore | Sheets + Gemini (дата бэлдэх) |
+| 9 | Захиалгын форм → Firestore + Discord / Telegram мэдэгдэл | — |
+| 10 | Админ: захиалга удирдах | — |
+| 11 | Төлбөр (банк шилжүүлэг / QPay QR), өртөг, үнэ, ашиг | Sheets-ээр ашиг тооцох |
 
-Эх материал: [Service захиалга](../AI/Service%20захиалга) (7), [Админ хэсэг](../AI/Админ%20хэсэг) (8).
+Эх материал: [Service захиалга](../AI/Service%20захиалга) (9), [Админ хэсэг](../AI/Админ%20хэсэг) (10).
 
 </details>
 
 <details>
-<summary><b>C. Сурталчилгаа + Launch</b> · Хичээл 9–13</summary>
+<summary><b>C. Сурталчилгаа + Launch</b> · Хичээл 12–16</summary>
 
 <br>
 
 | # | Сэдэв | AI tool |
 | - | ----- | ------- |
-| 9 | **AI tool өдөр — сургууль, хичээл** (дадлага) | NotebookLM, Gemini Live, quiz / flashcards |
-| 10 | Брэнд: нэр, лого, өнгө, постер | Gemini image, Canva AI, Claude Skill |
-| 11 | Content: hook, caption, reel / short | CapCut, AI video |
-| 12 | Automation + **Launch**: пост хуваарь, авто хариулт, анхны борлуулалт, хэмжих | Make / n8n, Meta Business Suite |
-| 13 | **AI tool өдөр — ажил, бизнес** (дадлага) | Gamma, Gmail / Calendar AI, Claude |
+| 12 | **AI tool өдөр — сургууль, хичээл** (дадлага) | NotebookLM, Gemini Live, quiz / flashcards |
+| 13 | Брэнд: нэр, лого, өнгө, постер | Gemini image, Claude Skill |
+| 14 | Content: hook, caption, reel / short | CapCut, AI video |
+| 15 | Automation + **Launch**: пост хуваарь, авто хариулт, анхны борлуулалт, хэмжих | Make / n8n, Meta Business Suite |
+| 16 | **AI tool өдөр — ажил, бизнес** (дадлага) | Gamma, Gmail / Calendar AI, Claude |
 
-Эх материал: [NotebookLM](../AI/NotebookLM) (9), [Хичээл 17 adult.md](../Хичээл%2017%20-%20Street%20Fighter%202/adult.md) — Claude Skill, постер (10).
+Эх материал: [NotebookLM](../AI/NotebookLM) (12), [Хичээл 17 adult.md](../Хичээл%2017%20-%20Street%20Fighter%202/adult.md) — Claude Skill, постер (13).
 
 </details>
 
 <details>
-<summary><b>D. Өөрийн төсөл</b> · Хичээл 14–19</summary>
+<summary><b>D. Өөрийн төсөл</b> · Хичээл 17–22</summary>
 
 <br>
 
 | # | Сэдэв |
 | - | ----- |
-| 14 | Баг бүрдүүлэх, санаа сонгох, analysis + төлөвлөгөө (Хичээл 3–4-ийг нэг хичээлд) |
-| 15 | MVP эхлэх |
-| 16 | MVP дуусгах + төлбөр |
-| 17 | Сурталчилгаа + бодит хэрэглэгч |
-| 18 | Тоо баримт, сайжруулах |
-| 19 | Pitch deck (Gamma) + давтлага |
-| 20 | **Pitch Day** — асуудал, шийдэл, хэрэглэгч, орлого |
+| 17 | Баг бүрдүүлэх, санаа сонгох, analysis + төлөвлөгөө (Хичээл 3–4-ийг нэг хичээлд) |
+| 18 | MVP эхлэх |
+| 19 | MVP дуусгах + төлбөр |
+| 20 | Сурталчилгаа + бодит хэрэглэгч |
+| 21 | Тоо баримт, сайжруулах |
+| 22 | Pitch deck (Gamma) + давтлага |
+| 23 | **Pitch Day** — асуудал, шийдэл, хэрэглэгч, орлого |
 
 </details>
 

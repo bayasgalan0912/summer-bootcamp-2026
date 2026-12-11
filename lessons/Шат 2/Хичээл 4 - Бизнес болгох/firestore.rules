@@ -2,7 +2,7 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // Админ = зөвхөн энэ UID (Firebase → Authentication → Users-ээс хуул, Дасгал 4)
+    // Админ = зөвхөн энэ UID (Firebase → Authentication → Users-ээс хуул, Хичээл 5 — Админ)
     function isAdmin() {
       return request.auth != null && request.auth.uid in ['ЭНД_UID'];
     }
