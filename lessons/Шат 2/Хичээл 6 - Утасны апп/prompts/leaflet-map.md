@@ -1,10 +1,10 @@
 # Газрын зураг — Leaflet (OpenStreetMap)
 
-AI Studio chat-д бүтнээр нь өг.
+Google Maps ажиллахгүй үед л (key, billing байхгүй). AI Studio chat-д бүтнээр нь өг.
 
 ```text
-Статик зураг (IMAGES.map) дээр байрлуулсан газрын зургийг жинхэнэ интерактив газрын зургаар соль.
-Leaflet + react-leaflet ашигла. Key хэрэггүй.
+Google Maps-ийг (эсвэл статик зургийг) Leaflet-ээр соль. Leaflet + react-leaflet ашигла. Key хэрэггүй.
+Google Maps-ийн script, MAPS_KEY-ийг кодоос хас.
 
 - Tile: CARTO light (https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png),
   attribution: © OpenStreetMap contributors © CARTO — заавал харуул.

@@ -49,7 +49,7 @@
 | 3 | [Бизнес гэж юу вэ](Хичээл%203%20-%20Агаарын%20бохирдлын%20мэдэгдэл): сурагчдын боломж өмнө нь ба одоо, бизнесийн тодорхойлолт + 4 үнэ цэнэ, ангийн төсөл (асуудал, хэрэглэгч, боломжууд), infrastructure (Mermaid), Dribbble → Google Stitch → AI Studio, **агаарын бохирдлын мэдэгдэл** багштай хамт, key авах, Vercel (env) + `api/today` (ChatGPT schedule) | Google Stitch, AI Studio Build, Vercel |
 | 4 | [Апп-аа бизнес болгох](Хичээл%204%20-%20Бизнес%20болгох): frontend / backend / database, data ingestion `api/air` → Firestore (cache, түүх) | Firebase, Vercel |
 | 5 | [Апп-аа бизнес болгох 2](Хичээл%205%20-%20AI%20тайлбар,%20зар,%20админ): cron, AI тайлбар хэмнэлттэй, хамтрагчийн зар (view / click), админ (Хичээл 4-өөс шилжсэн) | Gemini API, Firebase, Vercel |
-| 6 | [Утасны апп](Хичээл%206%20-%20Утасны%20апп): Leaflet газрын зураг, нэг API — олон апп, CORS, Expo Snack → Expo Go | Gemini / ChatGPT / Claude, Expo Go |
+| 6 | [Утасны апп](Хичээл%206%20-%20Утасны%20апп): нэг API — олон апп, утасны апп хийх 3 зам, `npx create-expo-app` → Expo Go, agent prompt-оор вэбтэй ижил логик (free tier хэмнэлт); нэмэлт: Google Maps ажиллахгүй бол Leaflet | Copilot / Codex / Antigravity, Expo Go |
 | 7 | [Launch](Хичээл%207%20-%20Launch): OG зураг, Vercel Analytics, мессеж, санал авах форм, анхны 10 хэрэглэгч | Gemini image, Google Forms |
 
 </details>
