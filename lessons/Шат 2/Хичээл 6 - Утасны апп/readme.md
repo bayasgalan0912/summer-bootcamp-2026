@@ -10,13 +10,14 @@
 | 1   | Нэг API — олон апп                           | —       | 5 мин   |
 | 2   | Утасны апп хэрхэн хийгддэг вэ?               | —       | 15 мин  |
 | 3   | Дасгал 1: Expo төсөл үүсгэж утсандаа нээх    | Хоёулаа | 20 мин  |
-| 4   | Дасгал 2: Prompt-оор вэб апп-ын логиктой болгох | Хоёулаа | 45 мин  |
-| 5   | Нэмэлт: Google Maps ажиллахгүй бол — Leaflet | Desktop | 10 мин  |
-| 6   | Дүгнэлт, гэрийн даалгавар                    | —       | 10 мин  |
+| 4   | Дасгал 2: Prompt-оор вэб апп-ын логиктой болгох | Хоёулаа | 35 мин  |
+| 5   | Дасгал 3: Бусдад үзүүлэх — EAS Update        | Хоёулаа | 10 мин  |
+| 6   | Нэмэлт: Google Maps ажиллахгүй бол — Leaflet | Desktop | 10 мин  |
+| 7   | Дүгнэлт, гэрийн даалгавар                    | —       | 10 мин  |
 
 > Хэсэг бүр дээр **дарж нээнэ**.
 >
-> **Хичээлээс өмнө:** компьютерт [Node.js LTS](https://nodejs.org) + agent (VSCode Copilot, Codex эсвэл Antigravity) нэвтэрсэн, утсанд **Expo Go** (App Store / Play Store, үнэгүй). Компьютер, утас **нэг Wi-Fi**-д.
+> **Хичээлээс өмнө:** компьютерт [Node.js LTS](https://nodejs.org) + agent (VSCode Copilot, Codex эсвэл Antigravity) нэвтэрсэн, утсанд **Expo Go** (App Store / Play Store, үнэгүй), [expo.dev](https://expo.dev/signup) account (үнэгүй). Компьютер, утас **нэг Wi-Fi**-д.
 
 ---
 
@@ -78,7 +79,7 @@ Browser өөр сайтын API-г уншихыг хаадаг. Backend "хэн 
 | | Expo Go (өнөөдөр) | Жинхэнэ апп |
 | - | ----------------- | ----------- |
 | Суулгах | Expo Go → QR | Play Store / App Store |
-| Компьютер | `npx expo start` асаалттай байх ёстой | Хэрэггүй |
+| Компьютер | Хөгжүүлэхэд `npx expo start`; бусдад `eas update`-ээр — хэрэггүй | Хэрэггүй |
 | Үнэ | Үнэгүй | Google Play $25 нэг удаа, Apple $99 / жил |
 | Хэрхэн | — | `eas build` → `.apk` / `.ipa` |
 
@@ -113,7 +114,7 @@ npx expo start
 
 4. Terminal-д QR гарна. Утсаараа уншуул:
    - **Android:** Expo Go → **Scan QR code**
-   - **iPhone:** Camera апп → гарч ирсэн линк дээр дар
+   - **iPhone:** эхлээд terminal-д `npx expo login`, Expo Go-д (баруун дээд icon) **ижил account**-аар нэвтэр → Camera апп → линк дээр дар
 5. **Шалга:** `App.js`-ийн `Open up App.js...` текстийг өөрийн нэрээр соль → **Ctrl+S** → утсанд 1–2 секундэд солигдов уу?
 
 <details>
@@ -137,6 +138,7 @@ npx expo start
 | `node` танигдахгүй | Node.js LTS суулгаад terminal-аа хааж дахин нээ |
 | PowerShell: `running scripts is disabled` | `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` → Y. Эсвэл Terminal-ын **+** → Command Prompt |
 | QR уншаад удаан ачаалж, алдаа өгнө | Нэг Wi-Fi биш эсвэл сургуулийн Wi-Fi хаасан → `Ctrl+C` → `npx expo start --tunnel`. Эсвэл утасныхаа hotspot-д компьютерээ холбо |
+| iPhone: `You need to be signed in to Expo Go and Expo CLI` | `npx expo login` + Expo Go-д ижил account → **Try Again** |
 | `Project is incompatible with this version of Expo Go` | Store-оос Expo Go-гоо шинэчил |
 | Утсанд өөрчлөлт гарахгүй | Файлаа Save хийсэн үү? Утсаа сэгсэрч → **Reload** |
 
@@ -145,7 +147,7 @@ npx expo start
 </details>
 
 <details>
-<summary><b>4. Дасгал 2: Prompt-оор вэб апп-ын логиктой болгох</b> · 45 мин</summary>
+<summary><b>4. Дасгал 2: Prompt-оор вэб апп-ын логиктой болгох</b> · 35 мин</summary>
 
 <br>
 
@@ -199,12 +201,62 @@ Expo Go дотор push мэдэгдэл хязгаартай (Android-д ажи
 
 </details>
 
-**Adult бонус:** Android-д суулгадаг `.apk`: `npx eas-cli@latest build -p android --profile preview` (Expo account, үнэгүй хязгаартай) → линкээр найздаа илгээ.
+</details>
+
+<details>
+<summary><b>5. Дасгал 3: Бусдад үзүүлэх — EAS Update</b> · 10 мин</summary>
+
+<br>
+
+**Зорилго:** компьютер унтарсан ч гэр бүл, найз QR уншуулаад апп-ыг нээх.
+
+1. `Ctrl+C`-ээр `expo start`-аа зогсоо. Нэвтэр:
+
+```bash
+npx eas-cli@latest login
+```
+
+2. Нэг удаа тохируул (EAS project үүсгэх үү → **Y**; `expo-updates`-ийг өөрөө суулгана):
+
+```bash
+npx eas-cli@latest update:configure
+```
+
+3. Нийтэл (засвар бүрийн дараа энийг л дахин ажиллуулна):
+
+```bash
+npx eas-cli@latest update --branch preview --message "v1"
+```
+
+4. Terminal-д гарсан **EAS Dashboard** линкийг нээ → **Preview** → QR.
+5. **Шалга:** найзын утсан дээр Expo Go → QR → апп нээгдэв үү? (компьютерийн Wi-Fi-г унтраагаад ч)
+
+<details>
+<summary>Ажиллахгүй байвал</summary>
+
+| Алдаа | Засвар |
+| ----- | ------ |
+| Uncommitted changes гэж асуувал | **Y** — git commit хийгээд үргэлжилнэ |
+| Найзын утсанд хуучин хувилбар | Expo Go-оос апп-аа хаагаад дахин нээ |
+| `incompatible with this version of Expo Go` | Найз Expo Go-гоо шинэчилнэ |
 
 </details>
 
 <details>
-<summary><b>5. Нэмэлт: Google Maps ажиллахгүй бол — Leaflet</b> · 10 мин</summary>
+<summary>EAS Update ба жинхэнэ апп</summary>
+
+- Апп Expo Go **дотор** нээгдэнэ — өөрийн icon-гүй. Expo account-гүй хүн ч QR-аар нээнэ.
+- Store-д гаргахгүй, зөвхөн JS кодыг Expo-гийн серверт тавина. Үнэгүй plan-д хангалттай.
+- Өөрийн icon-той жинхэнэ апп → `eas build` (Adult бонус).
+
+</details>
+
+**Adult бонус:** Android-д суулгадаг `.apk`: `npx eas-cli@latest build -p android --profile preview` → линкээр найздаа илгээ.
+
+</details>
+
+<details>
+<summary><b>6. Нэмэлт: Google Maps ажиллахгүй бол — Leaflet</b> · 10 мин</summary>
 
 <br>
 
@@ -238,7 +290,7 @@ Expo Go дотор push мэдэгдэл хязгаартай (Android-д ажи
 </details>
 
 <details>
-<summary><b>6. Дүгнэлт, гэрийн даалгавар</b> · 10 мин</summary>
+<summary><b>7. Дүгнэлт, гэрийн даалгавар</b> · 10 мин</summary>
 
 <br>
 
@@ -247,13 +299,14 @@ Expo Go дотор push мэдэгдэл хязгаартай (Android-д ажи
 | Нэг API — олон апп | Вэб, утас, ChatGPT нэг backend-ээс уншина |
 | Cross-platform | React Native (Expo) — 1 код → iPhone + Android |
 | Expo Go | `npx expo start` + QR — store-гүйгээр утсан дээр турших |
+| EAS Update | `eas update` → QR — компьютергүй, бусдад үзүүлэх |
 | Effective prompt | JSON жишээ, нэг файл, "ХИЙХГҮЙ" жагсаалт, нэг prompt = нэг боломж |
 
 **Гэрийн даалгавар:**
 
 | # | Даалгавар | Хаана |
 | - | --------- | ----- |
-| 1 | Гэртээ `npx expo start` асаагаад гэр бүлийн 3 хүн Expo Go-оор QR уншуулна → "Юу ойлгомжгүй байна?" гэж асууж бич | Хоёулаа |
+| 1 | EAS Dashboard-ын QR-ыг гэр бүлийн 3 хүнд илгээ → Expo Go-оор нээгээд "Юу ойлгомжгүй байна?" гэж асууж бич | Mobile |
 | 2 | Апп-аа илгээх **10 хүний** жагсаалт гарга: хэн, яагаад хэрэгтэй, ямар group-оор — Хичээл 7-д launch хийнэ | — |
 
 </details>

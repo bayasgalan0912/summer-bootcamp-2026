@@ -20,7 +20,7 @@
   <text x="455" y="162" text-anchor="middle" font-size="15" font-weight="700" fill="#78350F">npx expo start</text>
   <text x="455" y="186" text-anchor="middle" font-size="13" fill="#92400E">Metro: кодыг багцална</text>
   <text x="290" y="260" text-anchor="middle" font-size="15" fill="#374151">Save дарахад → утсанд 1–2 секундэд шинэчлэгдэнэ</text>
-  <text x="290" y="284" text-anchor="middle" font-size="13" fill="#6B7280">Компьютер унтарвал апп ачаалагдахгүй — энэ бол туршилт</text>
+  <text x="290" y="284" text-anchor="middle" font-size="13" fill="#6B7280">Хөгжүүлэх үед — компьютер асаалттай байх ёстой</text>
 
   <!-- Arrow to phone -->
   <path d="M550 170 H700" stroke="#10B981" stroke-width="3" stroke-dasharray="8 6"/>
@@ -43,5 +43,5 @@
 
   <!-- Later -->
   <rect x="30" y="364" width="900" height="56" rx="12" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="6 6"/>
-  <text x="480" y="398" text-anchor="middle" font-size="16" fill="#6B7280">Дараа нь: EAS Build → .apk / .ipa → Play Store, App Store — компьютергүй ажилладаг жинхэнэ апп</text>
+  <text x="480" y="398" text-anchor="middle" font-size="16" fill="#6B7280">Бусдад: eas update → expo.dev QR → Expo Go (компьютергүй) · Store-д: EAS Build → .apk / .ipa</text>
 </svg>
