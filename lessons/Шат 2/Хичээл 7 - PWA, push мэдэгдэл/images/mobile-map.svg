@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <rect width="960" height="430" fill="#FFFFFF"/>
+  <text x="480" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#111827">Утасны апп — 4 шат</text>
+
+  <!-- Axis -->
+  <line x1="60" y1="92" x2="900" y2="92" stroke="#9CA3AF" stroke-width="3"/>
+  <polygon points="900,84 916,92 900,100" fill="#9CA3AF"/>
+  <text x="60" y="78" font-size="14" fill="#6B7280">Хялбар, хурдан</text>
+  <text x="900" y="78" text-anchor="end" font-size="14" fill="#6B7280">Утасны бүх боломж</text>
+
+  <!-- 1 Web -->
+  <rect x="30" y="118" width="210" height="232" rx="16" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="135" y="152" text-anchor="middle" font-size="19" font-weight="700" fill="#111827">1. Вэб сайт</text>
+  <text x="135" y="180" text-anchor="middle" font-size="14" fill="#374151">Линкээр, browser-т</text>
+  <text x="135" y="214" text-anchor="middle" font-size="13" fill="#6B7280">Суулгахгүй</text>
+  <text x="135" y="236" text-anchor="middle" font-size="13" fill="#6B7280">Мэдэгдэлгүй</text>
+  <rect x="62" y="300" width="146" height="32" rx="16" fill="#E5E7EB"/>
+  <text x="135" y="321" text-anchor="middle" font-size="13" font-weight="700" fill="#374151">Хичээл 3–5</text>
+
+  <!-- 2 PWA -->
+  <rect x="255" y="118" width="210" height="232" rx="16" fill="#ECFDF5" stroke="#10B981" stroke-width="3"/>
+  <text x="360" y="152" text-anchor="middle" font-size="19" font-weight="700" fill="#047857">2. PWA</text>
+  <text x="360" y="180" text-anchor="middle" font-size="14" fill="#374151">Мөн л вэб, гэхдээ</text>
+  <text x="360" y="214" text-anchor="middle" font-size="13" fill="#065F46">Нүүрэнд icon</text>
+  <text x="360" y="236" text-anchor="middle" font-size="13" fill="#065F46">Push мэдэгдэл</text>
+  <text x="360" y="258" text-anchor="middle" font-size="13" fill="#065F46">Store-гүй, үнэгүй</text>
+  <text x="360" y="284" text-anchor="middle" font-size="12" fill="#6B7280">Жишээ: Starbucks, Pinterest</text>
+  <rect x="287" y="300" width="146" height="32" rx="16" fill="#10B981"/>
+  <text x="360" y="321" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Өнөөдөр</text>
+
+  <!-- 3 Cross-platform -->
+  <rect x="480" y="118" width="210" height="232" rx="16" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="585" y="152" text-anchor="middle" font-size="19" font-weight="700" fill="#4F46E5">3. Cross-platform</text>
+  <text x="585" y="180" text-anchor="middle" font-size="14" fill="#374151">Expo (React Native)</text>
+  <text x="585" y="200" text-anchor="middle" font-size="14" fill="#374151">эсвэл Flutter</text>
+  <text x="585" y="230" text-anchor="middle" font-size="13" fill="#3730A3">1 код → iPhone + Android</text>
+  <text x="585" y="252" text-anchor="middle" font-size="13" fill="#3730A3">Store-д гаргана</text>
+  <text x="585" y="284" text-anchor="middle" font-size="12" fill="#6B7280">Жишээ: Discord, Shopify</text>
+  <rect x="512" y="300" width="146" height="32" rx="16" fill="#C7D2FE"/>
+  <text x="585" y="321" text-anchor="middle" font-size="13" font-weight="700" fill="#3730A3">Хичээл 6</text>
+
+  <!-- 4 Native -->
+  <rect x="705" y="118" width="225" height="232" rx="16" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+  <text x="817" y="152" text-anchor="middle" font-size="19" font-weight="700" fill="#C2410C">4. Native</text>
+  <text x="817" y="180" text-anchor="middle" font-size="14" fill="#374151">Swift (iPhone)</text>
+  <text x="817" y="200" text-anchor="middle" font-size="14" fill="#374151">Kotlin (Android)</text>
+  <text x="817" y="230" text-anchor="middle" font-size="13" fill="#9A3412">Хамгийн хурдан</text>
+  <text x="817" y="252" text-anchor="middle" font-size="13" fill="#9A3412">2 өөр код</text>
+  <text x="817" y="284" text-anchor="middle" font-size="12" fill="#6B7280">Жишээ: тоглоом, камер апп</text>
+
+  <!-- Trend -->
+  <rect x="30" y="368" width="900" height="44" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="480" y="396" text-anchor="middle" font-size="15" font-weight="700" fill="#92400E">Одоогийн чиг хандлага: эхлээд вэб/PWA-аар хэрэглэгчээ шалга → дараа нь Store апп. Кодыг AI agent бичнэ.</text>
+</svg>
