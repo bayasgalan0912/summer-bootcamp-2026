@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>PixelShop</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #0f172a;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    /* 1. Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      border-bottom: 1px solid #334155;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+      color: #22d3ee;
+    }
+
+    .nav {
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .nav a:hover {
+      color: #22d3ee;
+    }
+
+    .cart {
+      padding: 10px 20px;
+      border: 2px solid #22d3ee;
+      border-radius: 20px;
+      background-color: #0f172a;
+      color: #22d3ee;
+      font-size: 16px;
+    }
+
+    /* 2. Banner */
+    .banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 30px 40px;
+      padding: 30px 50px;
+      border-radius: 20px;
+      background-color: #7c3aed;
+    }
+
+    .banner h1 {
+      font-size: 40px;
+      margin: 0;
+    }
+
+    .banner button {
+      padding: 14px 30px;
+      border: none;
+      border-radius: 12px;
+      background-color: #facc15;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .banner button:hover {
+      background-color: white;
+    }
+
+    .big {
+      font-size: 120px;
+    }
+
+    /* 3. Тоглоомууд */
+    h2 {
+      margin: 0 40px 20px;
+    }
+
+    .games {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      padding: 0 40px 30px;
+    }
+
+    .game {
+      width: 300px;
+      background-color: #1e293b;
+      border: 2px solid #1e293b;
+      border-radius: 16px;
+    }
+
+    .game:hover {
+      border-color: #22d3ee;
+    }
+
+    .photo {
+      height: 130px;
+      border-radius: 14px 14px 0 0;
+      font-size: 70px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .g1 { background-color: #166534; }
+    .g2 { background-color: #b91c1c; }
+    .g3 { background-color: #1e3a8a; }
+    .g4 { background-color: #15803d; }
+    .g5 { background-color: #4b5563; }
+    .g6 { background-color: #9a3412; }
+
+    .game h3 {
+      margin: 12px 15px 4px;
+    }
+
+    .genre {
+      margin: 0 15px;
+      color: #94a3b8;
+    }
+
+    .price {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 15px;
+    }
+
+    .sale {
+      padding: 4px 10px;
+      border-radius: 8px;
+      background-color: #22c55e;
+      font-weight: bold;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 40px;
+      background-color: #020617;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">PixelShop</div>
+    <div class="nav">
+      <a href="#">Дэлгүүр</a>
+      <a href="#">Шинэ</a>
+      <a href="#">Үнэгүй</a>
+      <a href="#">Миний тоглоом</a>
+    </div>
+    <button class="cart">🛒 Сагс (2)</button>
+  </div>
+
+  <div class="banner">
+    <div>
+      <h1>Шинэ улирал эхэллээ!</h1>
+      <p>Бүх тоглоом 50% хүртэл хямдарлаа</p>
+      <button>Одоо тоглох</button>
+    </div>
+    <div class="big">🎮</div>
+  </div>
+
+  <h2>Хямдралтай тоглоомууд</h2>
+
+  <div class="games">
+    <div class="game">
+      <div class="photo g1">⛏️</div>
+      <h3>Блок ертөнц</h3>
+      <p class="genre">Барилга · Адал явдал</p>
+      <div class="price"><b>25,000₮</b><span class="sale">-30%</span></div>
+    </div>
+    <div class="game">
+      <div class="photo g2">🏎️</div>
+      <h3>Хурдан машин</h3>
+      <p class="genre">Уралдаан</p>
+      <div class="price"><b>18,000₮</b><span class="sale">-50%</span></div>
+    </div>
+    <div class="game">
+      <div class="photo g3">🚀</div>
+      <h3>Сансрын дайн</h3>
+      <p class="genre">Буудлага · Сансар</p>
+      <div class="price"><b>32,000₮</b><span class="sale">-20%</span></div>
+    </div>
+    <div class="game">
+      <div class="photo g4">⚽</div>
+      <h3>Футбол 26</h3>
+      <p class="genre">Спорт</p>
+      <div class="price"><b>40,000₮</b><span class="sale">-10%</span></div>
+    </div>
+    <div class="game">
+      <div class="photo g5">🧟</div>
+      <h3>Зомби хот</h3>
+      <p class="genre">Аймшиг · Амьд үлдэх</p>
+      <div class="price"><b>22,000₮</b><span class="sale">-40%</span></div>
+    </div>
+    <div class="game">
+      <div class="photo g6">🐲</div>
+      <h3>Луу сургагч</h3>
+      <p class="genre">RPG · Ид шид</p>
+      <div class="price"><b>28,000₮</b><span class="sale">-25%</span></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div>© 2026 PixelShop</div>
+    <div>Тусламж: 7700-1234</div>
+  </div>
+</body>
+</html>
