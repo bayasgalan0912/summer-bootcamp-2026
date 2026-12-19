@@ -138,17 +138,43 @@
 
 <img src="images/push-flow.svg" width="900">
 
-1. Terminal-д түлхүүр үүсгэж Vercel env-д хий: [prompts/push.md — 1](prompts/push.md).
-2. AI Studio chat-д [prompts/push.md — 2](prompts/push.md)-ийн prompt-ыг өг → push → Vercel → **Redeploy** (env шинээр нэмсэн тул).
-3. Утсан дээрх **суусан** апп-аа нээ → **Мэдэгдэл авах** → **Allow**.
-4. Firestore → `pushSubs` → таны утасны баримт гарав уу?
-5. Браузерт туршилт илгээ:
+Expo-гийн push tool шиг **3 шатаар**: эхлээд апп мэдэгдэл харуулж чадах уу, дараа нь утас руу хүрэх үү, хамгийн сүүлд сервер өөрөө илгээх үү. Шат бүрийн дараа шалга — ажиллахгүй бол алдаа **тэр шатанд** л байна.
+
+| Шат | Юуг шалгана | Хаана |
+| --- | ----------- | ----- |
+| 1 | `sw.js` мэдэгдэл харуулна уу | Desktop |
+| 2 | Утас бүртгүүлж, terminal-аас ирэх үү | Хоёулаа |
+| 3 | `api/alert` бүгд рүү илгээх үү | Desktop |
+
+**Бэлтгэл:** terminal-д түлхүүр үүсгэж Vercel env-д хий — [prompts/push.md — 1](prompts/push.md).
+
+**Шат 1 — сервергүй туршилт**
+
+1. AI Studio chat-д [prompts/push.md — 2](prompts/push.md)-ийн prompt-ыг өг → push → Vercel.
+2. Компьютерийн Chrome-д сайтаа нээ → **Мэдэгдэл авах** → **Allow** → F12 → **Application → Service workers** → **Push** талбарт бич → **Push**:
+
+```text
+{"title":"Туршилт","body":"AQI 180 — Муу","url":"/"}
+```
+
+3. **Шалга:** дэлгэцийн буланд мэдэгдэл гарав уу?
+
+**Шат 2 — утас руу terminal-аас**
+
+4. Утсан дээрх **суусан** апп-аа нээ → **Мэдэгдэл авах** → **Allow** → Firestore `pushSubs`-д баримт гарав уу?
+5. **Туршилтын команд хуулах** → командыг компьютер руугаа илгээж terminal-д ажиллуул — [prompts/push.md — 3](prompts/push.md).
+6. **Шалга:** утас түгжээтэй байхад "Туршилт: сайн уу" ирэв үү?
+
+**Шат 3 — сервер өөрөө илгээнэ**
+
+7. AI Studio chat-д [prompts/push.md — 4](prompts/push.md)-ийн prompt-ыг өг → push → Vercel → **Redeploy** (env шинээр нэмсэн тул).
+8. Браузерт нээ:
 
 ```text
 https://<сайт>.vercel.app/api/alert?key=<ALERT_SECRET>&test=1
 ```
 
-6. **Шалга:** утас түгжээтэй байхад мэдэгдэл ирэв үү? Дарахад апп нээгдэв үү?
+9. **Шалга:** `sent` 1-ээс их гарч, утсанд AQI-тай мэдэгдэл ирэв үү? Дарахад апп нээгдэв үү?
 
 <details>
 <summary>Яагаад 2 түлхүүр?</summary>
@@ -167,11 +193,15 @@ https://<сайт>.vercel.app/api/alert?key=<ALERT_SECRET>&test=1
 
 | Алдаа | Засвар |
 | ----- | ------ |
+| Шат 1: Push дарахад юу ч гарахгүй | Windows / Mac-ийн тохиргоонд Chrome-ийн мэдэгдэл унтраастай байж болно. Эсвэл `sw.js`-д `push` алга — prompt-ыг дахин өг |
+| Шат 2: `npx` "Ok to proceed?" | `y` дар |
+| Шат 2: `401` / `403` | `PRIVATE_KEY`-г солиогүй, эсвэл түлхүүр апп-ын public key-тэй таарахгүй |
+| Шат 2: `404` / `410` | Бүртгэл хуучирсан — утсан дээр мэдэгдлээ унтрааж асаагаад шинэ команд хуул |
 | iPhone: товч дарахад юу ч болохгүй | Safari-аас биш, **нүүрэнд суусан** апп-аас дар. iOS 16.4+ |
 | Зөвшөөрөл асуухгүй, шууд "blocked" | Өмнө нь **Block** дарсан. Android: Chrome → сайтын тохиргоо → Notifications → Allow. iPhone: Settings → Notifications → Агаар |
-| `401` | `key` буруу эсвэл env нэмээд Redeploy хийгээгүй |
-| `sent: 0` | `pushSubs` хоосон — 3-р алхмыг давт |
-| `500` | Vercel → **Logs** → [Алдаа засах](prompts/push.md) prompt |
+| Шат 3: `401` | `key` буруу эсвэл env нэмээд Redeploy хийгээгүй |
+| Шат 3: `sent: 0` | `pushSubs` хоосон — 4-р алхмыг давт |
+| Шат 3: `500` | Vercel → **Logs** → [Алдаа засах](prompts/push.md) prompt |
 | Firestore-д бичигдэхгүй | Rules шинэчлэгдээгүй — AI Studio-д "Firestore Rules-ийг deploy хий" |
 
 </details>
