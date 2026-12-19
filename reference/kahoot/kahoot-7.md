@@ -1,6 +1,6 @@
-# Хичээл 7 — Kahoot (Хичээл 1–6 давтлага)
+# Хичээл 7 — Kahoot (Хичээл 1–7 давтлага, тэмцээний өмнөх шалгалт)
 
-12 асуулт: HTML/CSS давтлага, Netlify, хуудсыг зургаас хийх (тэмцээний бэлтгэл). Зөв хариу — ✅.
+20 асуулт: HTML таг, class / id, `:hover`, Flexbox (`justify-content`, `align-items`, `flex-direction`, `flex-wrap`, `gap`), `iframe`, `<a target>`, зургийн зам, Emmet, VSCode, Netlify, хуудсыг зургаас хийх. Зөв хариу — ✅.
 
 Зураг, xlsx, cover: `python3 reference/kahoot/template/build.py reference/kahoot/kahoot-7.md`
 
@@ -370,6 +370,248 @@ my-first-web/
 <details><summary>Тайлбар</summary>
 
 Netlify таны компьютерийг хардаггүй. Засвар бүрийн дараа хавтсаа **дахин** чирнэ.
+
+</details>
+</details>
+
+---
+
+<details>
+<summary><b>13. Зургаас код: онооны самбар</b> · 60 сек</summary>
+
+<br>
+
+```preview
+<style>
+  body { flex-direction: column; gap: 28px; }
+  .row { display: flex; justify-content: space-between; width: 1000px; padding: 24px 40px;
+         font: bold 56px Arial; background: #f5f3ff; border: 6px solid #7c3aed; border-radius: 20px; }
+</style>
+<div class="row"><div>Улаан баг</div><div>120</div></div>
+<div class="row"><div>Цэнхэр баг</div><div>95</div></div>
+<div class="row"><div>Ногоон баг</div><div>80</div></div>
+```
+
+**Багийн нэр зүүн захад, оноо баруун захад. .row-д flex-ийн доор аль нь вэ?**
+
+| #   | Хариулт                         |     |
+| --- | ------------------------------- | --- |
+| 1   | justify-content: center;        |     |
+| 2   | gap: 600px;                     |     |
+| 3   | justify-content: space-around;  |     |
+| 4   | justify-content: space-between; | ✅  |
+
+<details><summary>Тайлбар</summary>
+
+`space-between` — эхнийх нь зүүн, сүүлийнх нь баруун зах руу. `gap` тогтмол тул нэр урт, богино бол оноо нэг шугамд буухгүй.
+
+</details>
+</details>
+
+---
+
+<details>
+<summary><b>14. Үнийн өнгө</b> · 60 сек</summary>
+
+<br>
+
+```html
+<style>
+  #une { color: red; }
+</style>
+
+<p class="une">Пицца — 25000₮</p>
+```
+
+**Үнэ улаан болох уу?**
+
+| #   | Хариулт                         |     |
+| --- | ------------------------------- | --- |
+| 1   | Тийм, улаан болно               |     |
+| 2   | Үгүй, хар хэвээр                | ✅  |
+| 3   | Алдаа гарч хуудас нээгдэхгүй    |     |
+| 4   | Зөвхөн ₮ тэмдэг улаан болно     |     |
+
+<details><summary>Тайлбар</summary>
+
+`#` — id, `.` — class. `class="une"` бол CSS-д `.une`.
+
+</details>
+</details>
+
+---
+
+<details>
+<summary><b>15. YouTube видео</b> · 60 сек</summary>
+
+<br>
+
+```html
+A:  <iframe src="https://www.youtube.com/embed/abc123"></iframe>
+B:  <video src="https://www.youtube.com/watch?v=abc123"></video>
+C:  <img src="https://www.youtube.com/watch?v=abc123">
+D:  <a href="https://www.youtube.com/watch?v=abc123">Видео</a>
+```
+
+**YouTube видеог хуудас дотроо тоглуулах аль нь вэ?**
+
+| #   | Хариулт |     |
+| --- | ------- | --- |
+| 1   | A       | ✅  |
+| 2   | B       |     |
+| 3   | C       |     |
+| 4   | D       |     |
+
+<details><summary>Тайлбар</summary>
+
+YouTube-ийг `iframe` (Share → Embed)-ээр. `video` зөвхөн өөрийн видео файлд. `a` нь YouTube руу шилжүүлнэ.
+
+</details>
+</details>
+
+---
+
+<details>
+<summary><b>16. Шинэ таб</b> · 60 сек</summary>
+
+<br>
+
+```html
+<a href="https://youtube.com" target="_blank">Миний суваг</a>
+```
+
+**Холбоос дээр дарахад юу болох вэ?**
+
+| #   | Хариулт                                  |     |
+| --- | ---------------------------------------- | --- |
+| 1   | Миний сайтын оронд YouTube нээгдэнэ      |     |
+| 2   | Хуудас дотор жижиг цонхоор гарна         |     |
+| 3   | Шинэ таб нээгдэж, миний сайт хэвээр үлдэнэ | ✅  |
+| 4   | Юу ч болохгүй — _blank хоосон гэсэн үг   |     |
+
+<details><summary>Тайлбар</summary>
+
+`target="_blank"` — шинэ таб. Байхгүй бол таны сайтын оронд нээгдэнэ.
+
+</details>
+</details>
+
+---
+
+<details>
+<summary><b>17. Зургаас код: 2 эгнээ</b> · 60 сек</summary>
+
+<br>
+
+```preview
+<style>.parent { display: flex; flex-wrap: wrap; gap: 60px 200px; padding: 60px; }</style>
+<div class="parent">
+  <div class="box">1</div><div class="box">2</div><div class="box">3</div>
+  <div class="box">4</div><div class="box">5</div><div class="box">6</div>
+</div>
+```
+
+**6 зураг багтахгүй тул 2 эгнээнд орлоо. flex, gap-аас гадна юу бичсэн бэ?**
+
+| #   | Хариулт                          |     |
+| --- | -------------------------------- | --- |
+| 1   | flex-direction: column;          |     |
+| 2   | justify-content: space-between;  |     |
+| 3   | flex-wrap: wrap;                 | ✅  |
+| 4   | align-items: center;             |     |
+
+<details><summary>Тайлбар</summary>
+
+`flex-wrap: wrap` — багтахгүй бол дараагийн мөрөнд. Үгүй бол бүгд нэг мөрөнд шахагдаж жижгэрнэ.
+
+</details>
+</details>
+
+---
+
+<details>
+<summary><b>18. Emmet: #</b> · 60 сек</summary>
+
+<br>
+
+```text
+VSCode-д .html файлд бичээд Tab дарна:
+
+#logo
+```
+
+**Юу үүсэх вэ?**
+
+| #   | Хариулт                        |     |
+| --- | ------------------------------ | --- |
+| 1   | id="logo"-той div              | ✅  |
+| 2   | class="logo"-той div           |     |
+| 3   | logo нэртэй шинэ таг           |     |
+| 4   | Юу ч болохгүй — # ажиллахгүй   |     |
+
+<details><summary>Тайлбар</summary>
+
+`.logo` → class-тай div, `#logo` → id-тай div. CSS-ийн `.` ба `#`-тэй адил.
+
+</details>
+</details>
+
+---
+
+<details>
+<summary><b>19. Лого гарахгүй</b> · 60 сек</summary>
+
+<br>
+
+```text
+my-first-web/
+  index.html        img src="logo.png"
+  images/
+    logo.png
+```
+
+**index.html-д лого гарах уу?**
+
+| #   | Хариулт                                   |     |
+| --- | ----------------------------------------- | --- |
+| 1   | Гарна — файл хавтсанд байгаа              |     |
+| 2   | Гарахгүй — src="images/logo.png" байх ёстой | ✅  |
+| 3   | Гарахгүй — .png биш .jpg байх ёстой       |     |
+| 4   | Зөвхөн Netlify-д гарна                    |     |
+
+<details><summary>Тайлбар</summary>
+
+`src` нь `index.html`-ээс эхэлж хайна. Зураг `images/` дотор бол замыг бүтнээр нь бич.
+
+</details>
+</details>
+
+---
+
+<details>
+<summary><b>20. Замбараагүй код</b> · 60 сек</summary>
+
+<br>
+
+```html
+<div class="card">
+<h2>Бат</h2>
+        <p>Ангийн дарга</p>
+   </div>
+```
+
+**Догол мөр замбараагүй боллоо. VSCode-д юугаар цэгцлэх вэ?**
+
+| #   | Хариулт                              |     |
+| --- | ------------------------------------ | --- |
+| 1   | Ctrl+Enter                           |     |
+| 2   | Ctrl+S                               |     |
+| 3   | Win+→                                |     |
+| 4   | Ctrl+Shift+P → Format Document       | ✅  |
+
+<details><summary>Тайлбар</summary>
+
+Format Document догол мөрийг автоматаар зөв болгоно. Ctrl+S хадгална, Win+→ цонхоо хагаслана.
 
 </details>
 </details>
