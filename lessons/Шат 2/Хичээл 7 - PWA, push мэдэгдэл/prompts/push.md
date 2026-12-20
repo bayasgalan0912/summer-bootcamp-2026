@@ -1,69 +1,68 @@
-# Дасгал 2, 3 — Push мэдэгдэл
+# Дасгал 2, 3 — Push мэдэгдэл (Firebase Cloud Messaging)
 
-## 1. Түлхүүр (VAPID) үүсгэх
+## 1. Түлхүүр (Firebase Console)
 
-Компьютерийн terminal-д (Node — Хичээл 6-д суулгасан):
+Firebase Console → ⚙ **Project settings** → **Cloud Messaging** → **Web Push certificates** → **Generate key pair** → гарсан түлхүүрийг хуул (нууц биш, апп-д орно).
 
-```bash
-npx web-push generate-vapid-keys
-```
+## 2. AI Studio chat — мэдэгдэл авах товч (Шат 1, 2)
 
-`Public Key`, `Private Key` гарна. Vercel → project → **Settings → Environment Variables**:
-
-| Нэр | Утга |
-| --- | ---- |
-| `VAPID_PUBLIC_KEY` | Public Key |
-| `VAPID_PRIVATE_KEY` | Private Key — **хэнд ч бүү үзүүл** |
-| `ALERT_SECRET` | Өөрөө зохиосон урт үг, жишээ `utaa-2026-bold` |
-
-## 2. AI Studio chat — бүртгүүлэх товч + sw.js (Шат 1, 2)
-
-`<PUBLIC_KEY>`-г өөрийнхөөрөө соль:
+`<VAPID_KEY>`-г 1-р алхмын түлхүүрээр соль:
 
 ```text
-Push мэдэгдэл нэм. VAPID public key (нууц биш): <PUBLIC_KEY>
+Firebase Cloud Messaging (FCM)-ээр push мэдэгдэл нэм. Web Push key (нууц биш): <VAPID_KEY>
 
 APP:
 1. "Мэдэгдэл авах" товч. Дарахад:
-   - Push дэмжихгүй бол: "Энэ төхөөрөмж мэдэгдэл дэмжихгүй" гэж харуул.
+   - firebase/messaging isSupported() false бол: "Энэ төхөөрөмж мэдэгдэл дэмжихгүй" гэж харуул.
    - iPhone бөгөөд нүүрэнд суугаагүй (standalone биш) бол: "Эхлээд апп-аа нүүрэндээ нэм" гэж харуул.
-   - Үгүй бол товчны click дотор Notification.requestPermission() → pushManager.subscribe
-     ({ userVisibleOnly: true, applicationServerKey: public key-ээс Uint8Array }).
-   - Firestore pushSubs/{endpoint-ийн SHA-256 hex} — { endpoint, keys: { p256dh, auth }, createdAt: serverTimestamp() }.
-     Талбарын нэрийг яг ингэж бич.
-   - Амжилттай бол товч "Мэдэгдэл асаалттай ✓" болно. Дахин дарахад unsubscribe + Firestore-оос устга.
-2. Мэдэгдэл асаалттай үед доор нь жижиг "Туршилтын команд хуулах" товч. Дарахад ЯГ НЭГ МӨР текстийг
-   clipboard-д хуулж, доор нь textarea-д харуул (гараар хуулж болохоор):
-   npx web-push send-notification --endpoint="<endpoint>" --key="<p256dh>" --auth="<auth>" --vapid-subject="mailto:test@example.com" --vapid-pubkey="<public key>" --vapid-pvtkey="PRIVATE_KEY" --payload="Туршилт: сайн уу"
-   <endpoint>, <p256dh>, <auth>, <public key>-ийг жинхэнэ утгаар бөглө. PRIVATE_KEY-г хэвээр үлдээ.
-3. public/sw.js-д нэм:
-   - push: event.data.json()-ийг try хий → { title, body, url }.
-     JSON биш энгийн текст ирвэл { title: "Агаар", body: текст, url: "/" } гэж үз.
-     showNotification(title, { body, icon: "/icon-512.png", data: { url } }).
+   - Үгүй бол товчны click дотор Notification.requestPermission() →
+     getToken(messaging, { vapidKey, serviceWorkerRegistration: одоо байгаа /sw.js-ийн registration }).
+   - Firestore pushTokens/{token-ийн SHA-256 hex} — { token, createdAt: serverTimestamp() }. Талбарын нэрийг яг ингэж бич.
+   - Амжилттай бол товч "Мэдэгдэл асаалттай ✓" болно. Дахин дарахад deleteToken + Firestore-оос устга.
+2. Мэдэгдэл асаалттай үед доор нь жижиг "Token хуулах" товч — token-ийг clipboard-д хуулж, доор нь textarea-д харуул.
+3. Апп нээлттэй үед ирсэн мэдэгдлийг onMessage-ээр дэлгэцийн дээд хэсэгт жижиг мөрөөр харуул.
+4. public/sw.js-д (тусдаа firebase-messaging-sw.js бүү үүсгэ):
+   - firebase-app-compat, firebase-messaging-compat-ийг importScripts хий, ижил firebaseConfig-оор initializeApp.
+   - messaging.onBackgroundMessage — notification.title, notification.body-г showNotification
+     (icon: "/icon-512.png", data: { url: data.url эсвэл "/" }). Firebase өөрөө харуулсан бол давхар бүү харуул.
    - notificationclick: мэдэгдлийг хааж, url-ийг нээ.
 
 FIRESTORE RULES-ийг шинэчилж deploy хий:
-- pushSubs: create — зөвхөн endpoint, keys, createdAt талбартай; delete, read — зөвшөөр.
+- pushTokens: create — зөвхөн token, createdAt талбартай; delete — зөвшөөр; read, update — хориглоно.
 
-ХИЙХГҮЙ: Firebase Cloud Messaging, OneSignal, firebase-admin, service account ашиглахгүй. api/ одоо бүү хий.
+ХИЙХГҮЙ: OneSignal ашиглахгүй. api/ одоо бүү хий.
 ```
 
-## 3. Terminal-аас утас руу илгээх (Шат 2)
+## 3. Firebase Console-оос туршилт (Шат 1, 2)
 
-Утсан дээрх "Туршилтын команд хуулах" → өөртөө Messenger / email-ээр илгээ → компьютер дээр хуул.
-`PRIVATE_KEY`-г 1-р алхмын **Private Key**-ээр соль → VSCode terminal-д **нэг мөрөөр** paste → Enter.
+1. Апп-ын **Token хуулах** (утсан дээр бол Firestore → `pushTokens` → `token` талбараас компьютер дээр хуул).
+2. Firebase Console → **Messaging** → **Create your first campaign** (эсвэл **New campaign**) → **Firebase Notification messages**.
+3. **Notification title:** `Туршилт` · **Notification text:** `AQI 180 — Муу` → баруун талд **Send test message**.
+4. **Add an FCM registration token** → token-оо буулга → **+** → **Test**.
 
-```bash
-npx web-push send-notification --endpoint="..." --key="..." --auth="..." --vapid-subject="mailto:test@example.com" --vapid-pubkey="..." --vapid-pvtkey="PRIVATE_KEY" --payload="Туршилт: сайн уу"
-```
+## 4. Service account (Шат 3)
 
-`Push message sent.` гарвал утсаа хар. Команд хуулж чадахгүй бол `endpoint`, `p256dh`, `auth`-ыг Firestore → `pushSubs`-ээс ав.
+1. Firebase Console → ⚙ **Project settings** → **Service accounts** → **Generate new private key** → `.json` файл татагдана.
+2. Файлыг Notepad / VSCode-оор нээ → **бүх** текстийг хуул.
+3. Vercel → project → **Settings → Environment Variables**:
 
-## 4. AI Studio chat — илгээгч backend (Шат 3)
+| Нэр | Утга |
+| --- | ---- |
+| `FIREBASE_SERVICE_ACCOUNT` | `.json` файлын бүх текст (`{` … `}`) |
+| `ALERT_SECRET` | Өөрөө зохиосон урт үг, жишээ `utaa-2026-bold` |
+
+4. `.json` файлаа **устга** (Recycle Bin-ээс ч).
+
+> Service account = таны Firebase-ийн **бүх эрх**. AI Studio chat, GitHub, Messenger, screenshot — хаана ч бүү оруул. Зөвхөн Vercel env-д.
+
+## 5. AI Studio chat — илгээгч backend (Шат 3)
 
 ```text
-BACKEND — api/alert.js (Vercel). web-push сан, env: VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, ALERT_SECRET.
-Firestore-д api/_firebase.js-ээр (энгийн Firebase JS SDK) хандана.
+BACKEND — api/alert.js (Vercel). firebase-admin сан.
+Түлхүүр: JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT) → admin.credential.cert. Мөн env ALERT_SECRET.
+firebase-admin-ийг ЗӨВХӨН api/alert.js-д (эсвэл api/_admin.js) ашигла. Бусад api/ файлыг бүү өөрчил.
+Service account-ийг код, файл, лог-д хэзээ ч бүү бич.
+
 1. ?key нь ALERT_SECRET биш бол 401.
 2. Эхлээд https://<host>/api/air-ийг fetch хийж шинэ avgAqi, level ав.
 3. ?test=1 бол дүрэмгүйгээр "Туршилт: AQI <avgAqi> — <level>" мессежийг бүгдэд илгээ.
@@ -71,34 +70,33 @@ Firestore-д api/_firebase.js-ээр (энгийн Firebase JS SDK) хандан
    - avgAqi 151 ба түүнээс их (Муу, Маш муу, Аюултай)
    - Улаанбаатарын цагаар 07:00–22:00
    - alerts/state-ийн lastLevel өөр, ЭСВЭЛ lastSentAt 6 цагаас хуучин
-5. Мессеж: JSON { title: "Агаар: <level>", body: "Хотын дундаж AQI <avgAqi>. <ЗӨВЛӨГӨӨ>", url: "/" }.
+5. Мессеж: notification { title: "Агаар: <level>", body: "Хотын дундаж AQI <avgAqi>. <ЗӨВЛӨГӨӨ>" }, data { url: "/" }.
    ЗӨВЛӨГӨӨ кодонд тогтмол:
    Муу → "Гарахдаа заавал KN95 маск зүүгээрэй."
    Маш муу → "N95 маск зүүж, гадаа гарахаа цөөлөөрэй. Цонхоо хаа."
    Аюултай → "Гэртээ байгаарай, хүүхдээ гадаа бүү гарга."
-6. pushSubs-ийн бүх баримт руу илгээ. 404 / 410 алдаа ирвэл тэр баримтыг устга.
-7. alerts/state-д { lastLevel, lastSentAt: serverTimestamp(), sent } хадгал.
+6. admin.firestore()-оор pushTokens-ийн бүх token-ийг уншиж messaging().sendEachForMulticast-аар илгээ (500-аар хувааж).
+   registration-token-not-registered / invalid-argument алдаатай token-ийг устга.
+7. alerts/state-д { lastLevel, lastSentAt: serverTimestamp(), sent } хадгал (admin-аар).
 8. JSON буцаа: { sent, removed, skipped: шалтгаан эсвэл null }.
 
 FIRESTORE RULES-ийг шинэчилж deploy хий:
-- alerts/state: read, write — зөвхөн lastLevel, lastSentAt, sent талбар.
-
-ХИЙХГҮЙ: Firebase Cloud Messaging, OneSignal, firebase-admin, service account ашиглахгүй.
+- alerts/state: апп-аас уншиж, бичих шаардлагагүй — read, write хориглоно (сервер admin-аар хандана).
 ```
 
-## 5. Алдаа засах
+## 6. Алдаа засах
 
 ```text
 /api/alert дуудахад алдаа гарлаа. Vercel Logs:
-<алдааг бүтнээр хуул>
+<алдааг бүтнээр хуул — service account-ийн текст орсон бол тэр хэсгийг устга>
 Зөвхөн үүнийг зас.
 ```
 
 ## Adult бонус — ойрын станцаар
 
 ```text
-"Мэдэгдэл авах" дарахад GPS-ээр хамгийн ойр станцыг олж pushSubs-д station: <uid> нэм (байршлыг хадгалахгүй).
-api/alert: хотын дундаж биш, хүн бүрт өөрийн станцын AQI-аар шалгаж илгээ.
+"Мэдэгдэл авах" дарахад GPS-ээр хамгийн ойр станцыг олж pushTokens-д station: <uid> нэм (байршлыг хадгалахгүй).
+api/alert: хотын дундаж биш, станц бүрээр бүлэглэж, тухайн станцын AQI-аар шалгаж илгээ.
 Мессежид станцын нэрийг оруул: "Баянхошуу орчимд AQI 182 — Муу".
-Firestore Rules-ийн pushSubs create-д station талбарыг зөвшөөр.
+Firestore Rules-ийн pushTokens create-д station талбарыг зөвшөөр.
 ```

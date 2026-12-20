@@ -48,3 +48,4 @@
 | Төслийг "Агаарын апп" гэж товчилсон | Утгатай бүтэн нэр: "Агаарын бохирдлын мэдэгдэл" |
 | Firestore Rules-ийг гараар хуулж Publish хийлгэсэн | Firestore-ийг AI Studio үүсгэсэн бол Rules-ийг ч prompt-оор засуул (AI Studio deploy хийнэ) |
 | Хамтрагчийн болон өөрийн апп-ын постерыг ялгаагүй бичсэн | Хамтрагчийнх = апп **дотор** (`ads`), өөрийнх = апп-ын **гадна** (QR-тай, гэр бүл / ангид илгээнэ) |
+| Push-ийг `web-push` CLI-аар туршуулсан — сурагчдад ойлгомжгүй | FCM: Firebase Console → **Send test message**. Service account зөвхөн Vercel env-д, `firebase-admin` зөвхөн `api/alert`-д |

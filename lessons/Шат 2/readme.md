@@ -50,7 +50,7 @@
 | 4 | [Апп-аа бизнес болгох](Хичээл%204%20-%20Бизнес%20болгох): frontend / backend / database, data ingestion `api/air` → Firestore (cache, түүх) | Firebase, Vercel |
 | 5 | [Апп-аа бизнес болгох 2](Хичээл%205%20-%20AI%20тайлбар,%20зар,%20админ): cron, AI тайлбар хэмнэлттэй, хамтрагчийн зар (view / click), админ (Хичээл 4-өөс шилжсэн) | Gemini API, Firebase, Vercel |
 | 6 | [Утасны апп](Хичээл%206%20-%20Утасны%20апп): нэг API — олон апп, утасны апп хийх 3 зам, `npx create-expo-app` → Expo Go, agent prompt-оор вэбтэй ижил логик (free tier хэмнэлт); нэмэлт: Google Maps ажиллахгүй бол Leaflet | Copilot / Codex / Antigravity, Expo Go |
-| 7 | [PWA, push мэдэгдэл](Хичээл%207%20-%20PWA,%20push%20мэдэгдэл): утас ба вэбийн хэрэглээ (тоо), утасны апп — 4 шат, PWA ба Expo, вэбээ PWA болгох, AQI 151+ үед push (`api/alert`, cron) | AI Studio, web-push, cron-job.org |
+| 7 | [PWA, push мэдэгдэл](Хичээл%207%20-%20PWA,%20push%20мэдэгдэл): утас ба вэбийн хэрэглээ (тоо), утасны апп — 4 шат, PWA ба Expo, вэбээ PWA болгох, AQI 151+ үед push (`api/alert`, cron) | AI Studio, Firebase Cloud Messaging, cron-job.org |
 | 8 | [Launch, маркетинг](Хичээл%208%20-%20Launch,%20маркетинг): OG зураг, Vercel Analytics, үнэ цэнийн тэгшитгэл (Hormozi) → `offer-builder` skill, дуут зар, санал авах форм, анхны 10 хэрэглэгч · AI дасгал: MT5 түүх → алдаа → TradingView indicator | ChatGPT / Claude skill, ElevenLabs, Google Forms, TradingView |
 
 </details>

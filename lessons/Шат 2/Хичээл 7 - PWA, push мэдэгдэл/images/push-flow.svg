@@ -16,12 +16,12 @@
   <text x="145" y="172" text-anchor="middle" font-size="13" fill="#374151">→ Зөвшөөрөх</text>
 
   <line x1="260" y1="142" x2="360" y2="142" stroke="#6B7280" stroke-width="2" marker-end="url(#a)"/>
-  <text x="310" y="132" text-anchor="middle" font-size="12" fill="#6B7280">хаяг</text>
+  <text x="310" y="132" text-anchor="middle" font-size="12" fill="#6B7280">token</text>
 
   <rect x="362" y="94" width="230" height="96" rx="14" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
   <text x="477" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#111827">Firestore</text>
-  <text x="477" y="152" text-anchor="middle" font-size="13" fill="#374151">pushSubs</text>
-  <text x="477" y="172" text-anchor="middle" font-size="13" fill="#374151">утас бүрийн хаяг</text>
+  <text x="477" y="152" text-anchor="middle" font-size="13" fill="#374151">pushTokens</text>
+  <text x="477" y="172" text-anchor="middle" font-size="13" fill="#374151">утас бүрийн token</text>
 
   <!-- Row 2: send -->
   <text x="30" y="236" font-size="15" font-weight="700" fill="#4F46E5">2. 30 минут тутам: шалгаж илгээх</text>
@@ -44,8 +44,8 @@
   <line x1="472" y1="298" x2="522" y2="298" stroke="#6B7280" stroke-width="2" marker-end="url(#a)"/>
 
   <rect x="524" y="250" width="180" height="96" rx="14" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/>
-  <text x="614" y="284" text-anchor="middle" font-size="16" font-weight="700" fill="#111827">Push сервер</text>
-  <text x="614" y="308" text-anchor="middle" font-size="13" fill="#374151">Google / Apple</text>
+  <text x="614" y="284" text-anchor="middle" font-size="16" font-weight="700" fill="#111827">FCM (Firebase)</text>
+  <text x="614" y="308" text-anchor="middle" font-size="13" fill="#374151">→ Google / Apple</text>
   <text x="614" y="328" text-anchor="middle" font-size="13" fill="#374151">(үнэгүй)</text>
 
   <line x1="704" y1="298" x2="742" y2="298" stroke="#6B7280" stroke-width="2" marker-end="url(#a)"/>

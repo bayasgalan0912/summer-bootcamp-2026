@@ -138,53 +138,49 @@
 
 <img src="images/push-flow.svg" width="900">
 
-Expo-гийн push tool шиг **3 шатаар**: эхлээд апп мэдэгдэл харуулж чадах уу, дараа нь утас руу хүрэх үү, хамгийн сүүлд сервер өөрөө илгээх үү. Шат бүрийн дараа шалга — ажиллахгүй бол алдаа **тэр шатанд** л байна.
+Firebase Cloud Messaging (FCM)-ээр, Expo-гийн push tool шиг **3 шатаар**. Шат бүрийн дараа шалга — ажиллахгүй бол алдаа **тэр шатанд** л байна.
 
 | Шат | Юуг шалгана | Хаана |
 | --- | ----------- | ----- |
-| 1 | `sw.js` мэдэгдэл харуулна уу | Desktop |
-| 2 | Утас бүртгүүлж, terminal-аас ирэх үү | Хоёулаа |
-| 3 | `api/alert` бүгд рүү илгээх үү | Desktop |
+| 1 | Компьютер дээр Firebase Console-оос мэдэгдэл ирэх үү | Desktop |
+| 2 | Утсан дээр ирэх үү | Хоёулаа |
+| 3 | `api/alert` бүгд рүү өөрөө илгээх үү | Desktop |
 
-**Бэлтгэл:** terminal-д түлхүүр үүсгэж Vercel env-д хий — [prompts/push.md — 1](prompts/push.md).
+**Бэлтгэл:** Firebase Console-оос Web Push түлхүүр ав — [prompts/push.md — 1](prompts/push.md).
 
-**Шат 1 — сервергүй туршилт**
+**Шат 1 — Console-оос компьютер руу**
 
 1. AI Studio chat-д [prompts/push.md — 2](prompts/push.md)-ийн prompt-ыг өг → push → Vercel.
-2. Компьютерийн Chrome-д сайтаа нээ → **Мэдэгдэл авах** → **Allow** → F12 → **Application → Service workers** → **Push** талбарт бич → **Push**:
+2. Компьютерийн Chrome-д сайтаа нээ → **Мэдэгдэл авах** → **Allow** → **Token хуулах**.
+3. Firebase Console → **Messaging** → **Send test message** → token-оо буулга → **Test**: [prompts/push.md — 3](prompts/push.md).
+4. **Шалга:** дэлгэцийн буланд "Туршилт" гарав уу?
 
-```text
-{"title":"Туршилт","body":"AQI 180 — Муу","url":"/"}
-```
+**Шат 2 — Console-оос утас руу**
 
-3. **Шалга:** дэлгэцийн буланд мэдэгдэл гарав уу?
-
-**Шат 2 — утас руу terminal-аас**
-
-4. Утсан дээрх **суусан** апп-аа нээ → **Мэдэгдэл авах** → **Allow** → Firestore `pushSubs`-д баримт гарав уу?
-5. **Туршилтын команд хуулах** → командыг компьютер руугаа илгээж terminal-д ажиллуул — [prompts/push.md — 3](prompts/push.md).
-6. **Шалга:** утас түгжээтэй байхад "Туршилт: сайн уу" ирэв үү?
+5. Утсан дээрх **суусан** апп-аа нээ → **Мэдэгдэл авах** → **Allow** → Firestore `pushTokens`-д 2 дахь баримт гарав уу?
+6. Тэр баримтын `token`-ийг компьютер дээрээ хуулж 3-р алхмыг давт.
+7. **Шалга:** утас түгжээтэй байхад ирэв үү? Дарахад апп нээгдэв үү?
 
 **Шат 3 — сервер өөрөө илгээнэ**
 
-7. AI Studio chat-д [prompts/push.md — 4](prompts/push.md)-ийн prompt-ыг өг → push → Vercel → **Redeploy** (env шинээр нэмсэн тул).
-8. Браузерт нээ:
+8. Service account-аа Vercel env-д хий: [prompts/push.md — 4](prompts/push.md). Анхааруулгыг заавал унш.
+9. AI Studio chat-д [prompts/push.md — 5](prompts/push.md)-ийн prompt-ыг өг → push → Vercel → **Redeploy** (env шинээр нэмсэн тул).
+10. Браузерт нээ:
 
 ```text
 https://<сайт>.vercel.app/api/alert?key=<ALERT_SECRET>&test=1
 ```
 
-9. **Шалга:** `sent` 1-ээс их гарч, утсанд AQI-тай мэдэгдэл ирэв үү? Дарахад апп нээгдэв үү?
+11. **Шалга:** `sent` 2 гарч, компьютер, утас хоёуланд AQI-тай мэдэгдэл ирэв үү?
 
 <details>
-<summary>Яагаад 2 түлхүүр?</summary>
+<summary>Яагаад 3 түлхүүр?</summary>
 
 | Түлхүүр | Хаана | Юунд |
 | ------- | ----- | ---- |
-| Public | Апп дотор — хэн ч харж болно | Утас "энэ сайтаас мэдэгдэл авна" гэж бүртгүүлнэ |
-| Private | Зөвхөн Vercel env | Зөвхөн таны backend илгээж чадна — хэн нэгэн хуурамч мэдэгдэл явуулахгүй |
-
-`ALERT_SECRET` — `api/alert`-ийг танихгүй хүн дуудаж, бүх хэрэглэгч рүү мэдэгдэл spam хийхээс хамгаална.
+| Web Push key | Апп дотор — хэн ч харж болно | Утас "энэ сайтаас мэдэгдэл авна" гэж бүртгүүлнэ |
+| Service account | **Зөвхөн** Vercel env | Сервер таны нэрийн өмнөөс FCM-ээр илгээж, Firestore-д бичнэ. **Бүх эрхтэй** — алдвал хэн ч таны Firebase-ийг удирдана |
+| `ALERT_SECRET` | Vercel env + cron-ийн URL | `api/alert`-ийг танихгүй хүн дуудаж, бүх хэрэглэгч рүү spam хийхээс хамгаална |
 
 </details>
 
@@ -193,15 +189,14 @@ https://<сайт>.vercel.app/api/alert?key=<ALERT_SECRET>&test=1
 
 | Алдаа | Засвар |
 | ----- | ------ |
-| Шат 1: Push дарахад юу ч гарахгүй | Windows / Mac-ийн тохиргоонд Chrome-ийн мэдэгдэл унтраастай байж болно. Эсвэл `sw.js`-д `push` алга — prompt-ыг дахин өг |
-| Шат 2: `npx` "Ok to proceed?" | `y` дар |
-| Шат 2: `401` / `403` | `PRIVATE_KEY`-г солиогүй, эсвэл түлхүүр апп-ын public key-тэй таарахгүй |
-| Шат 2: `404` / `410` | Бүртгэл хуучирсан — утсан дээр мэдэгдлээ унтрааж асаагаад шинэ команд хуул |
+| Шат 1: Test дарсан ч юу ч гарахгүй | Windows / Mac-ийн тохиргоонд Chrome-ийн мэдэгдэл унтраастай байж болно. Апп нээлттэй бол дээд хэсэгт мөр гарна — апп-аа хаагаад дахин туршаад үз |
+| Шат 1: `getToken` алдаа | Vercel линкээр нээсэн эсэх (AI Studio preview-д `sw.js` байхгүй). Web Push key зөв эсэх |
 | iPhone: товч дарахад юу ч болохгүй | Safari-аас биш, **нүүрэнд суусан** апп-аас дар. iOS 16.4+ |
 | Зөвшөөрөл асуухгүй, шууд "blocked" | Өмнө нь **Block** дарсан. Android: Chrome → сайтын тохиргоо → Notifications → Allow. iPhone: Settings → Notifications → Агаар |
+| Шат 3: **Generate new private key** идэвхгүй / "policy" алдаа | Сургууль, байгууллагын Google account хориглодог. Хувийн Gmail-ийн Firebase project ашигла |
 | Шат 3: `401` | `key` буруу эсвэл env нэмээд Redeploy хийгээгүй |
-| Шат 3: `sent: 0` | `pushSubs` хоосон — 4-р алхмыг давт |
-| Шат 3: `500` | Vercel → **Logs** → [Алдаа засах](prompts/push.md) prompt |
+| Шат 3: `sent: 0` | `pushTokens` хоосон — 2, 5-р алхмыг давт |
+| Шат 3: `500` | Vercel → **Logs** → [Алдаа засах](prompts/push.md) prompt. Ихэвчлэн `FIREBASE_SERVICE_ACCOUNT`-ийг дутуу хуулсан |
 | Firestore-д бичигдэхгүй | Rules шинэчлэгдээгүй — AI Studio-д "Firestore Rules-ийг deploy хий" |
 
 </details>
@@ -246,15 +241,15 @@ https://<сайт>.vercel.app/api/alert?key=<ALERT_SECRET>&test=1
 | ------- | --------------- |
 | PWA | Вэб сайт + нүүрэнд icon + мэдэгдэл, Store-гүй |
 | Service worker | Апп хаалттай ч мэдэгдэл хүлээж авдаг файл |
-| VAPID түлхүүр | Public — апп-д, private — зөвхөн backend-д |
-| Push | cron → `api/alert` → Push сервер → утас |
+| Түлхүүр | Web Push key — апп-д; service account — зөвхөн Vercel env-д |
+| Push | cron → `api/alert` → FCM → утас |
 | Сайн мэдэгдэл | Ховор, хэрэгтэй үед, юу хийхийг хэлнэ |
 
 **Гэрийн даалгавар (маргааш):**
 
 | # | Даалгавар | Хаана |
 | - | --------- | ----- |
-| 1 | Гэр бүлийн **3 хүнд** апп-аа суулгаж, мэдэгдлийг асаалга → Firestore `pushSubs`-ийн тоог screenshot | Mobile |
+| 1 | Гэр бүлийн **3 хүнд** апп-аа суулгаж, мэдэгдлийг асаалга → Firestore `pushTokens`-ийн тоог screenshot | Mobile |
 | 2 | Хичээл 6-ын **10 хүний** жагсаалтаа авчир — Хичээл 8-д launch хийнэ | — |
 
 </details>
