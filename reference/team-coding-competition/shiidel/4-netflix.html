@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Netflix</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #141414;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    /* А. Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+    }
+
+    .left {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .logo {
+      color: #e50914;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    .nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .nav a:hover {
+      color: #b3b3b3;
+    }
+
+    .user {
+      width: 40px;
+      height: 40px;
+      border-radius: 6px;
+      background-color: #2563eb;
+      font-size: 24px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Б. Баннер */
+    .banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px 60px;
+      background-color: #4c0519;
+    }
+
+    .banner h1 {
+      font-size: 52px;
+      margin: 0;
+    }
+
+    .banner p {
+      width: 450px;
+      font-size: 18px;
+    }
+
+    .banner button {
+      padding: 12px 28px;
+      border: none;
+      border-radius: 6px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .play {
+      background-color: white;
+    }
+
+    .info {
+      background-color: #6b7280;
+      color: white;
+    }
+
+    .big {
+      font-size: 150px;
+    }
+
+    /* В. Эгнээ */
+    h2 {
+      margin: 25px 40px 12px;
+    }
+
+    .row {
+      display: flex;
+      gap: 12px;
+      padding: 0 40px 30px;
+    }
+
+    .movie {
+      width: 260px;
+    }
+
+    .movie p {
+      margin: 8px 0 0;
+    }
+
+    .poster {
+      height: 150px;
+      border: 3px solid #141414;
+      border-radius: 6px;
+      font-size: 80px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .poster:hover {
+      border-color: white;
+    }
+
+    .p1 { background-color: #1e3a8a; }
+    .p2 { background-color: #166534; }
+    .p3 { background-color: #9a3412; }
+    .p4 { background-color: #581c87; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="left">
+      <div class="logo">NETFLIX</div>
+      <div class="nav">
+        <a href="#">Нүүр</a>
+        <a href="#">Цуврал</a>
+        <a href="#">Кино</a>
+        <a href="#">Миний жагсаалт</a>
+      </div>
+    </div>
+    <div class="user">😎</div>
+  </div>
+
+  <div class="banner">
+    <div>
+      <h1>Шөнийн баатар</h1>
+      <p>Энгийн сурагч шөнө болохоор хотоо хамгаалдаг баатар болно. 2-р улирал гарлаа!</p>
+      <button class="play">▶ Тоглуулах</button>
+      <button class="info">Дэлгэрэнгүй</button>
+    </div>
+    <div class="big">🦸</div>
+  </div>
+
+  <h2>Үргэлжлүүлж үзэх</h2>
+  <div class="row">
+    <div class="movie">
+      <div class="poster p1">🦈</div>
+      <p>Акулын арал</p>
+    </div>
+    <div class="movie">
+      <div class="poster p2">🧟</div>
+      <p>Зомби сургууль</p>
+    </div>
+    <div class="movie">
+      <div class="poster p3">🐉</div>
+      <p>Лууны домог</p>
+    </div>
+    <div class="movie">
+      <div class="poster p4">👻</div>
+      <p>Сүнстэй байшин</p>
+    </div>
+  </div>
+</body>
+</html>
