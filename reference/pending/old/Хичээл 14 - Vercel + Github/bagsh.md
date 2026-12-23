@@ -39,5 +39,5 @@
 
 ## Тэмдэглэл
 
-- Эх сурвалж: `reference/w2/Хичээл 3/readme.md` (GitHub + Vercel).
+- Эх сурвалж: `reference/w2/Хичээл 3 - GitHub, Vercel deploy/readme.md` (GitHub + Vercel).
 - AI Studio ↔ GitHub хоёр талын sync 2026 оны зунаас. Нэг хэрэглэгч "in sync" гэсэн ч push ороогүй гэж мэдээлсэн — 2-р алхмын 5 нь үүнд.
