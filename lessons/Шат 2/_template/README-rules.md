@@ -48,4 +48,8 @@
 | Төслийг "Агаарын апп" гэж товчилсон | Утгатай бүтэн нэр: "Агаарын бохирдлын мэдэгдэл" |
 | Firestore Rules-ийг гараар хуулж Publish хийлгэсэн | Firestore-ийг AI Studio үүсгэсэн бол Rules-ийг ч prompt-оор засуул (AI Studio deploy хийнэ) |
 | Хамтрагчийн болон өөрийн апп-ын постерыг ялгаагүй бичсэн | Хамтрагчийнх = апп **дотор** (`ads`), өөрийнх = апп-ын **гадна** (QR-тай, гэр бүл / ангид илгээнэ) |
-| Push-ийг `web-push` CLI-аар туршуулсан — сурагчдад ойлгомжгүй | FCM: Firebase Console → **Send test message**. Service account зөвхөн Vercel env-д, `firebase-admin` зөвхөн `api/alert`-д |
+| Push-ийг `web-push` CLI-аар туршуулсан — сурагчдад ойлгомжгүй | Терминалгүй: `keys.html` → Vercel env → `api/alert?test=1` линк |
+| Push-ийг FCM + service account-аар төлөвлөсөн | AI Studio-гийн Starter Tier Firebase зөвшөөрдөггүй (2026.12.25). Стандарт Web Push ашигла (Хичээл 8). Шинэ Firebase боломж заахаас өмнө Starter Tier дээр турш |
+| `web-push` 4.x-ийг `import webpush from` гэж бичүүлсэн → зөвхөн Vercel дээр 500 | `import { sendNotification } from 'web-push'`. Шинэ prompt-ыг AI Studio preview-д биш, **Vercel дээр** бүтэн урсгалаар туршаад сурагчдад өг; build log-ийн warning-ийг унш |
+| AI Studio-д `next build` ажиллуулахыг хүссэн → 8 мин гацсан | Prompt-д build бүү оруул |
+| Дэлгэцийн алхмыг зөвхөн текстээр бичсэн | Курсор хөдөлдөг богино бичлэг (`images/*.webp`) + тэмдэглэсэн screenshot. Нууц түлхүүр харагдахгүй |

@@ -2,7 +2,7 @@
 
 ## 1. Линкийн зураг (Gemini)
 
-Хичээл 5-ын QR-тай постероо хавсаргаад:
+**1-р постероо** ([poster.md](poster.md)) хавсаргаад:
 
 ```text
 Энэ постерыг линк хуваалцахад гарах зураг болго: 1200×630, хэвтээ.
@@ -20,10 +20,10 @@
 ```text
 Сайтыг хуваалцахад бэлэн болго:
 1. Хавсаргасан зургийг public/og.png болгож хадгал.
-2. index.html-д: title, description (Монгол хэлээр, 1 өгүүлбэр),
+2. Хуудасны head / metadata-д (аппын одоогийн бүтцийг дага): title, description (Монгол хэлээр, 1 өгүүлбэр),
    Open Graph (og:title, og:description, og:image = бүтэн https хаягаар og.png, og:url),
    twitter:card = summary_large_image.
 3. Favicon — апп-ын өнгөөр энгийн дугуй, дотор нь "A".
-4. Vercel Web Analytics нэм: @vercel/analytics, Vite-д inject() дууд.
+4. Vercel Web Analytics нэм: @vercel/analytics, энэ framework-д тохирох аргаар.
 5. Утсан дээр (375px) хэвтээ гүйлгэгч гарахгүй байх ёстой — шалгаж зас.
 ```

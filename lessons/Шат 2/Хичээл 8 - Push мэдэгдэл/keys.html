@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Push түлхүүр үүсгэгч</title>
+<style>
+  body { font: 18px/1.5 system-ui, sans-serif; background: #fffdf5; color: #111; margin: 0; padding: 32px 20px; }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 30px; margin: 0 0 8px; }
+  button { font: inherit; font-weight: 700; padding: 12px 20px; margin: 8px 8px 8px 0; border: 2px solid #111; border-radius: 12px; background: #d9f24f; color: #111; cursor: pointer; }
+  button:disabled { opacity: .4; cursor: default; }
+  button:focus-visible { outline: 3px solid #2f3cff; outline-offset: 2px; }
+  pre { background: #fff; border: 2px solid #111; border-radius: 12px; padding: 16px; font-size: 15px; white-space: pre-wrap; overflow-wrap: anywhere; min-height: 72px; }
+  .warn { border-left: 6px solid #e5381b; padding: 4px 0 4px 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Push түлхүүр үүсгэгч</h1>
+  <p>Түлхүүр зөвхөн таны компьютер дээр үүснэ. Интернэтээр хаашаа ч явахгүй.</p>
+  <button id="make">1. Түлхүүр үүсгэх</button>
+  <button id="copy" disabled>2. Бүгдийг хуулах</button>
+  <button id="copySecret" disabled>3. ALERT_SECRET хуулах</button>
+  <pre id="out">Эхлээд 1-р товчийг дар.</pre>
+  <p id="msg" role="status"></p>
+  <p class="warn"><b>Нууц!</b> Зөвхөн Vercel → Environment Variables-д буулга. AI chat, GitHub, Messenger, screenshot-д бүү оруул.</p>
+  <hr style="margin:32px 0">
+  <h2>ALERT_SECRET-ээ мартсан уу?</h2>
+  <p>Зөвхөн үүнийг шинээр үүсгэнэ. VAPID түлхүүрүүд хэвээр үлдэнэ, бүртгүүлсэн хүмүүст нөлөөлөхгүй.</p>
+  <button id="newSecret">Зөвхөн ALERT_SECRET шинээр үүсгэж хуулах</button>
+  <p id="msg2" role="status"></p>
+</main>
+<script>
+  // Тоон түлхүүрийг вебд тохирох текст болгоно
+  const toText = (bytes) =>
+    btoa(String.fromCharCode(...new Uint8Array(bytes)))
+      .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+
+  const $ = (id) => document.getElementById(id);
+  let env = '';
+  let alertSecret = '';
+
+  $('make').onclick = async () => {
+    const pair = await crypto.subtle.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, true, ['sign', 'verify']);
+    const publicKey = toText(await crypto.subtle.exportKey('raw', pair.publicKey));
+    const privateKey = (await crypto.subtle.exportKey('jwk', pair.privateKey)).d;
+    alertSecret = toText(crypto.getRandomValues(new Uint8Array(18)));
+
+    env = `VAPID_PUBLIC_KEY=${publicKey}\nVAPID_PRIVATE_KEY=${privateKey}\nALERT_SECRET=${alertSecret}`;
+    $('out').textContent = `VAPID_PUBLIC_KEY=${publicKey}\nVAPID_PRIVATE_KEY=•••••••• (нууц)\nALERT_SECRET=•••••••• (нууц)`;
+    $('copy').disabled = $('copySecret').disabled = false;
+    $('msg').textContent = 'Бэлэн. Одоо 2-р товчийг дар.';
+  };
+
+  const copyText = async (text) => {
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      const box = document.createElement('textarea');
+      box.value = text;
+      document.body.append(box);
+      box.select();
+      document.execCommand('copy');
+      box.remove();
+    }
+  };
+
+  $('copy').onclick = async () => {
+    await copyText(env);
+    $('msg').textContent = 'Хуулагдлаа ✓ Vercel → Settings → Environment Variables → эхний Key нүдэнд буулга.';
+  };
+
+  $('copySecret').onclick = async () => {
+    await copyText(alertSecret);
+    $('msg').textContent = 'ALERT_SECRET хуулагдлаа ✓ api/alert линкний key= ард буулга.';
+  };
+
+  // VAPID түлхүүрт хүрэхгүй, ганц шинэ нууц үг
+  $('newSecret').onclick = async () => {
+    const fresh = toText(crypto.getRandomValues(new Uint8Array(18)));
+    await copyText(fresh);
+    $('msg2').textContent = `Хуулагдлаа ✓ ${fresh} — Notepad-д хадгал. Дараа нь Vercel → ALERT_SECRET → Edit → Save → Redeploy.`;
+  };
+</script>
+</body>
+</html>
