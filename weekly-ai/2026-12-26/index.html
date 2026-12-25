@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly Dose of AI · 2026-12-26</title>
+<style>
+:root{--ink:#111418;--mute:#4B5057;--line:#E3E5E8;--bg:#FFFFFF;--soft:#F7F7F8;--acc:#C2410C;--acc-soft:#FFF4ED;--teal:#0F766E;--s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:64px;--s7:96px}
+*{box-sizing:border-box}
+html{font-size:18px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.6}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--s3)}
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px;font-size:.8rem;color:var(--mute)}
+.brand{font-weight:700;color:var(--ink);letter-spacing:.02em}
+.top nav a{margin-left:var(--s3);color:var(--mute);text-decoration:none}
+.top nav a:hover{color:var(--ink);text-decoration:underline}
+.hero{padding:var(--s7) 0 var(--s6);background:var(--soft);border-bottom:1px solid var(--line)}
+.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin:0 0 var(--s2)}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.08;margin:0 0 var(--s3);letter-spacing:-.02em;max-width:18ch}
+.lede{font-size:1.25rem;max-width:46ch;color:var(--mute);margin:0}
+.meta{margin-top:var(--s4);font-size:.8rem;color:var(--mute)}
+.meta b{color:var(--ink)}
+section{padding:var(--s6) 0}
+h2{font-size:clamp(1.7rem,3.4vw,2.3rem);margin:0 0 var(--s1);letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0 0 var(--s5);max-width:60ch}
+.item{border-top:2px solid var(--ink);padding:var(--s3) 0 var(--s6)}
+.item-head{display:flex;align-items:center;gap:var(--s2);margin-bottom:var(--s3)}
+.num{font-size:2.6rem;font-weight:800;line-height:1;color:var(--acc);font-variant-numeric:tabular-nums}
+.ico{width:32px;height:32px;color:var(--ink)}
+.kicker{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.item-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s5) var(--s4)}
+.copy{grid-column:span 7}
+.viz{grid-column:span 5}
+h3{font-size:clamp(1.4rem,2.6vw,1.8rem);line-height:1.25;margin:0 0 var(--s3)}
+h4{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:var(--s3) 0 var(--s1)}
+.copy p{margin:0}
+ul{margin:0;padding-left:1.2em}
+li{margin-bottom:var(--s1)}
+.can{background:var(--acc-soft);border-left:4px solid var(--acc);padding:var(--s2) var(--s3);margin:var(--s3) 0}
+.can-label{display:block;font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#9A3412;margin-bottom:4px}
+.links{font-size:.8rem;color:var(--mute)}
+.links a{word-break:break-word}
+.chart{margin:0;border:1px solid var(--line);padding:var(--s3);background:#fff}
+.chart figcaption{font-weight:700;font-size:.9rem;margin-bottom:var(--s2)}
+.chart svg{width:100%;height:auto;display:block;font-family:inherit}
+.src{font-size:.7rem;color:var(--mute);margin:var(--s2) 0 0}
+.task{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.task-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s4)}
+.task-main{grid-column:span 7}
+.task-side{grid-column:span 5}
+.steps{list-style:none;padding:0;margin:var(--s3) 0 0}
+.steps li{display:flex;gap:var(--s2);align-items:flex-start;padding:var(--s2) 0;border-top:1px solid var(--line);margin:0}
+.steps input{width:24px;height:24px;margin:2px 0 0;accent-color:var(--acc);flex:none}
+.steps label{cursor:pointer}
+.steps input:checked + label{color:var(--mute);text-decoration:line-through}
+.box{border:1px solid var(--ink);padding:var(--s3);background:#fff}
+.box h4{margin-top:0}
+blockquote{margin:0;font-size:clamp(1.25rem,2.4vw,1.6rem);line-height:1.5;max-width:44ch;border-left:4px solid var(--acc);padding-left:var(--s3)}
+.say p{margin:0 0 var(--s2)}
+.byline{margin-top:var(--s3);font-size:.8rem;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:var(--s4) 0;font-size:.75rem;color:var(--mute)}
+@media(max-width:860px){
+ html{font-size:17px}
+ .copy,.viz,.task-main,.task-side{grid-column:1/-1}
+ .hero{padding:var(--s6) 0 var(--s5)}
+ section{padding:var(--s5) 0}
+ .top nav{display:none}
+}
+@media print{.top nav{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><span class="brand">Weekly Dose of AI</span><nav><a href="#top5">Топ 5</a><a href="#task">Даалгавар</a><a href="#say">Багшийн үг</a></nav></div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <p class="eyebrow">AI Summer Bootcamp · 2026-12-26</p>
+  <h1>AI-аар бүтээж, олж, хурдасгасан таван түүх</h1>
+  <p class="lede">Нэг хүн AI-аар тоглоом, бизнес, automation хийж байна. Чи ч эхлэж чадна.</p>
+  <p class="meta"><b>Багш:</b> Bayasaa · <b>Огноо:</b> 2026-12-26 · <b>Сэдэв:</b> тоглоом, мөнгө, automation, animation, шинэ tool</p>
+</div></div>
+
+<section id="top5"><div class="wrap">
+  <h2>Топ 5</h2>
+  <p class="sub">Тоо баримт бүр эх сурвалжтай. Эх сурвалжийн огноог card бүр дээр заасан. Ихэнх тоо нь хүмүүсийн өөрсдийнх нь мэдээлсэн тул аудитлаагүй.</p>
+  
+<article class="item" id="i1">
+  <div class="item-head"><span class="num">01</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v2a3 3 0 0 1-5.2 2L15 15H9l-1.8 2A3 3 0 0 1 2 15v-2a4 4 0 0 1 4-4z"/><path d="M8 11v3M6.5 12.5h3"/><circle cx="15.5" cy="12" r=".6"/><circle cx="17.5" cy="13.5" r=".6"/></svg><span class="kicker">Тоглоом · Steam</span></div>
+  <div class="item-grid">
+    <div class="copy">
+      <h3>Кодчилж мэдэхгүй байсан залуу AI-аар тоглоом хийж, 7 хоногт $1.33 сая цуглуулав</h3>
+      <h4>Юу вэ?</h4><p>SlotBound бол Steam дээрх roguelike auto-battler тоглоом. 28 настай Min Kim (Өмнөд Солонгос) өмнө нь код, зураг, game dev-ийн туршлагагүй байсан бөгөөд OpenAI Codex, Claude, Gemini ашиглан нэг гаруй жил хийжээ.</p>
+      <h4>Үр дүн</h4><ul><li>Нэг хувь $9.99. Эхний 7 хоногт нийт <b>$1,332,409</b> (gross), <b>211,139</b> хувь зарагдсан.</li><li>Эхний 48 цагт ≈ <b>$356,000</b>. Дундаж тоглолт <b>5 цаг 59 мин</b>, Steam шүүмжийн 91% эерэг.</li><li>Анхаар: AI-ийн ихэнх тоглоом бага олдог. Жишээ нь Calc Quest ≈ $120, Sprout ≈ $6 (MobileGamer). SlotBound-ийн тоо Steam screenshot болон хоёрдогч эх сурвалжид тулгуурласан. Нийтлэл 2026-11-25-ны, энэ долоо хоногийнх биш.</li><li>Min Kim: сурах ёстой зүйл нь код биш, «асуудлыг яг зөв тайлбарлах» чадвар байсан гэжээ.</li></ul>
+      <div class="can"><span class="can-label">Чи ч хийж чадна</span><p>Дуртай тоглоомынхоо нэг дүрмийг 5 өгүүлбэрээр бичээд, AI-аар нэг HTML файл болгон хийлгэж, найзуудтайгаа тоглоод үз.</p></div>
+      <p class="links"><span>Эх сурвалж:</span> <a href="https://aifrontierpost.com/articles/slotbound-vibe-coded-game-1-33-million-steam/" target="_blank" rel="noopener">AI Frontier Post</a> · <a href="https://www.tweaktown.com/news/114914/this-vibe-coded-indie-game-from-a-first-time-solo-developer-has-raked-in-over-dollars1-million-on-steam/index.html" target="_blank" rel="noopener">TweakTown</a> · <a href="https://mobilegamer.biz/are-the-new-wave-of-solo-ai-game-makers-making-any-money-no-not-really/" target="_blank" rel="noopener">MobileGamer</a></p>
+    </div>
+    <div class="viz"><figure class="chart"><figcaption>SlotBound: нийт орлого (gross), USD</figcaption><svg viewBox="0 0 400 270" role="img" aria-labelledby="tv" xmlns="http://www.w3.org/2000/svg"><title id="tv">SlotBound: нийт орлого (gross), USD</title><line x1="64" y1="200.0" x2="384" y2="200.0" stroke="#E3E5E8"/><text x="56" y="204.0" text-anchor="end" font-size="12" fill="#4B5057">$0</text><line x1="64" y1="141.3" x2="384" y2="141.3" stroke="#E3E5E8"/><text x="56" y="145.3" text-anchor="end" font-size="12" fill="#4B5057">$500K</text><line x1="64" y1="82.7" x2="384" y2="82.7" stroke="#E3E5E8"/><text x="56" y="86.7" text-anchor="end" font-size="12" fill="#4B5057">$1M</text><line x1="64" y1="24.0" x2="384" y2="24.0" stroke="#E3E5E8"/><text x="56" y="28.0" text-anchor="end" font-size="12" fill="#4B5057">$1.5M</text><line x1="64" y1="24" x2="64" y2="200" stroke="#111418" stroke-width="1.5"/><line x1="64" y1="200" x2="384" y2="200" stroke="#111418" stroke-width="1.5"/><rect x="106.7" y="158.2" width="96" height="41.8" fill="#8A9099"/><text x="154.7" y="152.2" text-anchor="middle" font-size="14" font-weight="700" fill="#111418">$356,000</text><text x="154.7" y="218" text-anchor="middle" font-size="13" font-weight="600" fill="#111418">Эхний 48 цаг</text><text x="154.7" y="234" text-anchor="middle" font-size="12" fill="#4B5057">≈ 50,000 хувь</text><rect x="245.3" y="43.7" width="96" height="156.3" fill="#C2410C"/><text x="293.3" y="37.7" text-anchor="middle" font-size="14" font-weight="700" fill="#111418">$1,332,409</text><text x="293.3" y="218" text-anchor="middle" font-size="13" font-weight="600" fill="#111418">Эхний 7 хоног</text><text x="293.3" y="234" text-anchor="middle" font-size="12" fill="#4B5057">211,139 хувь</text><text x="64" y="264" font-size="11" fill="#4B5057">Нэгж: USD · нэг хувь $9.99</text></svg><p class="src">Эх сурвалж: <a href="https://aifrontierpost.com/articles/slotbound-vibe-coded-game-1-33-million-steam/" target="_blank" rel="noopener">AI Frontier Post</a>, <a href="https://www.tweaktown.com/news/114914/this-vibe-coded-indie-game-from-a-first-time-solo-developer-has-raked-in-over-dollars1-million-on-steam/index.html" target="_blank" rel="noopener">TweakTown</a></p></figure></div>
+  </div>
+</article>
+<article class="item" id="i2">
+  <div class="item-head"><span class="num">02</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.2c-.6-.8-1.5-1.2-2.5-1.2-1.4 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2c-1 0-2-.4-2.6-1.2M12 6v2M12 16v2"/></svg><span class="kicker">Бизнес · Мөнгө</span></div>
+  <div class="item-grid">
+    <div class="copy">
+      <h3>Нэг хүн, ажилтангүй: Pieter Levels-ийн AI бүтээгдэхүүнүүд</h3>
+      <h4>Юу вэ?</h4><p>Pieter Levels ганцаараа Photo AI, VibeJam, Interior AI зэрэг бүтээгдэхүүнээ ажиллуулдаг бөгөөд Claude Code-оо production server дээрээ ажиллуулдаг. Marc Lou ч адил: TrustMRR-ийнхаа анхны leaderboard-ыг Cursor-оор 6 цагт хийсэн.</p>
+      <h4>Үр дүн</h4><ul><li>Pieter-ийн бизнесийн орлого сард ≈ <b>$200K–$250K</b> (2026-09 нийтлэл). Бүтээгдэхүүн бүрийн тоо графикт.</li><li>TrustMRR эхний жилдээ <b>4 сая</b> зочин, <b>$427,610</b> орлого, 90% margin.</li><li>Бүх тоо өөрсдийнх нь мэдээлсэн, аудитлаагүй.</li></ul>
+      <div class="can"><span class="can-label">Чи ч хийж чадна</span><p>Ангийнхаа нэг жижиг асуудлыг (жишээ нь хичээлийн хуваарь) шийддэг нэг хуудастай tool-ийн санаа бичиж, нэр өг.</p></div>
+      <p class="links"><span>Эх сурвалж:</span> <a href="https://www.aisolotrend.com/en/articles/ai-solopreneurs-2026-public-revenue" target="_blank" rel="noopener">AI Solopreneur Trend (2026-12-14)</a></p>
+    </div>
+    <div class="viz"><figure class="chart"><figcaption>Pieter Levels: бүтээгдэхүүн тус бүрийн сарын орлого</figcaption><svg viewBox="0 0 400 208" role="img" aria-labelledby="t1788257052976698136 d1788257052976698136" xmlns="http://www.w3.org/2000/svg"><title id="t1788257052976698136">Pieter Levels: бүтээгдэхүүн тус бүрийн сарын орлого</title><desc id="d1788257052976698136">Photo AI: $68K; VibeJam: $44K; Interior AI: $23K</desc><line x1="8.0" y1="8" x2="8.0" y2="164" stroke="#E3E5E8" stroke-width="1"/><text x="8.0" y="182" text-anchor="start" font-size="12" fill="#4B5057">$0</text><line x1="87.0" y1="8" x2="87.0" y2="164" stroke="#E3E5E8" stroke-width="1"/><text x="87.0" y="182" text-anchor="middle" font-size="12" fill="#4B5057">$20K</text><line x1="166.0" y1="8" x2="166.0" y2="164" stroke="#E3E5E8" stroke-width="1"/><text x="166.0" y="182" text-anchor="middle" font-size="12" fill="#4B5057">$40K</text><line x1="245.0" y1="8" x2="245.0" y2="164" stroke="#E3E5E8" stroke-width="1"/><text x="245.0" y="182" text-anchor="middle" font-size="12" fill="#4B5057">$60K</text><line x1="324.0" y1="8" x2="324.0" y2="164" stroke="#E3E5E8" stroke-width="1"/><text x="324.0" y="182" text-anchor="middle" font-size="12" fill="#4B5057">$80K</text><line x1="8" y1="8" x2="8" y2="164" stroke="#111418" stroke-width="1.5"/><line x1="8" y1="164" x2="324" y2="164" stroke="#111418" stroke-width="1.5"/><text x="14" y="25" font-size="13" font-weight="600" fill="#111418">Photo AI</text><rect x="8" y="32" width="268.6" height="20" fill="#C2410C"/><text x="282.6" y="47" font-size="13" font-weight="700" fill="#111418">$68K</text><text x="14" y="77" font-size="13" font-weight="600" fill="#111418">VibeJam</text><rect x="8" y="84" width="173.8" height="20" fill="#C2410C"/><text x="187.8" y="99" font-size="13" font-weight="700" fill="#111418">$44K</text><text x="14" y="129" font-size="13" font-weight="600" fill="#111418">Interior AI</text><rect x="8" y="136" width="90.8" height="20" fill="#C2410C"/><text x="104.8" y="151" font-size="13" font-weight="700" fill="#111418">$23K</text><text x="8" y="204" font-size="11" fill="#4B5057">Нэгж: мянган USD / сар · өөрийн мэдээлэл</text></svg><p class="src">Эх сурвалж: <a href="https://www.aisolotrend.com/en/articles/ai-solopreneurs-2026-public-revenue" target="_blank" rel="noopener">AI Solopreneur Trend, 2026-12-14</a></p></figure></div>
+  </div>
+</article>
+<article class="item" id="i3">
+  <div class="item-head"><span class="num">03</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg><span class="kicker">Automation · Бизнес</span></div>
+  <div class="item-grid">
+    <div class="copy">
+      <h3>Orshot: зураг, video, PDF-ийг кодоор автоматаар үүсгэдэг нэг хүний бизнес</h3>
+      <h4>Юу вэ?</h4><p>Rishi Mohan ганцаараа Orshot хэмээх API хийсэн. Програм өөрөө зураг, video, PDF үүсгэдэг тул хүн гараар давтаж хийх шаардлагагүй. Дотор нь AI design agent Claude Sonnet 5 дээр ажилладаг.</p>
+      <h4>Үр дүн</h4><ul><li>MRR 3-р сард дор хаяж <b>$5,000</b>, 10-р сарын сүүлд дор хаяж <b>$10,000</b>.</li><li><b>28,000+</b> хэрэглэгч. 11-р сард нээлттэй хуудсандаа <b>$12,115</b> орлого тэмдэглэсэн.</li></ul>
+      <div class="can"><span class="can-label">Чи ч хийж чадна</span><p>Python-оор найзуудынхаа 10 нэрээр төрсөн өдрийн мэндчилгээний зургийг нэг дор үүсгэ.</p></div>
+      <p class="links"><span>Эх сурвалж:</span> <a href="https://www.aisolotrend.com/en/articles/ai-solopreneurs-2026-public-revenue" target="_blank" rel="noopener">AI Solopreneur Trend (2026-12-14)</a></p>
+    </div>
+    <div class="viz"><figure class="chart"><figcaption>Orshot: сарын давтагдах орлого (MRR)</figcaption><svg viewBox="0 0 400 156" role="img" aria-labelledby="t6736785569021062452 d6736785569021062452" xmlns="http://www.w3.org/2000/svg"><title id="t6736785569021062452">Orshot: сарын давтагдах орлого (MRR)</title><desc id="d6736785569021062452">2026 оны 3-р сар (дор хаяж): $5K; 2026 оны 10-р сарын сүүл (дор хаяж): $10K</desc><line x1="8.0" y1="8" x2="8.0" y2="112" stroke="#E3E5E8" stroke-width="1"/><text x="8.0" y="130" text-anchor="start" font-size="12" fill="#4B5057">$0</text><line x1="87.0" y1="8" x2="87.0" y2="112" stroke="#E3E5E8" stroke-width="1"/><text x="87.0" y="130" text-anchor="middle" font-size="12" fill="#4B5057">$3K</text><line x1="166.0" y1="8" x2="166.0" y2="112" stroke="#E3E5E8" stroke-width="1"/><text x="166.0" y="130" text-anchor="middle" font-size="12" fill="#4B5057">$6K</text><line x1="245.0" y1="8" x2="245.0" y2="112" stroke="#E3E5E8" stroke-width="1"/><text x="245.0" y="130" text-anchor="middle" font-size="12" fill="#4B5057">$9K</text><line x1="324.0" y1="8" x2="324.0" y2="112" stroke="#E3E5E8" stroke-width="1"/><text x="324.0" y="130" text-anchor="middle" font-size="12" fill="#4B5057">$12K</text><line x1="8" y1="8" x2="8" y2="112" stroke="#111418" stroke-width="1.5"/><line x1="8" y1="112" x2="324" y2="112" stroke="#111418" stroke-width="1.5"/><text x="14" y="25" font-size="13" font-weight="600" fill="#111418">2026 оны 3-р сар (дор хаяж)</text><rect x="8" y="32" width="131.7" height="20" fill="#8A9099"/><text x="145.7" y="47" font-size="13" font-weight="700" fill="#111418">$5K</text><text x="14" y="77" font-size="13" font-weight="600" fill="#111418">2026 оны 10-р сарын сүүл (дор хаяж)</text><rect x="8" y="84" width="263.3" height="20" fill="#C2410C"/><text x="277.3" y="99" font-size="13" font-weight="700" fill="#111418">$10K</text><text x="8" y="152" font-size="11" fill="#4B5057">Нэгж: мянган USD / сар · «дор хаяж»</text></svg><p class="src">Эх сурвалж: <a href="https://www.aisolotrend.com/en/articles/ai-solopreneurs-2026-public-revenue" target="_blank" rel="noopener">AI Solopreneur Trend, 2026-12-14</a></p></figure></div>
+  </div>
+</article>
+<article class="item" id="i4">
+  <div class="item-head"><span class="num">04</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4"/></svg><span class="kicker">Animation · Video</span></div>
+  <div class="item-grid">
+    <div class="copy">
+      <h3>Энэ долоо хоногийн AI video мэдээ: 45–60 секундийн клип, секундийн үнэ $0.08</h3>
+      <h4>Юу вэ?</h4><p>12-р сарын 14–16-нд гурван шинэ зүйл гарсан: Kling 4.5 Preview (45 секунд хүртэл, 480p draft), Google Flow agent (олон cut-тай 60 секунд хүртэл), Meta Muse Video 2. Lumier нь chat-ээр video хийдэг studio.</p>
+      <h4>Үр дүн</h4><ul><li>Muse Video 2: секундэд <b>$0.08</b>. 10 секундийн клип ≈ <b>$0.80</b> (миний тооцоо).</li><li>Lumier-ийн үнэгүй багц: нэг удаагийн <b>100 credit</b>.</li><li>Анхаар: Google Flow agent зөвхөн Google AI Ultra, 18+ хэрэглэгчид. Хүүхдүүд багш, эцэг эхтэйгээ хамт эсвэл насны шаардлагыг шалгаад ашигла.</li></ul>
+      <div class="can"><span class="can-label">Чи ч хийж чадна</span><p>30 секундийн animation-ны script бичээд 6 зураглал болгон хуваа (storyboard). Үүнийг AI video tool-д өгөх prompt болгоно.</p></div>
+      <p class="links"><span>Эх сурвалж:</span> <a href="https://evoris.pages.dev/en/knowledge/ai/updates/ai-tools-weekly-2026-12-20/" target="_blank" rel="noopener">EVORIS (2026-12-21)</a> · <a href="https://www.thetoolnerd.com/p/new-ai-tools-this-week-dec-22-2026" target="_blank" rel="noopener">The Tool Nerd (2026-12-22)</a></p>
+    </div>
+    <div class="viz"><figure class="chart"><figcaption>AI video: нэг клипийн дээд урт (секунд)</figcaption><svg viewBox="0 0 400 156" role="img" aria-labelledby="t7499292783007039975 d7499292783007039975" xmlns="http://www.w3.org/2000/svg"><title id="t7499292783007039975">AI video: нэг клипийн дээд урт (секунд)</title><desc id="d7499292783007039975">Kling 4.5 Preview (12-14): 45с; Google Flow agent (12-15): 60с</desc><line x1="8.0" y1="8" x2="8.0" y2="112" stroke="#E3E5E8" stroke-width="1"/><text x="8.0" y="130" text-anchor="start" font-size="12" fill="#4B5057">0</text><line x1="87.0" y1="8" x2="87.0" y2="112" stroke="#E3E5E8" stroke-width="1"/><text x="87.0" y="130" text-anchor="middle" font-size="12" fill="#4B5057">15с</text><line x1="166.0" y1="8" x2="166.0" y2="112" stroke="#E3E5E8" stroke-width="1"/><text x="166.0" y="130" text-anchor="middle" font-size="12" fill="#4B5057">30с</text><line x1="245.0" y1="8" x2="245.0" y2="112" stroke="#E3E5E8" stroke-width="1"/><text x="245.0" y="130" text-anchor="middle" font-size="12" fill="#4B5057">45с</text><line x1="324.0" y1="8" x2="324.0" y2="112" stroke="#E3E5E8" stroke-width="1"/><text x="324.0" y="130" text-anchor="middle" font-size="12" fill="#4B5057">60с</text><line x1="8" y1="8" x2="8" y2="112" stroke="#111418" stroke-width="1.5"/><line x1="8" y1="112" x2="324" y2="112" stroke="#111418" stroke-width="1.5"/><text x="14" y="25" font-size="13" font-weight="600" fill="#111418">Kling 4.5 Preview (12-14)</text><rect x="8" y="32" width="237.0" height="20" fill="#C2410C"/><text x="251.0" y="47" font-size="13" font-weight="700" fill="#111418">45с</text><text x="14" y="77" font-size="13" font-weight="600" fill="#111418">Google Flow agent (12-15)</text><rect x="8" y="84" width="316.0" height="20" fill="#C2410C"/><text x="330.0" y="99" font-size="13" font-weight="700" fill="#111418">60с</text><text x="8" y="152" font-size="11" fill="#4B5057">Нэгж: секунд · Flow: зөвхөн 18+</text></svg><p class="src">Эх сурвалж: <a href="https://evoris.pages.dev/en/knowledge/ai/updates/ai-tools-weekly-2026-12-20/" target="_blank" rel="noopener">EVORIS, 2026-12-21</a></p></figure></div>
+  </div>
+</article>
+<article class="item" id="i5">
+  <div class="item-head"><span class="num">05</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg><span class="kicker">Шинэ tool · Open model</span></div>
+  <div class="item-grid">
+    <div class="copy">
+      <h3>Нээлттэй model-ууд 12–25 дахин хямд болж, жижиг төсөлд боломжтой боллоо</h3>
+      <h4>Юу вэ?</h4><p>12-р сарын 17-нд Mistral 5 Flash ба Nano гарсан, weights нь нээлттэй. Мөн 12-р сарын 18-нд Meta Muse Glimmer 1.5 (Apache 2.0) Ollama дээр гарсан.</p>
+      <h4>Үр дүн</h4><ul><li>1 сая output token: Gemini Helium <b>$7.50</b>, Mistral 5 Flash <b>$0.60</b>, Nano <b>$0.30</b>.</li><li>Flash нь Helium-аас 12.5 дахин, Nano 25 дахин хямд (миний тооцоо). Үнэ бага байх тусам олон удаа туршиж болно.</li></ul>
+      <div class="can"><span class="can-label">Чи ч хийж чадна</span><p>Ollama суулгаад компьютертээ багтах жижиг model татаж, 3 асуулт тавь. Ямар асуултад сайн, ямар асуултад муу байгааг тэмдэглэ.</p></div>
+      <p class="links"><span>Эх сурвалж:</span> <a href="https://campusxblogs.substack.com/p/top-ai-news-of-the-week-42-december" target="_blank" rel="noopener">CampusX (2026-12-20)</a> · <a href="https://evoris.pages.dev/en/knowledge/ai/updates/ai-tools-weekly-2026-12-20/" target="_blank" rel="noopener">EVORIS (2026-12-21)</a></p>
+    </div>
+    <div class="viz"><figure class="chart"><figcaption>Output үнэ: 1 сая token тутамд, USD</figcaption><svg viewBox="0 0 400 208" role="img" aria-labelledby="t5517932929001372030 d5517932929001372030" xmlns="http://www.w3.org/2000/svg"><title id="t5517932929001372030">Output үнэ: 1 сая token тутамд, USD</title><desc id="d5517932929001372030">Gemini Helium: $7.5; Mistral 5 Flash (нээлттэй): $0.6; Mistral 5 Nano (нээлттэй): $0.3</desc><line x1="8.0" y1="8" x2="8.0" y2="164" stroke="#E3E5E8" stroke-width="1"/><text x="8.0" y="182" text-anchor="start" font-size="12" fill="#4B5057">$0</text><line x1="87.0" y1="8" x2="87.0" y2="164" stroke="#E3E5E8" stroke-width="1"/><text x="87.0" y="182" text-anchor="middle" font-size="12" fill="#4B5057">$2</text><line x1="166.0" y1="8" x2="166.0" y2="164" stroke="#E3E5E8" stroke-width="1"/><text x="166.0" y="182" text-anchor="middle" font-size="12" fill="#4B5057">$4</text><line x1="245.0" y1="8" x2="245.0" y2="164" stroke="#E3E5E8" stroke-width="1"/><text x="245.0" y="182" text-anchor="middle" font-size="12" fill="#4B5057">$6</text><line x1="324.0" y1="8" x2="324.0" y2="164" stroke="#E3E5E8" stroke-width="1"/><text x="324.0" y="182" text-anchor="middle" font-size="12" fill="#4B5057">$8</text><line x1="8" y1="8" x2="8" y2="164" stroke="#111418" stroke-width="1.5"/><line x1="8" y1="164" x2="324" y2="164" stroke="#111418" stroke-width="1.5"/><text x="14" y="25" font-size="13" font-weight="600" fill="#111418">Gemini Helium</text><rect x="8" y="32" width="296.2" height="20" fill="#8A9099"/><text x="310.2" y="47" font-size="13" font-weight="700" fill="#111418">$7.5</text><text x="14" y="77" font-size="13" font-weight="600" fill="#111418">Mistral 5 Flash (нээлттэй)</text><rect x="8" y="84" width="23.7" height="20" fill="#C2410C"/><text x="37.7" y="99" font-size="13" font-weight="700" fill="#111418">$0.6</text><text x="14" y="129" font-size="13" font-weight="600" fill="#111418">Mistral 5 Nano (нээлттэй)</text><rect x="8" y="136" width="11.8" height="20" fill="#C2410C"/><text x="25.9" y="151" font-size="13" font-weight="700" fill="#111418">$0.3</text><text x="8" y="204" font-size="11" fill="#4B5057">Нэгж: USD / 1 сая output token</text></svg><p class="src">Эх сурвалж: <a href="https://campusxblogs.substack.com/p/top-ai-news-of-the-week-42-december" target="_blank" rel="noopener">CampusX, 2026-12-20</a></p></figure></div>
+  </div>
+</article>
+</div></section>
+
+<section class="task" id="task"><div class="wrap">
+  <div class="task-grid">
+    <div class="task-main">
+      <p class="eyebrow">Энэ долоо хоногийн даалгавар</p>
+      <h2>Нэг дүрэмтэй, нэг файлтай тоглоом</h2>
+      <p>Min Kim-ийн хэлснээр хамгийн чухал чадвар нь асуудлыг яг зөв тайлбарлах. Үүнийг туршъя.</p>
+      <ul class="steps">
+        <li><input type="checkbox" id="s1"><label for="s1">Дуртай тоглоомынхоо нэг дүрмийг 5 өгүүлбэрээр бич (ямар дүр, юу хийдэг, яаж яладаг).</label></li>
+        <li><input type="checkbox" id="s2"><label for="s2">AI-д «нэг index.html файл болгож хийж өг» гэж өг. Файлыг browser дээр нээ.</label></li>
+        <li><input type="checkbox" id="s3"><label for="s3">3 удаа тоглож, 1 алдаа эсвэл дутагдал ол. Түүнийг 2 өгүүлбэрээр тайлбарлаад AI-гаар засуул.</label></li>
+        <li><input type="checkbox" id="s4"><label for="s4">Дараагийн хичээлд найзуудадаа тоглуул. Өмнөх болон дараах prompt-оо зэрэгцүүл.</label></li>
+      </ul>
+    </div>
+    <div class="task-side"><div class="box"><h4>Шалгуур</h4><p>Тоглоом нээгдэж байна, дүрэм нь ойлгомжтой, 1 алдаагаа засаж чадсан, prompt-оо хоёр хувилбараар харуулж чадсан.</p></div></div>
+  </div>
+</div></section>
+
+<section id="say"><div class="wrap say">
+  <p class="eyebrow">Урам өгөх 30 секунд</p>
+  <blockquote>
+    <p>Энэ долоо хоногийн нэг зүйлийг л санаарай. Min Kim өмнө нь код бичиж байгаагүй. Тэр хамгийн чухал зүйл нь «асуудлаа яг зөв тайлбарлах» гэдгийг ойлгосон. Чи энэ чадварыг өнөөдөр эхэлж болно. Бүгд нь тэр шиг мөнгө олдоггүй. Гэхдээ бүтээсэн болгон чамайг ахиулна. Харин бүтээхгүй бол юу ч өөрчлөгдөхгүй. Тиймээс энэ долоо хоногт нэг жижиг зүйл бүтээгээд, надад үзүүл.</p>
+  </blockquote>
+  <p class="byline">Багш Bayasaa · Бямба/Ням гарагт танилцуулах</p>
+</div></section>
+</main>
+<footer><div class="wrap">Weekly Dose of AI · 2026-12-26 · Бүх линк шинэ tab дээр нээгдэнэ. Тоо баримт нь эх сурвалжийн мэдээлэл бөгөөд бие даан баталгаажуулаагүй.</div></footer>
+</body>
+</html>
