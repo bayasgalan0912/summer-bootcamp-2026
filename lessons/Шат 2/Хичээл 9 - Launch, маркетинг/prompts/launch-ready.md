@@ -25,5 +25,13 @@
    twitter:card = summary_large_image.
 3. Favicon — апп-ын өнгөөр энгийн дугуй, дотор нь "A".
 4. Vercel Web Analytics нэм: @vercel/analytics, энэ framework-д тохирох аргаар.
+   <Analytics /> бүх хуудсанд нэг удаа (Next.js: app/layout.tsx, Vite: main файл). Build бүү ажиллуул.
 5. Утсан дээр (375px) хэвтээ гүйлгэгч гарахгүй байх ёстой — шалгаж зас.
+```
+
+**Зөвхөн Analytics нэмэх бол** (зураг, гарчиг бэлэн бол):
+
+```text
+Vercel Web Analytics нэм: @vercel/analytics суулгаад <Analytics /> component-ийг энэ framework-д тохирох
+аргаар бүх хуудсанд нэг удаа тавь. Бусад зүйлийг бүү өөрчил. Build бүү ажиллуул.
 ```

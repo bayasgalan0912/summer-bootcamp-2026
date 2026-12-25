@@ -106,13 +106,41 @@ Alex Hormozi, "$100M Offers" — үнэ цэнийн тэгшитгэл: **(Хү
 **Зорилго:** Messenger, Facebook-т линк илгээхэд зураг, гарчигтай харагдана; хэдэн хүн нээснийг тоолно.
 
 1. **1-р постероо** Gemini-д өгч **хэвтээ** болгуул, AI Studio-д нэм: [prompts/launch-ready.md](prompts/launch-ready.md).
-2. Push → Vercel → project → **Analytics** → **Enable**.
-3. **Шалга:**
+2. [vercel.com](https://vercel.com) → өөрийн project → **Analytics** (1) → **Enable** (2).
+
+<img src="images/analytics-1-enable.png" width="800">
+
+> Доорх 12,729 бол **Demo Data** (жишээ тоо) — чиний сайтынх биш.
+
+3. **Hobby** (үнэгүй) сонгогдсон эсэхийг хар (3) → **Enable** (4). Pro **бүү сонго** — төлбөртэй.
+
+<img src="images/analytics-2-hobby.png" width="450">
+
+4. AI Studio → GitHub → **Push** → Vercel deploy дуусахыг хүлээ. Код deploy болоогүй бол тоо 0 хэвээр.
+5. **Шалга:**
 
 | Шалгах | Хэрхэн |
 | ------ | ------ |
 | Линкийн зураг | Өөртөө Messenger-ээр линкээ илгээ — зураг, гарчиг гарав уу? |
-| Analytics | Утсаараа нээ → хэдэн минутын дараа 1 visitor |
+| Analytics | Сайтаа утсаараа нээ → 1 минутын дараа Analytics хуудсаа refresh → 1 visitor |
+
+<details>
+<summary>Analytics-ийг хэрхэн унших вэ?</summary>
+
+<br>
+
+<img src="images/analytics-3-result.png" width="800">
+
+| # | Хэсэг | Ямар асуултад хариулах вэ? |
+| - | ----- | -------------------------- |
+| 1 | Visitors | Хэдэн **хүн** орсон бэ? (Page Views = нийт хэдэн удаа нээсэн) |
+| 2 | Pages | Аль хуудсыг хамгийн их үзэж байна? |
+| 3 | Referrers | Хаанаас ирсэн бэ? (Facebook, Google…) |
+| 4 | Countries, Devices | Аль улсаас, утсаар уу, компьютерээр үү? |
+
+Үнэгүй хувилбар: сард 50,000 үзэлт, сүүлийн 30 хоног.
+
+</details>
 
 <details>
 <summary>Постероо шууд ашиглаж болохгүй юу?</summary>
@@ -126,7 +154,7 @@ Messenger, Facebook линкийн зургийг **хэвтээ** (1200×630) �
 
 - Messenger хуучин зураг харуулна: Facebook [Sharing Debugger](https://developers.facebook.com/tools/debug/)-т линкээ оруулж **Scrape Again**.
 - `og:image` харьцангуй хаягтай (`/og.png`) бол ажиллахгүй — бүтэн `https://...vercel.app/og.png` байх ёстой.
-- Analytics хоосон: `@vercel/analytics` нэмэгдсэн эсэх, Redeploy хийсэн эсэхийг шалга. Ad blocker-тэй browser тоологдохгүй.
+- Analytics 0 хэвээр: `package.json`-д `@vercel/analytics` байгаа эсэх, Push хийсний дараах deploy **Ready** болсон эсэхийг шалга. Ad blocker-тэй browser тоологдохгүй.
 
 </details>
 
