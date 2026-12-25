@@ -34,7 +34,7 @@ flowchart LR
 
 | Хэрэгтэй                        | Шалга                                  |
 | ------------------------------- | -------------------------------------- |
-| AI Studio Build portfolio       | Хичээл 7-д хийсэн апп нээгдэж байна уу |
+| AI Studio Build portfolio       | Хичээл 9-д хийсэн апп нээгдэж байна уу |
 | GitHub sync + Vercel            | Vercel линк ажиллаж байна уу           |
 | Google account                  | Firebase-д нэвтрэнэ                    |
 | Discord account + өөрийн server | Байхгүй бол: **+** → **Create My Own** |
