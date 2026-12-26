@@ -53,6 +53,6 @@
 | `web-push` 4.x-ийг `import webpush from` гэж бичүүлсэн → зөвхөн Vercel дээр 500 | `import { sendNotification } from 'web-push'`. Шинэ prompt-ыг AI Studio preview-д биш, **Vercel дээр** бүтэн урсгалаар туршаад сурагчдад өг; build log-ийн warning-ийг унш |
 | AI Studio-д `next build` ажиллуулахыг хүссэн → 8 мин гацсан | Prompt-д build бүү оруул |
 | Дэлгэцийн алхмыг зөвхөн текстээр бичсэн | Курсор хөдөлдөг богино бичлэг (`images/*.webp`) + тэмдэглэсэн screenshot. Нууц түлхүүр харагдахгүй |
-| Монгол дууг Fish Audio-гоор уншуулсан — дуудлага муу | Fish Audio = англи. Монгол = өөрийн хоолой, эсвэл Gemini TTS (AI Studio → Audio) |
+| Монгол дууг Fish Audio-гоор уншуулсан — дуудлага муу | Fish Audio = англи. Монгол = Gemini TTS (AI Studio → Audio), нэмэлт нь өөрийн хоолой / OmniVoice |
 | Fish Audio Lip Sync-ийг үнэгүй гэж төлөвлөсөн | Төлбөртэй (Plus). Дүр яриулах = Adobe Express Animate characters |
 | "Постероо ол" гэх мэт яагаад хийж байгаа нь ойлгомжгүй алхам | Дасгал бүрийн үр дүн **дараагийнхдаа** хэрэглэгдэнэ. 0-р хэсэгт зураглалаар харуул |
