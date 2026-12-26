@@ -52,7 +52,7 @@
 | 6 | [Утасны апп](Хичээл%206%20-%20Утасны%20апп): нэг API — олон апп, утасны апп хийх 3 зам, `npx create-expo-app` → Expo Go, agent prompt-оор вэбтэй ижил логик (free tier хэмнэлт); нэмэлт: Google Maps ажиллахгүй бол Leaflet | Copilot / Codex / Antigravity, Expo Go |
 | 7 | [PWA](Хичээл%207%20-%20PWA): утас ба вэбийн хэрэглээ (тоо), утасны апп — 4 шат, PWA ба Expo, вэбээ PWA болгож утсанд суулгах | AI Studio |
 | 8 | [Push мэдэгдэл](Хичээл%208%20-%20Push%20мэдэгдэл): стандарт Web Push, түлхүүр → Vercel env, `api/alert`, AQI 151+ үед өдөрт 2 удаа автоматаар (cron); апп бүрийн дутууг олох [боломжийн жагсаалт](Хичээл%208%20-%20Push%20мэдэгдэл/checklist.md) | AI Studio, Vercel, cron-job.org |
-| 9 | [Launch, маркетинг](Хичээл%209%20-%20Launch,%20маркетинг): 3 постер (асуудал → боломж → суулгах), OG зураг, Vercel Analytics, үнэ цэнийн тэгшитгэл (Hormozi) → `offer-builder` skill, нийтлэх, санал авах форм, анхны 10 хэрэглэгч · нэмэлт: дуут зар, MT5 түүх → алдаа → TradingView indicator | ChatGPT / Claude skill, ElevenLabs, Google Forms, TradingView |
+| 9 | [Launch, маркетинг](Хичээл%209%20-%20Launch,%20маркетинг): өмнө хийсэн агаарын постероо өөрийн хоолойтой 15 сек видео реклам болгох, OG зураг, Vercel Analytics, илгээх, санал авах форм, анхны 10 хэрэглэгч | Gemini, Kling, CapCut, Google Forms |
 
 </details>
 

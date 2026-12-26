@@ -200,7 +200,7 @@ Playtest my obby from spawn to finish. Tell me which jumps are impossible or too
 > **Public** болгох = ID / насны баталгаажуулалт хэрэгтэй (Roblox-ийн дүрэм). Хичээл дээр **хийхгүй**.
 
 3. **Бичлэг** (Demo Day-д): `F5` → `Win+Alt+R` → эхнээс барианд хүртэл **30–60 сек** тогло.
-4. Бичлэгээ portfolio-ийн "Тоглоомууд"-д карт болгож нэм (Хичээл 17 шиг).
+4. Бичлэгээ portfolio-ийн "Тоглоомууд"-д карт болгож нэм (Хичээл 10 шиг).
 
 </details>
 
