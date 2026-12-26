@@ -25,6 +25,8 @@
 
 Сэдвийн дараалал шинэчлэгдэж болно.
 
+**Хичээл бүрийн эхэнд:** [Эхлэл 10 минут](lessons/AI/Эхлэл%2010%20минут) — 10 сонирхолтой AI туршилт
+
 **Нэмэлт AI хичээл:** [Anime Guess JSON](lessons/AI/Anime%20Guess) — тоглоомоо JSON дататай сайжруулах · [Idol Coach](lessons/AI/Idol%20Coach) — сайтдаа AI чат · [Service захиалга](lessons/AI/Service%20захиалга) — Adult 16+: Firestore + Discord · [NotebookLM](lessons/AI/NotebookLM) — сурах бичгээ podcast болгох · [Live translation, NotebookLM, Claude](lessons/AI/Live%20translation%2C%20Notebook%20LM%2C%20Claude)
 
 **Дараалал:** HTML/CSS → AI-аар апп, тоглоом бүтээх.
