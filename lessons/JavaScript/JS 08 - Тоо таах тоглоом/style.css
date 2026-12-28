@@ -1,0 +1,57 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: #533483;
+  transition: background 0.3s;
+}
+
+.card {
+  width: 90%;
+  max-width: 480px;
+  padding: 32px;
+  text-align: center;
+  background: white;
+  border-radius: 24px;
+}
+
+button {
+  padding: 14px 24px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  background: #16213e;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e94560;
+}
+
+input {
+  width: 120px;
+  padding: 12px;
+  font-size: 20px;
+  text-align: center;
+  border: 3px solid #533483;
+  border-radius: 12px;
+}
+
+h2 {
+  min-height: 60px;
+  color: #533483;
+}
+
+.hoyrdogch {
+  color: #16213e;
+  background: #e0e0e0;
+}
