@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: white;
+  background: #16213e;
+}
+
+#baganuud {
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+#baganuud div {
+  width: 34px;
+  background: #4cc9f0;
+  border-radius: 6px 6px 0 0;
+}
+
+#baganuud .jishij-bga {
+  background: #e94560;
+}
+
+#baganuud .bolson {
+  background: #80ed99;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
