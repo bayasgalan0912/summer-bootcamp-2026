@@ -20,6 +20,7 @@
 1. `js-01` хавтас үүсгээд VSCode-д нээ (**Open Folder**).
 2. [index.html](index.html), [main.js](main.js)-ийг татаж аваад (**Download raw file**) хавтсандаа хий.
 3. Кодоо `main.js`-д бич. **Ctrl+S** → браузерт **F5**.
+4. Дасгал бүрийг дуусаад кодоо сонгоод **Ctrl+/** (comment) дар. Эс тэгвэл `let x` давхардаж алдаа өгнө.
 
 </details>
 
