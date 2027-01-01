@@ -6,7 +6,7 @@
 
 | #  | Хичээл | Хэрэгсэл | Үр дүн |
 | -- | ------ | -------- | ------ |
-| G1 | [3D браузер тоглоом](G1%20-%203D%20браузер%20тоглоом) | AI Studio (Three.js) | 3D runner тоглоом + Vercel линк |
+| G1 | [3D браузер тоглоом](../Хичээл%2012%20-%203D%20тоглоом) | AI Studio (Three.js) | 3D runner тоглоом + Vercel линк |
 | G2 | [AI 3D model](G2%20-%20AI%203D%20model) | Gemini → Tripo / Meshy | Өөрийн баатар 3D болж G1-д орно |
 | G3 | [Roblox + Assistant](G3%20-%20Roblox%20%2B%20Assistant) | Roblox Studio, Assistant, Cube 3D | Obby: саад, coin, checkpoint |
 | G4 | [Roblox MCP + Publish](G4%20-%20Roblox%20MCP%20%2B%20Publish) | Assistant, MCP (багш demo) | Сайжруулсан Obby + бичлэг |
