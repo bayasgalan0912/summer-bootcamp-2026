@@ -37,8 +37,9 @@
 | 04 for давталт | w6 lesson16 | `1XBTeo6enx8`, `Zrci_8LCY-M` (бодолт) |
 | 05 Давталтын бодлого | w6 lesson17 | `XHLmyO8jfsQ` (нэмэлт) |
 | 06 Массив | w6 lesson18 | `lT4FGjZuuag` |
-| _дараагийн:_ for + массив | w7 lesson19 | — |
-| _дараагийн:_ Функц, функцийн бодлого | w7 lesson20, 21 | `tPp99i5_Kjo`, `n7E1EXcYeZ0` (бодолт) |
+| 07 for ба массив | w7 lesson19 | — |
+| 08 Функц | w7 lesson20 | `tPp99i5_Kjo`, `n7E1EXcYeZ0` (бодолт, 1–7) |
+| 09 Функцийн бодлого | w7 lesson21 | — |
 | _дараагийн:_ Тоо таах (prompt) | w8 lesson22 | — |
 | _дараагийн:_ React: component, state, map | w8–w10 lesson23–30 | `UJdgnI-RKdM`, `Rt44bao83mY`, `AavU60x-JUg`, `ZyZyFQjOjrA` |
 | _дараагийн:_ React тоглоом: тоо таах, Fast click, X–O | w11–w12 lesson31–35 | `fIh4YSTwe24`, `1granYknAmI`, `n8YStE5nsZM`, `RlZfOMNEPuk`, `20IoiuLIShA` |
