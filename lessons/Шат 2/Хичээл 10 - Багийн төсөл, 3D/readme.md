@@ -96,6 +96,8 @@ Gemini-гээр 3 тоглоомыг задлаад **2 санааг** нь ав
 
 <img src="images/trailer.jpg" width="720">
 
+**Жишээ видео:** [Говийн Гал](https://notebook.google.com/notebook/b7c03368-af22-4d6e-8fd8-7d47501b4276) → баруун талын **Studio** хэсгээс нээ.
+
 </details>
 
 <details>
@@ -124,7 +126,7 @@ Gemini-гээр 3 тоглоомыг задлаад **2 санааг** нь ав
 
 - **Хэрэгсэл 2 л байна:** Gemini → NotebookLM. 3D хуудас, indicator, дэлгүүр зэргийг дараагийн хичээлүүдэд: [3d.md](prompts/3d.md), [trade.md](prompts/trade.md), [delguur.md](prompts/delguur.md), [busad.md](prompts/busad.md), [project.md](prompts/project.md), [tripo.md](prompts/tripo.md).
 - **Бодит хугацаа (туршсан):** судалгаа 40 сек, зохиомж 1–2 мин, Short видео ~5 мин, Explainer ~8 мин.
-- **Туршсан видео:** [Говийн Гал — notebook](https://notebook.google.com/notebook/b7c03368-af22-4d6e-8fd8-7d47501b4276) (одоогоор зөвхөн багшийн account-аар нээгдэнэ). Ангид эхэнд нь үзүүлбэл сонирхол татна.
+- **Туршсан видео:** [Говийн Гал — notebook](https://notebook.google.com/notebook/b7c03368-af22-4d6e-8fd8-7d47501b4276) (линктэй хүн бүр үзнэ, хуулах эрхгүй). Ангид эхэнд нь үзүүлбэл сонирхол татна.
 - **Хичээлийн өмнө:** сурагчийн account дээр **Video Overview → Short** гарч байгааг шалга.
 - Project Zomboid зэрэг хүчирхийлэлтэй тоглоомын **санааг** л авна, ангид тоглуулахгүй.
 
