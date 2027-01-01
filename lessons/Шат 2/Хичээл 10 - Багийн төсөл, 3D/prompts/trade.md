@@ -28,9 +28,17 @@ TradingView Pine Script v6 indicator бич (strategy биш).
 Код бүтнээр, дараа нь мөр бүлэг бүр юу хийдгийг 5 богино мөрөөр тайлбарла.
 ```
 
-3. [tradingview.com](https://www.tradingview.com) → chart → **Pine Editor** → кодоо буулга → **Add to chart**.
+3. [tradingview.com/chart](https://www.tradingview.com/chart/) → баруун доод **9 цэг** → **Pine Editor** → хуучин кодыг бүгдийг сонгоод (`Ctrl+A`) кодоо буулга → **Add to chart**.
+
+<img src="../images/pine-editor.jpg" width="720">
+
 4. Улаан алдаа гарвал бүтнээр нь AI-д: `Зөвхөн энэ алдааг зас, бусдыг бүү өөрчил: [АЛДАА]`.
-5. **Шалга:** 3 дохиог гараар хар. Дүрэм үнэхээр биелсэн байна уу?
+5. Chart хоосон харагдвал `Alt+R` дар.
+6. **Шалга:** 3 дохиог (ногоон гурвалжин) гараар хар. Дүрэм үнэхээр биелсэн байна уу?
+
+<img src="../images/indicator.jpg" width="720">
+
+Зүүн дээд буланд байгаа **SELL / BUY** товчийг бүү дар.
 
 Үнэгүй хувилбар: нэг chart дээр 2 indicator.
 

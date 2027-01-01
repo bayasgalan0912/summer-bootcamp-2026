@@ -11,7 +11,7 @@
 ## Хичээл 10
 
 1. Roblox Studio → **New → Baseplate** → **Assistant** нээ.
-2. Эхлээд төлөвлүүл:
+2. Эхлээд төлөвлүүл. Assistant-ийн бичих хэсгийн цэснээс **Plan** сонго (эсвэл `/plan` гэж бич):
 
 ```text
 We are making a small Roblox game.
@@ -20,7 +20,7 @@ Main rule: [ГОЛ ДҮРЭМ — жишээ: touch a sheep to carry it to the f
 Plan only the first version: one small map and this one rule. 5 short steps. Do not build yet.
 ```
 
-3. Төлөвлөгөө таарвал:
+3. Төлөвлөгөөг унш. Таарвал **Build** бүү дар (бүгдийг нэг дор хийчихнэ) — Plan горимоос гараад:
 
 ```text
 Build step 1 only. Keep the map small, all ground and walls anchored. Do not add anything else.
@@ -39,8 +39,8 @@ Then playtest it and fix any errors in Output.
 <details>
 <summary>Дасгал 1-ийн 3D загвараа оруулах</summary>
 
-1. **3D Import** → файлаа сонго → **Import**. Албан ёсны заавар `.gltf`, `.fbx`, `.obj` гэж бичсэн. `.glb` орохгүй бол Tripo-гоос **FBX** тат.
-2. Нэг mesh 20,000 гурвалжнаас хэтэрвэл Roblox өөрөө багасгана.
+1. **File → Import** → `main.glb` файлаа сонго → **Import**. Орохгүй бол Tripo-гийн Export дээр **FBX** сонгож дахин тат.
+2. Дасгал 1-д Polycount **20000** сонгосон бол Roblox-ын хязгаарт багтана.
 3. Хэт том бол: `Scale the selected model to 5 studs tall and anchor it.`
 
 Creator Store-ийн үнэгүй загварт хортой script байж болно. Өөрийн хийсэн эсвэл Assistant-аар гаргуулсныг ашигла.
