@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <rect width="960" height="470" fill="#ffffff"/>
+
+  <!-- App window -->
+  <rect x="16" y="16" width="928" height="190" rx="18" fill="#FFF7ED" stroke="#FDBA74" stroke-width="2"/>
+  <circle cx="44" cy="42" r="7" fill="#F87171"/>
+  <circle cx="66" cy="42" r="7" fill="#FBBF24"/>
+  <circle cx="88" cy="42" r="7" fill="#34D399"/>
+  <text x="480" y="48" text-anchor="middle" font-size="20" font-weight="700" fill="#9A3412">Claude desktop — 3 горим</text>
+
+  <g text-anchor="middle">
+    <rect x="40" y="70" width="280" height="116" rx="14" fill="#fff" stroke="#FDBA74" stroke-width="2"/>
+    <text x="180" y="108" font-size="24" font-weight="700" fill="#7C2D12">Chat</text>
+    <text x="180" y="138" font-size="16" fill="#57534E">Асуух, ярилцах</text>
+    <text x="180" y="162" font-size="14" fill="#A8A29E">= вэб чатбот</text>
+
+    <rect x="340" y="70" width="280" height="116" rx="14" fill="#EA580C"/>
+    <text x="480" y="108" font-size="24" font-weight="700" fill="#fff">Cowork</text>
+    <text x="480" y="138" font-size="16" fill="#fff">Компьютер дээр ажил хийнэ</text>
+    <text x="480" y="162" font-size="14" fill="#FFEDD5">файл, Excel, вэб · ChatGPT: Work</text>
+
+    <rect x="640" y="70" width="280" height="116" rx="14" fill="#fff" stroke="#FDBA74" stroke-width="2"/>
+    <text x="780" y="108" font-size="24" font-weight="700" fill="#7C2D12">Code</text>
+    <text x="780" y="138" font-size="16" fill="#57534E">Вэб, апп бичнэ</text>
+    <text x="780" y="162" font-size="14" fill="#A8A29E">ChatGPT: Codex</text>
+  </g>
+
+  <text x="480" y="244" text-anchor="middle" font-size="18" font-weight="700" fill="#334155">+ нэмэлт хүч (бүх горимд)</text>
+
+  <g text-anchor="middle">
+    <!-- row 1 -->
+    <rect x="16" y="262" width="300" height="90" rx="14" fill="#EEF2FF"/>
+    <text x="166" y="298" font-size="19" font-weight="700" fill="#3730A3">Connectors</text>
+    <text x="166" y="326" font-size="15" fill="#475569">Gmail, Calendar, Drive</text>
+
+    <rect x="330" y="262" width="300" height="90" rx="14" fill="#ECFDF5"/>
+    <text x="480" y="298" font-size="19" font-weight="700" fill="#065F46">Skills</text>
+    <text x="480" y="326" font-size="15" fill="#475569">Нэг заагаад олон ашиглана</text>
+
+    <rect x="644" y="262" width="300" height="90" rx="14" fill="#FEF3C7"/>
+    <text x="794" y="298" font-size="19" font-weight="700" fill="#92400E">Scheduled</text>
+    <text x="794" y="326" font-size="15" fill="#475569">Өглөө 07:00-д өөрөө</text>
+
+    <!-- row 2 -->
+    <rect x="16" y="364" width="300" height="90" rx="14" fill="#FCE7F3"/>
+    <text x="166" y="400" font-size="19" font-weight="700" fill="#9D174D">Dispatch</text>
+    <text x="166" y="428" font-size="15" fill="#475569">Утаснаас даалгавар өгнө</text>
+
+    <rect x="330" y="364" width="300" height="90" rx="14" fill="#E0F2FE"/>
+    <text x="480" y="400" font-size="19" font-weight="700" fill="#075985">Chrome</text>
+    <text x="480" y="428" font-size="15" fill="#475569">Нэвтэрсэн сайтаа уншина</text>
+
+    <rect x="644" y="364" width="300" height="90" rx="14" fill="#F1F5F9"/>
+    <text x="794" y="400" font-size="19" font-weight="700" fill="#334155">Projects, Memory</text>
+    <text x="794" y="428" font-size="15" fill="#475569">Таныг, төслийг санана</text>
+  </g>
+</svg>

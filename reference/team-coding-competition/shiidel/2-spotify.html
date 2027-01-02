@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Spotify</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #121212;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    .player {
+      width: 320px;
+      padding: 25px;
+      border-radius: 16px;
+      background-color: #1db954;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .cover {
+      width: 250px;
+      height: 250px;
+      border-radius: 10px;
+      background-color: #121212;
+      font-size: 110px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h2 {
+      margin: 20px 0 5px;
+    }
+
+    p {
+      margin: 0 0 20px;
+    }
+
+    .buttons {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .buttons button {
+      width: 50px;
+      height: 50px;
+      border: none;
+      border-radius: 50%;
+      background-color: #121212;
+      color: white;
+      font-size: 20px;
+    }
+
+    .buttons .play {
+      width: 70px;
+      height: 70px;
+      background-color: white;
+      color: black;
+      font-size: 28px;
+    }
+
+    .buttons button:hover {
+      background-color: #facc15;
+    }
+  </style>
+</head>
+<body>
+  <div class="player">
+    <div class="cover">🎧</div>
+    <h2>Миний дуртай дуу</h2>
+    <p>The Hu</p>
+    <div class="buttons">
+      <button>⏮</button>
+      <button class="play">▶</button>
+      <button>⏭</button>
+    </div>
+  </div>
+</body>
+</html>

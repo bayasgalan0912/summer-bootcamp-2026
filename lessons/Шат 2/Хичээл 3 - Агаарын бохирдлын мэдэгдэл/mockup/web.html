@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<title>Агаар — вэб mockup</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#14213D; --ink-2:rgba(20,33,61,.62); --line:rgba(20,33,61,.18);
+          --glass:rgba(255,255,255,.32); --mono:"JetBrains Mono",Menlo,monospace; --sans:"Inter",Arial,sans-serif; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:var(--sans); color:var(--ink); background:#F4F5F7; padding:28px; }
+  .win { width:1280px; height:780px; border-radius:22px; overflow:hidden; display:flex; position:relative;
+         background:linear-gradient(180deg,#E6DCCB 0%,#D7C3A6 33%,#BFA58C 67%,#9C8478 100%); border:1px solid rgba(0,0,0,.08); }
+  .win::before { content:""; position:absolute; inset:0; filter:blur(14px);
+         background:radial-gradient(50% 25% at 55% 45%,rgba(255,245,230,.4),transparent 70%); }
+  .win > * { position:relative; }
+  .cap { font:500 10px var(--mono); letter-spacing:.08em; text-transform:uppercase; color:var(--ink-2); }
+  .meta { font:400 12px var(--mono); color:var(--ink-2); letter-spacing:.04em; }
+
+  /* Зүүн жагсаалт — Apple Weather шиг */
+  .side { width:290px; padding:26px 18px; background:rgba(255,255,255,.18); border-right:1px solid rgba(255,255,255,.35);
+          display:flex; flex-direction:column; gap:8px; }
+  .dots3 { display:flex; gap:7px; margin-bottom:14px; } .dots3 i { width:12px; height:12px; border-radius:50%; background:rgba(20,33,61,.18); }
+  .loc { display:flex; justify-content:space-between; padding:13px 14px; border-radius:14px; }
+  .loc.on { background:rgba(255,255,255,.45); }
+  .loc b { font:500 15px var(--sans); display:block; } .loc small { font:400 11px var(--mono); color:var(--ink-2); }
+  .loc span { font:300 30px/1 var(--sans); }
+  .side .foot { margin-top:auto; }
+
+  /* Гол хэсэг */
+  .main { flex:1; padding:30px 36px; display:flex; flex-direction:column; }
+  .hero { display:flex; justify-content:space-between; align-items:flex-start; }
+  .big { font:200 132px/1 var(--sans); letter-spacing:-.04em; margin-top:10px; }
+  .level { font:400 26px var(--sans); }
+  .nums { display:flex; gap:18px; font:400 12px var(--mono); color:var(--ink-2); margin-top:10px; }
+  .steps { display:flex; flex-direction:column; gap:4px; } .steps i { width:10px; height:10px; border:1px solid var(--ink-2); border-radius:2px; }
+  .steps i.on { background:var(--ink); border-color:var(--ink); width:15px; margin-left:-2.5px; }
+  .scale { width:360px; margin-top:20px; }
+  .bar { position:relative; height:5px; border-radius:3px; background:linear-gradient(90deg,#34C759,#FFD60A 25%,#FF9F0A 45%,#FF453A 62%,#AF52DE 80%,#7B3F2A); }
+  .bar b { position:absolute; top:-4px; left:calc(60% - 6px); width:13px; height:13px; border-radius:50%; background:#fff; border:2px solid var(--ink); }
+  .ticks { display:flex; justify-content:space-between; font:400 10px var(--mono); color:var(--ink-2); margin-top:6px; }
+
+  .grid { margin-top:auto; display:grid; grid-template-columns:1fr 1fr 1.25fr; grid-template-rows:180px 150px; gap:14px; }
+  .card { background:var(--glass); backdrop-filter:blur(14px); border:1px solid rgba(255,255,255,.45); border-radius:20px; padding:16px 18px; overflow:hidden; position:relative; }
+  .card .cap { margin-bottom:10px; }
+  .say { font:500 19px/1.35 var(--sans); } .risk { font:400 13px var(--sans); color:var(--ink-2); margin-top:10px; }
+  .tip { display:flex; gap:12px; padding:7px 0; border-bottom:1px solid var(--line); font-size:14px; } .tip b { font:500 11px var(--mono); color:var(--ink-2); padding-top:2px; }
+  .map { grid-row:span 2; }
+  .map svg { position:absolute; inset:0; }
+  .dot { position:absolute; width:34px; height:34px; border-radius:50%; display:grid; place-items:center; font:500 11px var(--mono); color:#fff;
+         border:2px solid rgba(255,255,255,.85); transform:translate(-50%,-50%); }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; } .chip { font-size:12px; padding:6px 11px; border-radius:99px; background:rgba(255,255,255,.45); }
+  .prods { display:flex; gap:10px; } .prod { flex:1; } .thumb { height:46px; border-radius:10px; margin-bottom:8px; }
+  .pname { font:500 13px var(--sans); } .pinfo { font:400 10px var(--mono); color:var(--ink-2); margin-top:3px; }
+</style>
+</head>
+<body>
+<div class="win">
+  <aside class="side">
+    <div class="dots3"><i></i><i></i><i></i></div>
+    <div class="cap" style="margin-bottom:6px">Станц</div>
+    <div class="loc on"><div><b>Баянзүрх</b><small>08:00 · Муу</small></div><span>182</span></div>
+    <div class="loc"><div><b>Сүхбаатар</b><small>08:00 · Маш муу</small></div><span>241</span></div>
+    <div class="loc"><div><b>Сонгинохайрхан</b><small>08:00 · Аюултай</small></div><span>312</span></div>
+    <div class="loc"><div><b>Хан-Уул</b><small>08:00 · Дунд</small></div><span>74</span></div>
+    <div class="loc"><div><b>Зайсан</b><small>08:00 · Сайн</small></div><span>41</span></div>
+    <div class="foot meta">18 станц · aqicn.org</div>
+  </aside>
+
+  <main class="main">
+    <div class="hero">
+      <div>
+        <div class="meta">БАЯНЗҮРХ · 08:00 ШИНЭЧИЛСЭН</div>
+        <div class="big">182</div>
+        <div class="level">Муу</div>
+        <div class="nums"><span>PM2.5 115</span><span>−24°C</span><span>салхи 1 м/с</span></div>
+        <div class="scale"><div class="bar"><b></b></div><div class="ticks"><span>0</span><span>100</span><span>200</span><span>300+</span></div></div>
+      </div>
+      <div class="steps"><i></i><i></i><i></i><i class="on"></i><i></i><i></i></div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="cap">Өнөөдөр</div>
+        <div class="say">Гадуур удаан бүү бай. Маск зүү.</div>
+        <div class="risk">Үгүй бол: ханиалга, харшил.</div>
+      </div>
+      <div class="card">
+        <div class="cap">Юу хийх вэ</div>
+        <div class="tip"><b>01</b>30 минутаас удаан бүү бай</div>
+        <div class="tip"><b>02</b>KN95 маск зүү</div>
+        <div class="tip" style="border:0"><b>03</b>Цонхоо хаа, 14:00-д салхил</div>
+      </div>
+      <div class="card map">
+        <svg viewBox="0 0 400 344" width="100%" height="100%" preserveAspectRatio="none">
+          <g stroke="rgba(20,33,61,.1)"><path d="M0 86H400M0 172H400M0 258H400M100 0V344M200 0V344M300 0V344"/></g>
+          <path d="M-10 280 C 80 245, 140 300, 220 270 S 340 230, 410 255" stroke="rgba(255,255,255,.8)" stroke-width="8" fill="none"/>
+        </svg>
+        <div class="cap">Газрын зураг</div>
+        <div class="dot" style="left:20%;top:32%;background:#7B3F2A">312</div>
+        <div class="dot" style="left:42%;top:24%;background:#AF52DE">241</div>
+        <div class="dot" style="left:60%;top:44%;background:#FF453A">182</div>
+        <div class="dot" style="left:34%;top:56%;background:#FF453A">168</div>
+        <div class="dot" style="left:80%;top:30%;background:#FF9F0A">121</div>
+        <div class="dot" style="left:74%;top:66%;background:#FFD60A;color:#14213D">74</div>
+        <div class="dot" style="left:50%;top:88%;background:#34C759">41</div>
+      </div>
+      <div class="card">
+        <div class="cap">Илүү аюултай</div>
+        <div class="chips"><span class="chip">Хүүхэд</span><span class="chip">Ахмад настан</span><span class="chip">Жирэмсэн эх</span><span class="chip">Амьсгалын өвчтэй</span></div>
+      </div>
+      <div class="card">
+        <div class="cap">Санал болгож буй бараа</div>
+        <div class="prods">
+          <div class="prod"><div class="thumb" style="background:linear-gradient(135deg,#fff,#D9DEE8)"></div><div class="pname">KN95 маск</div><div class="pinfo">12,000₮</div></div>
+          <div class="prod"><div class="thumb" style="background:linear-gradient(135deg,#E7F0FF,#B7CAFA)"></div><div class="pname">HEPA</div><div class="pinfo">89,000₮</div></div>
+          <div class="prod"><div class="thumb" style="background:linear-gradient(135deg,#E8F8FF,#ABE0FD)"></div><div class="pname">Чийгшүүлэгч</div><div class="pinfo">65,000₮</div></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

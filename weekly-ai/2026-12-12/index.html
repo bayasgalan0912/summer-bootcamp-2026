@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly Dose of AI 2026-12-12</title>
+<style>
+:root{
+  --bg:#FFFFFF; --bg-soft:#F7F7F8; --ink:#111827; --ink-2:#4B5563; --line:#E5E7EB;
+  --accent:#C2410C; --accent-soft:#FFF1E8; --teal:#0F766E; --grey:#D1D5DB;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:18px}
+body{background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header.hero{border-bottom:1px solid var(--line);padding:64px 0 48px;background:var(--bg-soft)}
+.eyebrow{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+h1{font-size:clamp(2.2rem,6vw,3.75rem);line-height:1.05;letter-spacing:-.02em;margin:16px 0 24px;font-weight:800}
+.lede{font-size:1.25rem;max-width:44ch;color:var(--ink)}
+.meta{margin-top:24px;color:var(--ink-2);font-size:.9rem}
+.note{margin-top:32px;max-width:68ch;border-left:4px solid var(--accent);padding:8px 16px;font-size:.9rem;color:var(--ink-2);background:var(--bg)}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.75rem;letter-spacing:-.01em;margin-bottom:8px}
+.sub{color:var(--ink-2);margin-bottom:40px}
+.item{display:grid;grid-template-columns:72px 1fr;gap:0 24px;padding:40px 0;border-top:1px solid var(--line)}
+.num{font-size:2.5rem;font-weight:800;color:var(--accent);line-height:1}
+.cols{display:grid;grid-template-columns:repeat(12,1fr);gap:32px}
+.col-text{grid-column:span 7}
+.col-viz{grid-column:span 5}
+h3{font-size:1.4rem;line-height:1.25;margin-bottom:8px}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 8px;border:1px solid var(--ink);margin-bottom:12px}
+.tag.new{background:var(--ink);color:#fff}
+.lbl{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--ink-2);margin:16px 0 4px}
+p{margin-bottom:8px}
+.try{background:var(--accent-soft);border:1px solid #F3C9B0;padding:16px;margin-top:16px}
+.try .lbl{margin-top:0;color:var(--accent)}
+.src{font-size:.85rem;color:var(--ink-2);margin-top:16px}
+.viz{background:var(--bg-soft);border:1px solid var(--line);padding:16px}
+.viz svg{display:block;width:100%;height:auto}
+.viz figcaption{font-size:.8rem;color:var(--ink-2);margin-top:8px}
+.big{font-size:3rem;font-weight:800;line-height:1;color:var(--teal)}
+.bigrow{display:flex;gap:32px;flex-wrap:wrap;margin-bottom:8px}
+.bigrow small{display:block;font-size:.8rem;color:var(--ink-2);margin-top:4px}
+.two{display:grid;grid-template-columns:repeat(12,1fr);gap:32px}
+.two>div{grid-column:span 6}
+.box{border:1px solid var(--line);padding:24px;background:var(--bg)}
+.box h3{margin-bottom:16px}
+ol.steps{padding-left:24px}
+ol.steps li{margin-bottom:8px}
+blockquote{font-size:1.2rem;border-left:4px solid var(--teal);padding-left:16px}
+footer{padding:32px 0 64px;color:var(--ink-2);font-size:.85rem}
+@media(max-width:860px){
+  .col-text,.col-viz,.two>div{grid-column:span 12}
+  .item{grid-template-columns:1fr}
+  .num{margin-bottom:8px}
+  header.hero{padding:40px 0 32px}
+  section{padding:40px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Weekly Dose of AI · AI Summer Bootcamp</div>
+    <h1>Weekly Dose of AI<br>2026-12-12</h1>
+    <p class="lede">Энэ долоо хоногт хүмүүс AI-аар юу бүтээж, хэдийг хэмнэж, хэр олсныг 5 жишээгээр харцгаая.</p>
+    <p class="meta">Хамрах хугацаа: 2026-12-06 – 2026-12-12 · Бүх тоо эх сурвалжаас авсан</p>
+    <p class="note">Шударга тэмдэглэл: 5 зүйлийн 2 нь яг энэ долоо хоногийнх (шошго: "Энэ 7 хоног"). Бусад нь бодит, гэхдээ өмнөх сарын түүх тул огноог нь зааж өгсөн.</p>
+  </div>
+</header>
+
+<section id="top5">
+  <div class="wrap">
+    <h2>Топ 5</h2>
+    <p class="sub">Зураг, game, animation, мөнгө, автоматжуулалт.</p>
+
+    <!-- 1 -->
+    <article class="item">
+      <div class="num">01</div>
+      <div>
+        <div class="cols">
+          <div class="col-text">
+            <span class="tag new">Энэ 7 хоног · 2026-12-08</span>
+            <h3>Google Nano Banana 3: зургийг давхарга болгон засдаг</h3>
+            <p class="lbl">Юу вэ?</p>
+            <p>Google-ийн шинэ зураг үүсгэх AI. Зургийн нэг объектыг сонгоод зөвхөн түүнийг засна, зургийг background, объект, текст гэж layer болгон салгана.</p>
+            <p class="lbl">Ямар давуу тал</p>
+            <p>Transparent background-тай sticker, icon гаргана; hex code-оор өнгө солино; 8K хүртэл томруулна. Дизайнер хэдэн цагаар хийдэг засварыг prompt-оор хийнэ.</p>
+            <div class="try"><p class="lbl">Чи ч хийж чадна</p><p>Өөрийн зурсан дүрийг upload хийж, "цамцыг нь #C2410C өнгөтэй болго" гэж хүсээд sticker болго.</p></div>
+            <p class="src">Эх сурвалж: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google blog</a></p>
+          </div>
+          <div class="col-viz">
+            <figure class="viz">
+              <svg viewBox="0 0 320 200" role="img" aria-label="Nano Banana 3 resolution: native 1K, 2K; upscale 4K, 8K">
+                <line x1="64" y1="16" x2="64" y2="152" stroke="#4B5563"/>
+                <line x1="64" y1="152" x2="304" y2="152" stroke="#4B5563"/>
+                <g font-size="12" fill="#111827">
+                  <text x="56" y="38" text-anchor="end">1K</text><rect x="64" y="22" width="30" height="24" fill="#0F766E"/><text x="100" y="39" fill="#111827">native</text>
+                  <text x="56" y="76" text-anchor="end">2K</text><rect x="64" y="60" width="60" height="24" fill="#0F766E"/><text x="130" y="77">native</text>
+                  <text x="56" y="114" text-anchor="end">4K</text><rect x="64" y="98" width="120" height="24" fill="#C2410C"/><text x="190" y="115">upscale</text>
+                  <text x="56" y="144" text-anchor="end">8K</text><rect x="64" y="128" width="240" height="22" fill="#C2410C"/><text x="296" y="143" text-anchor="end" fill="#fff">upscale</text>
+                </g>
+                <g font-size="11" fill="#4B5563"><text x="64" y="170">0</text><text x="184" y="170" text-anchor="middle">4K</text><text x="304" y="170" text-anchor="end">8K</text></g>
+                <text x="184" y="190" font-size="11" fill="#4B5563" text-anchor="middle">Resolution (K, нэг талын пиксел ≈ ×1024)</text>
+              </svg>
+              <figcaption>Native 1K/2K, upscale 4K/8K. Эх: Google blog.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 2 -->
+    <article class="item">
+      <div class="num">02</div>
+      <div>
+        <div class="cols">
+          <div class="col-text">
+            <span class="tag">2025-12-23 · өмнөх сарын түүх</span>
+            <h3>3 хүн, 30 хоногт, $3,000-оор animation хийжээ</h3>
+            <p class="lbl">Юу вэ?</p>
+            <p>Artlist-ийн 3 хүнтэй баг "First Flight" гэх 2 минутын Christmas animation-ыг Kling 2.6 Pro, Kling O1, Nano Banana Pro ашиглан хийсэн. Дүрийн нүүр царайг ижил байлгахад Nano Banana Pro тусалсан.</p>
+            <p class="lbl">Хэмнэлт</p>
+            <p>Тэдний тооцоогоор $3,000-оос бага. Харьцуулалт: Pixar-ын "Piper" $2M–$5M, 40+ хүн, ~3 жил. Анхаар: энэ бол Artlist-ийн өөрийн маркетинг нийтлэл.</p>
+            <div class="try"><p class="lbl">Чи ч хийж чадна</p><p>10 секундын богино animation-д нэг дүр зохиож, түүнийг 3 өөр байдалд (инээж, гүйж, нисч) зурж дарааллуул.</p></div>
+            <p class="src">Эх сурвалж: <a href="https://artlist.io/blog/short-film-production-created-with-ai-tools/">Artlist blog</a> · Мөн энэ 7 хоногт Black Forest Labs "FLUX 3.1 Video" гарсан: 20 секунд хүртэл клип үүсгэнэ (<a href="https://gigazine.net/gsc_news/en/20261210-flux-3-1-video">Gigazine</a>)</p>
+          </div>
+          <div class="col-viz">
+            <figure class="viz">
+              <svg viewBox="0 0 320 200" role="img" aria-label="Cost: Artlist under 3 thousand dollars versus Pixar Piper 2 to 5 million dollars">
+                <line x1="104" y1="16" x2="104" y2="132" stroke="#4B5563"/>
+                <line x1="104" y1="132" x2="304" y2="132" stroke="#4B5563"/>
+                <g font-size="12" fill="#111827">
+                  <text x="96" y="50" text-anchor="end">Artlist</text>
+                  <rect x="104" y="34" width="1.5" height="24" fill="#C2410C"/>
+                  <text x="114" y="51" font-weight="700">&lt; $3,000</text>
+                  <text x="96" y="104" text-anchor="end">Pixar Piper</text>
+                  <rect x="104" y="88" width="160" height="24" fill="#D1D5DB" stroke="#4B5563"/>
+                  <text x="110" y="105">$2M – $5M (доод хязгаар)</text>
+                </g>
+                <g font-size="11" fill="#4B5563"><text x="104" y="150">0</text><text x="264" y="150" text-anchor="middle">$2M</text></g>
+                <text x="204" y="176" font-size="11" fill="#4B5563" text-anchor="middle">Төсөв (USD, шугаман тэнхлэг)</text>
+              </svg>
+              <figcaption>Artlist-ийн мөр бараг харагдахгүй байгаа нь жинхэнэ харьцаа: ~1/700. Эх: Artlist.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3 -->
+    <article class="item">
+      <div class="num">03</div>
+      <div>
+        <div class="cols">
+          <div class="col-text">
+            <span class="tag">2025-03-05 · хуучин, гэхдээ алдартай</span>
+            <h3>30 минутад хийсэн browser game сард $50,000 олдог гэнэ</h3>
+            <p class="lbl">Юу вэ?</p>
+            <p>Pieter Levels гэх бүтээгч AI ашиглан "fly.pieter.com" гэх browser дээрх нисдэг онгоцны MMO game-ыг 30 минутад хийжээ.</p>
+            <p class="lbl">Хэрхэн мөнгө олсон</p>
+            <p>404 Media: "сард $50,000-аас дээш" гэж бүтээгч өөрөө хэлсэн. Гарчигт нь "Yours probably won't" гэж сануулсан: бүх game ингэж амжилттай болохгүй.</p>
+            <div class="try"><p class="lbl">Чи ч хийж чадна</p><p>AI-д "нэг товчоор үсэрдэг, цэг цуглуулдаг browser game хийж өг" гэж хүс, дараа нь 1 зүйлийг өөрөө өөрчил.</p></div>
+            <p class="src">Эх сурвалж: <a href="https://www.404media.co/this-game-created-by-ai-vibe-coding-makes-50-000-a-month-yours-probably-wont/">404 Media</a> (нийтлэлийн дараа хэсэг нь paywall-тай)</p>
+          </div>
+          <div class="col-viz">
+            <figure class="viz">
+              <div class="bigrow">
+                <div><div class="big">30 мин</div><small>Бүтээхэд зарцуулсан</small></div>
+                <div><div class="big">$50K+</div><small>Сарын орлого (бүтээгчийн хэлснээр)</small></div>
+              </div>
+              <svg viewBox="0 0 320 64" role="img" aria-label="Timeline 30 minutes to build, then monthly revenue over 50 thousand dollars claimed">
+                <line x1="16" y1="32" x2="304" y2="32" stroke="#4B5563"/>
+                <circle cx="16" cy="32" r="6" fill="#0F766E"/><circle cx="304" cy="32" r="6" fill="#C2410C"/>
+                <g font-size="11" fill="#111827"><text x="16" y="56">Санаа</text><text x="304" y="56" text-anchor="end">Сард $50K+ гэж мэдэгдсэн</text><text x="16" y="14">+30 мин</text></g>
+              </svg>
+              <figcaption>Эх: 404 Media (2025-03-05). Орлого нь бүтээгчийн мэдэгдэл.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 4 -->
+    <article class="item">
+      <div class="num">04</div>
+      <div>
+        <div class="cols">
+          <div class="col-text">
+            <span class="tag">2026-04-21 · судалгаа</span>
+            <h3>Жижиг бизнесийн эзэд AI-аар долоо хоногт 6–10 цаг хэмнэж байна</h3>
+            <p class="lbl">Юу вэ?</p>
+            <p>Tech.co 300 жижиг-дунд компанийн удирдлагаас асуужээ. 22% нь AI долоо хоногт 6–10 цаг хэмнэдэг гэсэн. Хамгийн түгээмэл ажил: бичих (29%), судлах (26%), хэрэглэгчийн дэмжлэг (19%).</p>
+            <p class="lbl">Хэмнэлт</p>
+            <p>Сард $1,001–2,500 зарцуулдаг компаниуд хамгийн их хэмнэсэн; $100-оос бага зарцуулсан нь ихэвчлэн 2 цагаас бага хэмнэсэн. 54% нь бүтээмж өссөн гэсэн.</p>
+            <div class="try"><p class="lbl">Чи ч хийж чадна</p><p>Гэрийн даалгавраа бичихээс өмнө AI-аар 5 оноотой төлөвлөгөө гаргуулж, хэдэн минут хэмнэснээ тэмдэглэ.</p></div>
+            <p class="src">Эх сурвалж: <a href="https://itbrief.news/story/ai-saves-small-business-leaders-6-to-10-hours-a-week">IT Brief (Tech.co судалгааг иш татсан)</a></p>
+          </div>
+          <div class="col-viz">
+            <figure class="viz">
+              <svg viewBox="0 0 320 200" role="img" aria-label="Hours saved per week by monthly AI spend: under 100 dollars less than 2 hours; 1001 to 2500 dollars 6 to 10 hours">
+                <line x1="112" y1="16" x2="112" y2="132" stroke="#4B5563"/>
+                <line x1="112" y1="132" x2="304" y2="132" stroke="#4B5563"/>
+                <g font-size="12" fill="#111827">
+                  <text x="104" y="46" text-anchor="end">&lt; $100/сар</text>
+                  <rect x="112" y="30" width="38.4" height="24" fill="#D1D5DB" stroke="#4B5563"/>
+                  <text x="158" y="47">2 цагаас бага</text>
+                  <text x="104" y="106" text-anchor="end">$1,001–2,500</text>
+                  <rect x="112" y="90" width="38.4" height="24" fill="#C2410C" opacity=".35"/>
+                  <rect x="227.2" y="90" width="76.8" height="24" fill="#C2410C"/>
+                  <text x="232" y="106" fill="#fff" font-size="11">6–10 цаг</text>
+                </g>
+                <g font-size="11" fill="#4B5563"><text x="112" y="150">0</text><text x="208" y="150" text-anchor="middle">5</text><text x="304" y="150" text-anchor="end">10</text></g>
+                <text x="208" y="176" font-size="11" fill="#4B5563" text-anchor="middle">Хэмнэсэн цаг / долоо хоног</text>
+              </svg>
+              <figcaption>Эх: IT Brief / Tech.co, n=300. Хугацаа нь "ихэвчлэн" гэсэн хүрээ.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 5 -->
+    <article class="item">
+      <div class="num">05</div>
+      <div>
+        <div class="cols">
+          <div class="col-text">
+            <span class="tag new">Энэ 7 хоног · 2026-12</span>
+            <h3>AI тусалсан эмч нар тархины MRI-г илүү оновчтой уншжээ</h3>
+            <p class="lbl">Юу вэ?</p>
+            <p>564 тархины хавдрын MRI зургийг 11 radiologist үнэлжээ. AI-ийн тусламжтайгаар 11-ийн 8 нь илүү оновчтой болсон.</p>
+            <p class="lbl">Хэмнэлт</p>
+            <p>Нэг зургийг шалгах хугацаа ойролцоогоор гуравны нэгээр буурсан. AI эмчийг орлоогүй, хамт ажилласан.</p>
+            <div class="try"><p class="lbl">Чи ч хийж чадна</p><p>Өөрийн бичсэн эссэг AI-д үзүүлж "3 алдаа ол" гэж хүс, дараа нь шалгаад өөрөө шийд.</p></div>
+            <p class="src">Эх сурвалж: <a href="https://medicalxpress.com/news/2026-12-ai-radiologists.html">Medical Xpress</a> · <a href="https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/16581087/humanai-collaboration-improves-brain-tumor-assessment">AuntMinnie</a> (The Neuron-ийн хураангуйгаар дамжуулан олсон; нийтлэлийг бүтнээр нь уншаагүй)</p>
+          </div>
+          <div class="col-viz">
+            <figure class="viz">
+              <div class="bigrow">
+                <div><div class="big">8/11</div><small>Илүү оновчтой болсон эмч</small></div>
+                <div><div class="big">~⅓</div><small>Шалгах хугацаа буурсан</small></div>
+              </div>
+              <svg viewBox="0 0 320 56" role="img" aria-label="8 of 11 radiologists improved with AI">
+                <g>
+                  <circle cx="20" cy="20" r="12" fill="#0F766E"/><circle cx="48" cy="20" r="12" fill="#0F766E"/><circle cx="76" cy="20" r="12" fill="#0F766E"/><circle cx="104" cy="20" r="12" fill="#0F766E"/>
+                  <circle cx="132" cy="20" r="12" fill="#0F766E"/><circle cx="160" cy="20" r="12" fill="#0F766E"/><circle cx="188" cy="20" r="12" fill="#0F766E"/><circle cx="216" cy="20" r="12" fill="#0F766E"/>
+                  <circle cx="244" cy="20" r="11" fill="#fff" stroke="#4B5563" stroke-width="2"/><circle cx="272" cy="20" r="11" fill="#fff" stroke="#4B5563" stroke-width="2"/><circle cx="300" cy="20" r="11" fill="#fff" stroke="#4B5563" stroke-width="2"/>
+                </g>
+                <text x="16" y="52" font-size="11" fill="#4B5563">Дүүрсэн = илүү оновчтой болсон (8), хоосон = өөрчлөлтгүй (3)</text>
+              </svg>
+              <figcaption>Эх: The Neuron-ийн мэдээлснээр, Medical Xpress. 564 MRI.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="task" style="background:var(--bg-soft)">
+  <div class="wrap two">
+    <div class="box">
+      <h3>Энэ долоо хоногийн даалгавар</h3>
+      <p><strong>10 минутын mini game.</strong></p>
+      <ol class="steps">
+        <li>AI-д нэг өгүүлбэр prompt бич: "Цэг цуглуулдаг browser game хийж өг."</li>
+        <li>Үр дүнг ажиллуулж үз.</li>
+        <li>Нэг зүйлийг өөрчил: өнгө, хурд эсвэл дүрэм.</li>
+        <li>Найздаа үзүүлээд санал ав.</li>
+      </ol>
+      <p class="src">Хэрэгсэл: Meta-гийн үнэгүй "Pocket" app (Tom's Guide, 2026-08-27: prompt-оос хэдхэн секундэд тоглох боломжтой game гаргасан) эсвэл багшийн заасан AI.</p>
+    </div>
+    <div class="box">
+      <h3>Багшийн үг · 30 секунд</h3>
+      <blockquote>Энэ долоо хоногт гурван зүйл анзаарсан. Нэгдүгээрт, AI зураг одоо давхаргаар засагддаг болсон. Хоёрдугаарт, 3 хүнтэй баг animation хийж байна. Гуравдугаарт, ганц хүн 30 минутад game хийсэн. Эдгээрийн хэн нь ч асар их мэдлэгтэй төрөөгүй: тэд эхэлж, оролдсон. Танд өнөөдөр хийх 10 минут бий. Нэгийг сонго, оролд, дараа долоо хоногт надад үзүүл.</blockquote>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Бэлтгэсэн: 2026-12-12. Орлого, хэмнэлт гэх мэт тоо бүр эх сурвалжийнхаа мэдэгдэл бөгөөд бид бие даан шалгаагүй.</p>
+  </div>
+</footer>
+</body>
+</html>
