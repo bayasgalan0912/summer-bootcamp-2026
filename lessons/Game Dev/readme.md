@@ -1,8 +1,8 @@
 # Game Dev — AI-аар 3D тоглоом бүтээх
 
-4 хичээл · 2 цаг · 10–15 нас · Windows · **Бүх хэрэгсэл үнэгүй (free tier)**
+5 хичээл · 2 цаг · 10–15 нас · Windows · **Бүх хэрэгсэл үнэгүй (free tier)**
 
-Хуваарь: G1, G2 = Хичээл 12 · G3 = Хичээл 15 · G4 = Хичээл 16–17
+Хуваарь: G1, G2 = Хичээл 12 · G3 = Хичээл 15 · G4 = Хичээл 16–17 · G5 = Obby-гийн оронд эсвэл Шат 2-ын Roblox-ын багт
 
 | #  | Хичээл | Хэрэгсэл | Үр дүн |
 | -- | ------ | -------- | ------ |
@@ -10,6 +10,7 @@
 | G2 | [AI 3D model](G2%20-%20AI%203D%20model) | Gemini → Tripo / Meshy | Өөрийн баатар 3D болж G1-д орно |
 | G3 | [Roblox + Assistant](G3%20-%20Roblox%20%2B%20Assistant) | Roblox Studio, Assistant, Cube 3D | Obby: саад, coin, checkpoint |
 | G4 | [Roblox MCP + Publish](G4%20-%20Roblox%20MCP%20%2B%20Publish) | Assistant, MCP (багш demo) | Сайжруулсан Obby + бичлэг |
+| G5 | [Цуглуулах тоглоом](G5%20-%20Цуглуулах%20тоглоом) | Roblox Assistant (бонус: Gemini / ChatGPT, Tripo) | 3 prompt-оор цуглуулах, зарах, нэгтгэх тоглоом |
 
 > Хичээл бүр дээр **дарж нээнэ**.
 
