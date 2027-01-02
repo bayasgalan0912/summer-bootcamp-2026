@@ -53,7 +53,7 @@
 | `web-push` 4.x-ийг `import webpush from` гэж бичүүлсэн → зөвхөн Vercel дээр 500 | `import { sendNotification } from 'web-push'`. Шинэ prompt-ыг AI Studio preview-д биш, **Vercel дээр** бүтэн урсгалаар туршаад сурагчдад өг; build log-ийн warning-ийг унш |
 | AI Studio-д `next build` ажиллуулахыг хүссэн → 8 мин гацсан | Prompt-д build бүү оруул |
 | Дэлгэцийн алхмыг зөвхөн текстээр бичсэн | Курсор хөдөлдөг богино бичлэг (`images/*.webp`) + тэмдэглэсэн screenshot. Нууц түлхүүр харагдахгүй |
-| Монгол дууг Fish Audio-гоор уншуулсан — дуудлага муу | Fish Audio = англи. Монгол = Gemini TTS (AI Studio → Audio), нэмэлт нь өөрийн хоолой / OmniVoice |
+| Монгол дууг Fish Audio-гоор уншуулсан — дуудлага муу | Fish Audio = англи. Монгол = **Chimege Reader** (хамгийн төрөлх; үнэгүй нь нэг удаад 100 тэмдэгт → 2–3 файл → ChatGPT-ээр нийлүүлнэ), нөөц нь Gemini TTS, өөрийн хоолой / OmniVoice |
 | Fish Audio Lip Sync-ийг үнэгүй гэж төлөвлөсөн | Төлбөртэй (Plus). Дүр яриулах = Adobe Express Animate characters |
 | GLB-г AI Studio чатад хавсаргуулсан (Хичээл 10) | Чат `.glb` авдаггүй. **Code → ⊕ → Upload files → Save**, дараа нь prompt-оор зөөлгө (2027.01.01) |
 | Tripo-гийн анхдагч H3.5-аар хийлгэсэн (Хичээл 10) | Үнэгүй эрхээр зөвхөн **H2.5** татагдана. 2K + Polycount 20000 = 30 credit |
