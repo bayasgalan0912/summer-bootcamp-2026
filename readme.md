@@ -15,7 +15,7 @@
 | [9](lessons/Хичээл%209%20-%20AI%20Studio%20portfolio) | AI-аар юу бүтээж болох вэ, өөрийн санаа, Google AI Studio — сайтаа portfolio болгох |
 | [10](lessons/Хичээл%2010%20-%20Anime%20Guess) | Anime Guess: асуултаа AI-аар бэлдэж, 3 горимтой таавар тоглоом хийх |
 | [11](lessons/Хичээл%2011%20-%20Leaderboard%2C%20Vercel) | Leaderboard (Firestore), Anime тоглоомоо GitHub, Vercel-ээр интернэтэд байршуулах |
-| [12](lessons/Хичээл%2012%20-%203D%20тоглоом) | 3D тоглоом: дуртай кино, анимэ, тоглоомынхоо ертөнцөд өөрийн 3D баатраар гүйх (Three.js, Tripo), танилцуулга видео (NotebookLM) |
+| [12](lessons/Хичээл%2012%20-%203D%20тоглоом) | Portfolio-доо 3D тоглоом нэмэх: дуртай кино, анимэ, тоглоомынхоо ертөнцөд өөрийн 3D баатраар гүйх (Three.js, Tripo), танилцуулга видео (Gemini Notebook) |
 | 13 | Street Fighter: өөрийгөө баатар болгох |
 | 14 | Roblox 1: тоглоомын түүх, баатар, зохиомж |
 | 15 | Roblox 2: Obby бүтээх (Roblox Studio, Assistant) |
