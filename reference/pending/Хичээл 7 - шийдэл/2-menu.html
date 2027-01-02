@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Кафены цэс</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff7ed;
+    }
+
+    .header {
+      background-color: #7c2d12;
+      color: white;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    .nav {
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .nav a:hover {
+      color: #fdba74;
+    }
+
+    h1 {
+      text-align: center;
+      color: #7c2d12;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .item {
+      background-color: white;
+      width: 220px;
+      padding: 20px;
+      border: 2px solid #fed7aa;
+      border-radius: 16px;
+      text-align: center;
+    }
+
+    .emoji {
+      font-size: 60px;
+    }
+
+    .price {
+      color: #ea580c;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    button {
+      background-color: #ea580c;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 20px;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #7c2d12;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">Бууз Кафе</div>
+    <div class="nav">
+      <a href="#">Нүүр</a>
+      <a href="#">Цэс</a>
+      <a href="#">Холбоо барих</a>
+    </div>
+  </div>
+
+  <h1>Өнөөдрийн цэс</h1>
+
+  <div class="menu">
+    <div class="item">
+      <div class="emoji">🥟</div>
+      <h3>Бууз</h3>
+      <p class="price">3,500₮</p>
+      <button>Захиалах</button>
+    </div>
+    <div class="item">
+      <div class="emoji">🍜</div>
+      <h3>Цуйван</h3>
+      <p class="price">9,000₮</p>
+      <button>Захиалах</button>
+    </div>
+    <div class="item">
+      <div class="emoji">🥛</div>
+      <h3>Сүүтэй цай</h3>
+      <p class="price">1,500₮</p>
+      <button>Захиалах</button>
+    </div>
+  </div>
+</body>
+</html>

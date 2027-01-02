@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Аялал</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #0f766e;
+    }
+
+    .nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav a {
+      color: #111827;
+      text-decoration: none;
+    }
+
+    .nav a:hover {
+      color: #0f766e;
+    }
+
+    .hero {
+      background-color: #0f766e;
+      color: white;
+      padding: 60px 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 44px;
+      margin-bottom: 0;
+    }
+
+    .search {
+      display: flex;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .search input {
+      width: 300px;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    .search button {
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      background-color: #f59e0b;
+      color: white;
+      font-size: 16px;
+    }
+
+    .search button:hover {
+      background-color: #d97706;
+    }
+
+    .places {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 40px;
+    }
+
+    .place {
+      width: 250px;
+      border: 2px solid #e5e7eb;
+      border-radius: 16px;
+    }
+
+    .photo {
+      height: 140px;
+      border-radius: 14px 14px 0 0;
+      font-size: 70px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .p1 { background-color: #dbeafe; }
+    .p2 { background-color: #dcfce7; }
+    .p3 { background-color: #fef3c7; }
+
+    .place h3,
+    .place p {
+      margin: 10px 15px;
+    }
+
+    .footer {
+      background-color: #111827;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">Аялал MN</div>
+    <div class="nav">
+      <a href="#">Нүүр</a>
+      <a href="#">Газрууд</a>
+      <a href="#">Үнэ</a>
+      <a href="#">Холбоо барих</a>
+    </div>
+  </div>
+
+  <div class="hero">
+    <h1>Монголоор аялъя</h1>
+    <p>Хамгийн гоё газруудыг нэг дор</p>
+    <div class="search">
+      <input type="text" placeholder="Хаашаа явах вэ?">
+      <button>Хайх</button>
+    </div>
+  </div>
+
+  <div class="places">
+    <div class="place">
+      <div class="photo p1">🏞️</div>
+      <h3>Хөвсгөл нуур</h3>
+      <p>3 өдөр · 450,000₮</p>
+    </div>
+    <div class="place">
+      <div class="photo p2">🐎</div>
+      <h3>Тэрэлж</h3>
+      <p>1 өдөр · 120,000₮</p>
+    </div>
+    <div class="place">
+      <div class="photo p3">🐫</div>
+      <h3>Говь</h3>
+      <p>5 өдөр · 900,000₮</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div>© 2026 Аялал MN</div>
+    <div>Утас: 9911-2233</div>
+  </div>
+</body>
+</html>

@@ -10,24 +10,28 @@
 | [4](lessons/Хичээл%204%20-%20Flexbox) | Flexbox — тоглоом, хуудас цэгцлэх |
 | [5](lessons/Хичээл%205%20-%20YouTube%20нүүр) | YouTube нүүрийг хоосноос бүтээх, хуудсаа холбож Netlify-д гаргах |
 | [6](lessons/Хичээл%206%20-%20HTML%20CSS%20давтлага) | HTML, CSS давтлага — 3 хуудсаа сайжруулах |
-| [7](lessons/Хичээл%207%20-%20AI%20Studio%20portfolio) | Google AI Studio — өөрийн сайтаа portfolio болгох |
-| [8](lessons/Хичээл%208%20-%20JS%20basic) | JavaScript танилцуулга: console.log, блок схем, хувьсагч · Code Battle |
-| [9](lessons/Хичээл%209%20-%20JS%20if-else) | JavaScript: нөхцөл if/else · Debug Battle |
-| [10](lessons/Хичээл%2010%20-%20For%20давталт) | JavaScript: давталт for/while · Build Battle |
-| [11](lessons/Хичээл%2011%20-%20Массив) | JavaScript: массив + for + if |
-| [12](lessons/Хичээл%2012%20-%20Copilot%20UI) | Copilot Agent — JS бодлогуудаа апп болгож Netlify-д гаргах |
-| [13](lessons/Хичээл%2013%20-%20Anime%20Guess) | Anime Guess: JSON дата, 3 горим, Firestore leaderboard |
-| 14 | GitHub, Vercel — portfolio-гоо интернэтэд гаргах |
-| 15 | Firestore — холбоо барих форм |
-| [16](lessons/Хичээл%2016%20-%20Street%20Fighter%201) | Street Fighter 1: тоглоомоо AI Studio-д оруулах, алдартай баатар (AI Studio), өөрийгөө баатар болгох (Gemini: эх зураг, idle / walk / punch) |
-| [17](lessons/Хичээл%2017%20-%20Street%20Fighter%202) | Тоглоомоо сайжруулж Vercel-д гаргах ([Adult](lessons/Хичээл%2017%20-%20Street%20Fighter%202/adult.md): Claude Skill), "Миний сургалтын аялал", Demo Day бэлтгэл |
-| [18](lessons/Хичээл%2018%20-%20Demo%20Day) | Demo Day (90 мин) — төслийн танилцуулга, эцэг эхийн санал, дараагийн курс, сертификат |
+| [7](lessons/Хичээл%207%20-%20Тэмцээний%20бэлтгэл) | Kahoot, баг бүрдүүлэх, тэмцээний бэлтгэл — зургаас хуудас хийх |
+| [8](lessons/Хичээл%208%20-%20Кодын%20тэмцээн) | Багийн кодын тэмцээн |
+| [9](lessons/Хичээл%209%20-%20AI%20Studio%20portfolio) | AI-аар юу бүтээж болох вэ, өөрийн санаа, Google AI Studio — сайтаа portfolio болгох |
+| [10](lessons/Хичээл%2010%20-%20Anime%20Guess) | Anime Guess: асуултаа AI-аар бэлдэж, 3 горимтой таавар тоглоом хийх |
+| [11](lessons/Хичээл%2011%20-%20Leaderboard%2C%20Vercel) | Leaderboard (Firestore), Anime тоглоомоо GitHub, Vercel-ээр интернэтэд байршуулах |
+| [12](lessons/Хичээл%2012%20-%203D%20тоглоом) | Anime тоглоомоо NotebookLM-ээр монголоор тайлбарлуулах, 3D тоглоом: өөрийн сэдвээр гүйдэг тоглоом хийх (Three.js) |
+| 13 | Өөрийн баатрыг 3D болгож тоглоомдоо оруулах |
+| 14 | Street Fighter: өөрийгөө баатар болгох |
+| 15 | Roblox 1: тоглоомын түүх, баатар, зохиомж |
+| 16 | Roblox 2: Obby бүтээх (Roblox Studio, Assistant) |
+| 17 | Roblox 3: AI-аар сайжруулах, нийтлэх, Demo Day бэлтгэл |
+| 18 | Demo Day (90 мин) — төслийн танилцуулга, эцэг эхийн санал, дараагийн курс, сертификат |
 
 Сэдвийн дараалал шинэчлэгдэж болно.
 
+**Хичээл бүрийн эхэнд:** [Эхлэл 10 минут](lessons/AI/Эхлэл%2010%20минут) — 10 сонирхолтой AI туршилт
+
 **Нэмэлт AI хичээл:** [Anime Guess JSON](lessons/AI/Anime%20Guess) — тоглоомоо JSON дататай сайжруулах · [Idol Coach](lessons/AI/Idol%20Coach) — сайтдаа AI чат · [Service захиалга](lessons/AI/Service%20захиалга) — Adult 16+: Firestore + Discord · [NotebookLM](lessons/AI/NotebookLM) — сурах бичгээ podcast болгох · [Live translation, NotebookLM, Claude](lessons/AI/Live%20translation%2C%20Notebook%20LM%2C%20Claude)
 
-**Дараалал:** HTML/CSS → JavaScript (кодын суурь) → AI-аар код бичүүлэх.
+**Бие даан:** [JavaScript](lessons/JavaScript) — хувьсагч, if, for, массив, логик бодлого
+
+**Дараалал:** HTML/CSS → AI-аар апп, тоглоом бүтээх.
 
 ---
 
@@ -42,7 +46,5 @@
 📍 = одоо энэ шатанд байна
 
 ---
-
-JS хичээл бүрт: `readme.md` — хүүхдэд · `js-N.html` — бодлогын картууд, автомат ✅ шалгагчтай · `helper.js` · `tulaan-N.html` — тэмцээн.
 
 Хуучин материал: [\_archive](_archive)

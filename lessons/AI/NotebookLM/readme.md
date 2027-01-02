@@ -160,7 +160,7 @@
 
 1. Өөрийн сурах бичгийн notebook → баруун дээд **Share**.
 2. Access → **Anyone with a link** → **Copy link**.
-3. Portfolio-гийн AI Studio **Code**-д гараараа карт нэм (Хичээл 7, 6-р алхам):
+3. Portfolio-гийн AI Studio **Code**-д гараараа карт нэм:
 
 ```js
 { title: "Миний AI podcast — Түүх 7", link: "https://notebooklm.google.com/notebook/..." },

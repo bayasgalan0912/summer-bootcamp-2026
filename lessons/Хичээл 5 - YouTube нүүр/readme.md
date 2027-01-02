@@ -2,7 +2,7 @@
 
 ### Өнөөдөр **YouTube**-ийн нүүр хуудсыг хоосон файлаас алхам алхмаар бүтээж, бүх хуудсаа холбоод **интернэтэд гаргана**. HTML, CSS хэсгийн төгсгөл.
 
-> **Агуулга:** _(төлөвлөсөн)_ Хуудсыг эхлээд хайрцгуудад хуваах (`border`-оор харах), дараа нь элементүүдээ хийх — `my-youtube.html`: интернэтийн лого, icon, зураг, `<a>`-аар YouTube руу үсрэх, `:hover`. Бүх хуудсаа `my-first-web` хавтсанд холбож Netlify Drop-оор байршуулах.
+> **Агуулга:** _(төлөвлөсөн)_ Хуудсыг эхлээд хайрцгуудад хуваах (`border`-оор харах), дараа нь элементүүдээ хийх — `my-youtube.html`: өөрийн текст лого (жинхэнэ YouTube лого биш — Chrome phishing гэж хаадаг), интернэтийн icon, зураг, `<a>`-аар YouTube руу үсрэх, `:hover`. Бүх хуудсаа `my-first-web` хавтсанд холбож Netlify Drop-оор байршуулах.
 
 <img src="images/alham-8.png" width="600" />
 
@@ -112,13 +112,13 @@ div {
 
 <br>
 
-`header` гэсэн үгийг устгаад 3 хайрцаг хий. Лого, icon-ууд нь **интернэтийн зураг**:
+`header` гэсэн үгийг устгаад 3 хайрцаг хий. Icon-ууд нь **интернэтийн зураг**, лого нь **өөрийн нэр** (`MyTube`-ийг соль):
 
 ```html
 <div class="header">
   <div class="logo">
     <img class="icon" src="https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/menu/default/24px.svg" />
-    <img class="logo-img" src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" />
+    <div class="logo-text">▶ MyTube</div>
   </div>
   <div class="search">
     <input placeholder="Хайх" />
@@ -148,8 +148,10 @@ div {
   gap: 20px;
 }
 
-.logo-img {
-  width: 90px;
+.logo-text {
+  font-size: 22px;
+  font-weight: bold;
+  color: #6c2bd9;
 }
 
 .icon {
@@ -187,6 +189,15 @@ div {
 ```
 
 <img src="images/alham-3.png" width="500" />
+
+<details>
+<summary>Яагаад жинхэнэ YouTube лого биш вэ?</summary>
+
+<br>
+
+Жинхэнэ логотой сайтыг Chrome **хуурамч (phishing) сайт** гэж үзээд улаан анхааруулга гаргадаг — эцэг эх чинь сайтаа нээж чадахгүй. Өөр брэндийн лого, нэрийг хуулахгүй.
+
+</details>
 
 <details>
 <summary>Icon-ыг яаж солих вэ?</summary>
@@ -537,6 +548,17 @@ my-first-web/
 4. `....netlify.app` гэсэн **нэг** линк гарна → нээгээд шалга: `/dream-job.html`, `/my-youtube.html`, `/tusul.html` … бүгд ажиллах ёстой.
 5. **Site configuration → Change site name** → `bat-web` гэх мэт нэр өг.
 6. Линкээ утсаараа нээ — дэлхийн хаанаас ч харагдана!
+
+<details>
+<summary>Сайт улаан анхааруулгатай (Dangerous site) нээгдвэл</summary>
+
+<br>
+
+1. `my-youtube.html`-ийн логог 3-р алхам шиг **өөрийн нэр** болго.
+2. Netlify-д хавтсаа дахин чирж оруул (доорх "Дараа нь өөрчлөх бол").
+3. [Google-д мэдэгдэх](https://safebrowsing.google.com/safebrowsing/report_error/) → сайтын линкээ оруулж илгээ. 1–3 хоногт анхааруулга арилна.
+
+</details>
 
 <details>
 <summary>Дараа нь өөрчлөх бол</summary>
